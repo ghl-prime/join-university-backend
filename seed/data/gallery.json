@@ -1,0 +1,203 @@
+[
+  {
+    "key": "life-at-ju-1",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-1.webp",
+    "alt": "Life at Join University — student photo 1",
+    "order": 1,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-2",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-2.webp",
+    "alt": "Life at Join University — student photo 2",
+    "order": 2,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-3",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-3.webp",
+    "alt": "Life at Join University — student photo 3",
+    "order": 3,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-4",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-4.webp",
+    "alt": "Life at Join University — student photo 4",
+    "order": 4,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-5",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-5.webp",
+    "alt": "Life at Join University — student photo 5",
+    "order": 5,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-6",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-6.webp",
+    "alt": "Life at Join University — student photo 6",
+    "order": 6,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-7",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-7.webp",
+    "alt": "Life at Join University — student photo 7",
+    "order": 7,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-8",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-8.webp",
+    "alt": "Life at Join University — student photo 8",
+    "order": 8,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-9",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-9.webp",
+    "alt": "Life at Join University — student photo 9",
+    "order": 9,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-10",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-10.webp",
+    "alt": "Life at Join University — student photo 10",
+    "order": 10,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-11",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-11.webp",
+    "alt": "Life at Join University — student photo 11",
+    "order": 11,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-12",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-12.webp",
+    "alt": "Life at Join University — student photo 12",
+    "order": 12,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-13",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-13.webp",
+    "alt": "Life at Join University — student photo 13",
+    "order": 13,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-14",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-14.webp",
+    "alt": "Life at Join University — student photo 14",
+    "order": 14,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-15",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-15.webp",
+    "alt": "Life at Join University — student photo 15",
+    "order": 15,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-16",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-16.webp",
+    "alt": "Life at Join University — student photo 16",
+    "order": 16,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-17",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/ju-life-17.webp",
+    "alt": "Life at Join University — student photo 17",
+    "order": 17,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-1",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "/videos/ju-short-1.mp4",
+    "title": "Join University video 1",
+    "alt": "Join University video 1",
+    "width": 279,
+    "height": 496,
+    "order": 1,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-2",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "/videos/ju-short-2.mp4",
+    "title": "Join University video 2",
+    "alt": "Join University video 2",
+    "width": 279,
+    "height": 496,
+    "order": 2,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-3",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "/videos/ju-short-3.mp4",
+    "title": "Join University video 3",
+    "alt": "Join University video 3",
+    "width": 279,
+    "height": 496,
+    "order": 3,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-4",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "/videos/ju-short-4.mp4",
+    "title": "Join University video 4",
+    "alt": "Join University video 4",
+    "width": 279,
+    "height": 496,
+    "order": 4,
+    "isPublished": true
+  }
+]

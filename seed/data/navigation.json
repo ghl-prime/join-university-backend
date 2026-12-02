@@ -1,0 +1,132 @@
+[
+  {
+    "key": "header",
+    "label": "Header navigation",
+    "items": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About",
+        "href": "/about-us"
+      },
+      {
+        "label": "Courses",
+        "href": "/courses"
+      },
+      {
+        "label": "Medical Foundation",
+        "href": "/medical-foundation"
+      },
+      {
+        "label": "NCUK Foundation",
+        "href": "/international-foundation-year"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Blog",
+        "href": "/blog"
+      },
+      {
+        "label": "Career",
+        "href": "/career"
+      }
+    ],
+    "ctas": [
+      {
+        "key": "headerCta",
+        "label": "Join With Us",
+        "href": "/contact"
+      },
+      {
+        "key": "topBarCta",
+        "label": "Book an Appointment",
+        "href": "/contact"
+      }
+    ],
+    "columns": [],
+    "extras": {}
+  },
+  {
+    "key": "mobile-extra",
+    "label": "Mobile-only extra items",
+    "items": [
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ],
+    "ctas": [],
+    "columns": [],
+    "extras": {}
+  },
+  {
+    "key": "footer",
+    "label": "Footer",
+    "items": [],
+    "ctas": [
+      {
+        "key": "readMore",
+        "label": "Read More..",
+        "href": "/about-us"
+      }
+    ],
+    "columns": [
+      {
+        "title": "Quick Links",
+        "items": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "About",
+            "href": "/about-us"
+          },
+          {
+            "label": "Courses",
+            "href": "/courses"
+          },
+          {
+            "label": "Services",
+            "href": "/services"
+          }
+        ]
+      },
+      {
+        "title": "Site Resources",
+        "items": [
+          {
+            "label": "Blog",
+            "href": "/blog"
+          },
+          {
+            "label": "Career",
+            "href": "/career"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          },
+          {
+            "label": "Privacy Policy",
+            "href": "/privacy-policy"
+          }
+        ]
+      }
+    ],
+    "extras": {
+      "about": "Founded in 2025, the join university. serves as an educational representative for several prestigious colleges and uni…",
+      "socialHeading": "Stay Connected With Join University",
+      "copyright": "©Join University 2026 . All rights reserved.",
+      "contactTitle": "Contact Us",
+      "whatsAppLabels": {
+        "default": "How can I help you?"
+      }
+    }
+  }
+]

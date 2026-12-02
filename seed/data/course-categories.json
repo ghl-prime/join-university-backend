@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Business & Management",
+    "slug": "business-and-management",
+    "order": 1,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 61 Business & Management courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Business & Management Courses | Join University",
+      "metaDescription": "Explore 61 Business & Management courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=business-and-management",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Computing & Technology",
+    "slug": "computing-and-technology",
+    "order": 2,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 20 Computing & Technology courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Computing & Technology Courses | Join University",
+      "metaDescription": "Explore 20 Computing & Technology courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=computing-and-technology",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Health & Social Care",
+    "slug": "health-and-social-care",
+    "order": 3,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 27 Health & Social Care courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Health & Social Care Courses | Join University",
+      "metaDescription": "Explore 27 Health & Social Care courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=health-and-social-care",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Psychology",
+    "slug": "psychology",
+    "order": 4,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 12 Psychology courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Psychology Courses | Join University",
+      "metaDescription": "Explore 12 Psychology courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=psychology",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Fashion & Creative Arts",
+    "slug": "fashion-and-creative-arts",
+    "order": 5,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 5 Fashion & Creative Arts courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Fashion & Creative Arts Courses | Join University",
+      "metaDescription": "Explore 5 Fashion & Creative Arts courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=fashion-and-creative-arts",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Music and Performing Arts",
+    "slug": "music-and-performing-arts",
+    "order": 6,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 7 Music and Performing Arts courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Music and Performing Arts Courses | Join University",
+      "metaDescription": "Explore 7 Music and Performing Arts courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=music-and-performing-arts",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Hospitality & Tourism",
+    "slug": "hospitality-and-tourism",
+    "order": 7,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 16 Hospitality & Tourism courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Hospitality & Tourism Courses | Join University",
+      "metaDescription": "Explore 16 Hospitality & Tourism courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=hospitality-and-tourism",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Law",
+    "slug": "law",
+    "order": 8,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 32 Law courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Law Courses | Join University",
+      "metaDescription": "Explore 32 Law courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=law",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Construction & Built Environment",
+    "slug": "construction-and-built-environment",
+    "order": 9,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 4 Construction & Built Environment courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Construction & Built Environment Courses | Join University",
+      "metaDescription": "Explore 4 Construction & Built Environment courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=construction-and-built-environment",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Foundation & Pathways",
+    "slug": "foundation-and-pathways",
+    "order": 10,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 2 Foundation & Pathways courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Foundation & Pathways Courses | Join University",
+      "metaDescription": "Explore 2 Foundation & Pathways courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=foundation-and-pathways",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Criminology & Policing",
+    "slug": "criminology-and-policing",
+    "order": 11,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 9 Criminology & Policing courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Criminology & Policing Courses | Join University",
+      "metaDescription": "Explore 9 Criminology & Policing courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses?category=criminology-and-policing",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  }
+]

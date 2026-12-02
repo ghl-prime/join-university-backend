@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Undergraduate",
+    "slug": "undergraduate",
+    "description": "Bachelor's degree programmes designed to provide foundational knowledge and skills in your chosen field.",
+    "iconSrc": "/images/icons/programme-undergraduate.svg",
+    "href": "/courses",
+    "order": 1,
+    "showOnHome": true,
+    "isActive": true
+  },
+  {
+    "name": "Postgraduate",
+    "slug": "postgraduate",
+    "description": "Master's and doctoral programmes for advanced specialisation and research opportunities.",
+    "iconSrc": "/images/icons/programme-postgraduate.svg",
+    "href": "/courses",
+    "order": 2,
+    "showOnHome": true,
+    "isActive": true
+  },
+  {
+    "name": "Foundation",
+    "slug": "foundation",
+    "description": "Explore our programmes and find the perfect educational pathway to achieve your career goals.",
+    "iconSrc": "/images/icons/programme-foundation.svg",
+    "href": "/courses",
+    "order": 3,
+    "showOnHome": true,
+    "isActive": true
+  },
+  {
+    "name": "Distance Learning",
+    "slug": "distance-learning",
+    "description": "Flexible online education options that let you study from anywhere at your own pace.",
+    "iconSrc": "/images/icons/programme-distance-learning.svg",
+    "href": "/courses",
+    "order": 4,
+    "showOnHome": true,
+    "isActive": true
+  },
+  {
+    "name": "CERTHE",
+    "slug": "certhe",
+    "description": "Certificate of Higher Education qualifications offering focused professional development.",
+    "iconSrc": "/images/icons/programme-certhe.svg",
+    "href": "/courses",
+    "order": 5,
+    "showOnHome": true,
+    "isActive": true
+  },
+  {
+    "name": "FdA/FdSc",
+    "slug": "fda-fdsc",
+    "description": "Foundation degrees combining academic study with workplace learning in arts and sciences.",
+    "iconSrc": "/images/icons/programme-postgraduate.svg",
+    "href": "/courses",
+    "order": 6,
+    "showOnHome": true,
+    "isActive": true
+  },
+  {
+    "name": "HNC/HND",
+    "slug": "hnc-hnd",
+    "description": "Higher National qualifications providing practical, industry-specific skills and knowledge.",
+    "iconSrc": "/images/icons/programme-hnc-hnd.svg",
+    "href": "/courses",
+    "order": 7,
+    "showOnHome": true,
+    "isActive": true
+  }
+]

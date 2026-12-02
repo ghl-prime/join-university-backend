@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "saurabh-navande",
+    "name": "Saurabh Navande",
+    "role": "Chief Executive Officer",
+    "company": "Join University",
+    "photo": {
+      "src": "/images/about/team/saurabh-navande.webp",
+      "alt": "Saurabh Navande"
+    },
+    "summary": "Saurabh is a distinguished international education leader with over a decade of experience in global student recruitment, university partnerships, international admissions, and higher education strategy. As the CEO of Join University, he leads the organization’s vision of connecting students with world-class educational opportunities and empowering them…",
+    "bio": [
+      {
+        "type": "p",
+        "text": "Saurabh is a distinguished international education leader with over a decade of experience in global student recruitment, university partnerships, international admissions, and higher education strategy. As the CEO of Join University, he leads the organization’s vision of connecting students with world-class educational opportunities and empowering them to achieve their academic and professional goals."
+      },
+      {
+        "type": "p",
+        "text": "Throughout his career, Saurabh has successfully built and strengthened partnerships with universities across the UK, Australia, New Zealand, Canada, the USA, and other leading study destinations. His extensive expertise in student recruitment, market development, institutional collaboration, and education technology has contributed significantly to the growth and success of international education initiatives worldwide."
+      },
+      {
+        "type": "p",
+        "text": "Known for his strategic leadership and student-first approach, Saurabh has guided teams, institutions, and students through the evolving global education landscape while maintaining a strong commitment to quality, transparency, and excellence. At Join University, he is focused on creating innovative pathways for students, fostering meaningful university partnerships, and delivering exceptional support throughout the international education journey."
+      }
+    ],
+    "order": 1,
+    "isPublished": true
+  },
+  {
+    "slug": "bhavesh-parmar",
+    "name": "Bhavesh Parmar",
+    "role": "Regional Business Development Manager",
+    "company": "Join University",
+    "photo": {
+      "src": "/images/about/team/bhavesh-parmar.webp",
+      "alt": "Bhavesh Parmar"
+    },
+    "summary": "Bhavesh Parmar is a seasoned Business Development Manager with over 15 years of experience in the overseas education industry.Throughout his career, he has played a key role in helping students achieve their international education goals while building strong partnerships with educational institutions and universities.",
+    "bio": [
+      {
+        "type": "p",
+        "text": "Bhavesh Parmar is a seasoned Business Development Manager with over 15 years of experience in the overseas education industry. Throughout his career, he has played a key role in helping students achieve their international education goals while building strong partnerships with educational institutions and universities."
+      },
+      {
+        "type": "p",
+        "text": "He has extensive expertise in business development, student recruitment, college outreach, institutional collaborations, and market expansion. His ability to develop strategic relationships with colleges, education consultants, and international university partners has contributed to successful student enrolments and business growth."
+      },
+      {
+        "type": "heading",
+        "text": "Core Expertise"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Overseas Education Business Development",
+          "Student Recruitment & Admissions",
+          "University & College Partnerships",
+          "Lead Generation & Conversion Strategies",
+          "Market Expansion & Brand Development",
+          "Educational Seminars & Career Guidance",
+          "Team Leadership & Relationship Management",
+          "Counsellor and Telecalling Team Coordination"
+        ]
+      }
+    ],
+    "order": 2,
+    "isPublished": true
+  },
+  {
+    "slug": "kirtika-pandey",
+    "name": "Kirtika Pandey",
+    "role": "International Student Services Manager",
+    "company": "Join University",
+    "photo": {
+      "src": "/images/about/team/kirtika-pandey.webp",
+      "alt": "Kirtika Pandey"
+    },
+    "summary": "Kirtika Pandey is an accomplished international education professional with over 14 years of experience in study abroad counselling, admissions, visa guidance, student success, and international student services. She has successfully guided students pursuing higher education opportunities across the UK, Australia, New Zealand, Canada, the USA, Ireland, and Europe.",
+    "bio": [
+      {
+        "type": "p",
+        "text": "Kirtika Pandey is an accomplished international education professional with over 14 years of experience in study abroad counselling, admissions, visa guidance, student success, and international student services. She has successfully guided students pursuing higher education opportunities across the UK, Australia, New Zealand, Canada, the USA, Ireland, and Europe."
+      },
+      {
+        "type": "p",
+        "text": "A Certified Green Belt Career Counsellor, Kirtika holds prestigious counselling certifications for Australia, New Zealand, Canada, and the USA, along with a specialized counselling certification from University of California, Los Angeles (UCLA). These globally recognized credentials enable her to provide expert, destination-specific guidance on education systems, admissions, visa requirements, and career pathways."
+      },
+      {
+        "type": "p",
+        "text": "Known for her student-centric approach and commitment to excellence, Kirtika combines professional expertise with personalized support, helping students and families make informed decisions while achieving their academic and career goals."
+      }
+    ],
+    "order": 3,
+    "isPublished": true
+  },
+  {
+    "slug": "ishwari-dhamane",
+    "name": "Ishwari Dhamane",
+    "role": "Student Counsellor",
+    "company": "Join University",
+    "photo": {
+      "src": "/images/about/team/ishwari-dhamane.webp",
+      "alt": "Ishwari Dhamane"
+    },
+    "summary": "Ishwari Dhamane is a Student Counsellor at Join University, supporting students in making informed decisions about their higher education and international study options.",
+    "bio": [
+      {
+        "type": "p",
+        "text": "Ishwari Dhamane is a Student Counsellor at Join University, supporting students in making informed decisions about their higher education and international study options."
+      },
+      {
+        "type": "p",
+        "text": "She works closely with students to understand their academic background, career aspirations, and study preferences before helping them explore suitable universities, programmes, and study destinations."
+      },
+      {
+        "type": "p",
+        "text": "Her approach focuses on providing clear, personalised, and transparent guidance while supporting students through the initial stages of their international education journey."
+      },
+      {
+        "type": "p",
+        "text": "At Join University, Ishwari is committed to helping students identify the right academic opportunities and guiding them towards a smooth and confident application process."
+      }
+    ],
+    "order": 4,
+    "isPublished": true
+  },
+  {
+    "slug": "rushab-wadate",
+    "name": "Rushab Wadate",
+    "role": "Processing Manager",
+    "company": "Join University",
+    "photo": {
+      "src": "/images/about/team/rushab-wadate.webp",
+      "alt": "Rushab Wadate"
+    },
+    "summary": "Rushab Wadate is the Processing Manager at Join University, overseeing the application processing and admissions support functions to ensure that student applications are handled accurately and efficiently.",
+    "bio": [
+      {
+        "type": "p",
+        "text": "Rushab Wadate is the Processing Manager at Join University, overseeing the application processing and admissions support functions to ensure that student applications are handled accurately and efficiently."
+      },
+      {
+        "type": "p",
+        "text": "He works closely with students, counsellors, university partners, and internal teams to coordinate applications, documentation, offer updates, and other admission-related requirements throughout the student journey."
+      },
+      {
+        "type": "p",
+        "text": "With a strong focus on accuracy, timely communication, and process coordination, Rushab helps ensure that applications progress smoothly while maintaining the required standards of university admissions."
+      },
+      {
+        "type": "p",
+        "text": "At Join University, he plays an important role in supporting the admissions team and ensuring a seamless and organised application experience for students."
+      }
+    ],
+    "order": 5,
+    "isPublished": true
+  }
+]

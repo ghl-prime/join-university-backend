@@ -1,0 +1,57 @@
+[
+  {
+    "key": "site",
+    "name": "Join University",
+    "shortName": "JU",
+    "title": "Free UK University Application Help in London | Join University UK",
+    "description": "Applying to a UK university? Join University UK offers free expert guidance — UCAS support, Student Finance advice, course selection and document preparation. Based in London.",
+    "url": "https://joinuniversity.org.uk",
+    "locale": "en_GB",
+    "founded": 2025,
+    "phone": {
+      "display": "+44 20 7183 6569",
+      "href": "tel:+442071836569"
+    },
+    "phones": [
+      {
+        "display": "+44 20 7183 6569",
+        "href": "tel:+442071836569"
+      }
+    ],
+    "email": "info@joinuniversity.org.uk",
+    "address": "G21, ExpressWay, 1 Dock Rd, London E16 1AH, United Kingdom",
+    "addressMapUrl": "https://maps.app.goo.gl/V4EtHLxZ7imNgXrW6",
+    "whatsapp": {
+      "display": "+44 20 7183 6569",
+      "number": "442071836569",
+      "href": "https://wa.me/442071836569"
+    },
+    "companyRegistration": {
+      "label": "UK Company Reg. No:",
+      "number": "16851105"
+    },
+    "developer": {
+      "label": "Developed by Octopi Digital LLC",
+      "href": "https://octopi-digital.com/"
+    },
+    "socials": {
+      "facebook": "https://www.facebook.com/joinuniversityuk",
+      "instagram": "https://www.instagram.com/joinuniversityuk",
+      "tiktok": "https://www.tiktok.com/@joinuniversityuk",
+      "google": "https://share.google/kxj2jxrGmkGwFJtTw"
+    },
+    "videoChannel": "https://www.tiktok.com/@joinuniversityuk",
+    "googleReviews": {
+      "url": "https://share.google/kxj2jxrGmkGwFJtTw"
+    },
+    "businessHours": [
+      "10:00 AM – 6:00 PM (GMT)",
+      "Monday to Sunday"
+    ],
+    "defaultOgImage": {
+      "src": "/images/shared/graduate.webp",
+      "alt": "Join University"
+    },
+    "themeColor": "#1B285A"
+  }
+]
