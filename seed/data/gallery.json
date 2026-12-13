@@ -1,0 +1,207 @@
+[
+  {
+    "key": "life-at-ju-1",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-1.jpg",
+    "alt": "Join University student at the University of Sunderland in London",
+    "order": 1,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-2",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-2.jpg",
+    "alt": "Join University students at enrolment",
+    "order": 2,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-3",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-3.jpg",
+    "alt": "Join University students at a group workshop",
+    "order": 3,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-4",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-4.jpg",
+    "alt": "Join University students outside a partner university",
+    "order": 4,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-5",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-5.jpg",
+    "alt": "Join University students together on campus",
+    "order": 5,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-6",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-6.jpg",
+    "alt": "Join University study room",
+    "order": 6,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-7",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-7.jpg",
+    "alt": "Join University student at a partner university",
+    "order": 7,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-8",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-8.jpg",
+    "alt": "Join University student on enrolment day",
+    "order": 8,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-9",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-9.jpg",
+    "alt": "Join University student classroom",
+    "order": 9,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-10",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-10.jpg",
+    "alt": "Join University student with her student ID",
+    "order": 10,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-11",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-11.jpg",
+    "alt": "Join University student with his student ID",
+    "order": 11,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-12",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-12.jpg",
+    "alt": "Join University student at Arden University",
+    "order": 12,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-13",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-13.jpg",
+    "alt": "Join University student at a partner campus",
+    "order": 13,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-14",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-14.jpg",
+    "alt": "Join University student at London College of Contemporary Arts",
+    "order": 14,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-15",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-15.jpg",
+    "alt": "Join University students with their student IDs",
+    "order": 15,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-16",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-16.jpg",
+    "alt": "Join University student with his student ID card",
+    "order": 16,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-ju-17",
+    "album": "life-at-ju",
+    "type": "photo",
+    "src": "/images/home/life-17.jpg",
+    "alt": "Join University students at Arden University welcome event",
+    "order": 17,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-1",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/2X8yLzsykM4",
+    "youtubeId": "2X8yLzsykM4",
+    "poster": "/images/home/short-1.jpg",
+    "alt": "Join University YouTube short 1",
+    "title": "Untitled #shorts",
+    "caption": "At Join University",
+    "order": 1,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-2",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/zEUDJqqEM2k",
+    "youtubeId": "zEUDJqqEM2k",
+    "poster": "/images/home/short-2.jpg",
+    "alt": "Join University YouTube short 2",
+    "title": "Untitled #shorts",
+    "caption": "Free University Support",
+    "order": 2,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-3",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/myzUHwbelPg",
+    "youtubeId": "myzUHwbelPg",
+    "poster": "/images/home/short-3.jpg",
+    "alt": "Join University YouTube short 3",
+    "title": "Want to study with us?",
+    "caption": "Apply With Confidence",
+    "order": 3,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-4",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/XWkdnKk0A0c",
+    "youtubeId": "XWkdnKk0A0c",
+    "poster": "/images/home/short-4.jpg",
+    "alt": "Join University YouTube short 4",
+    "title": "Calling All Mums",
+    "caption": "Flexible Schedules",
+    "order": 4,
+    "isPublished": true
+  }
+]

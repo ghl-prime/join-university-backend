@@ -1,0 +1,63 @@
+[
+  {
+    "key": "site",
+    "name": "Join University",
+    "shortName": "Join University",
+    "title": "Join University, Free Expert UK University Guidance",
+    "description": "Join University provides free, personalised guidance to help you choose the right course, apply with confidence, and succeed at top UK universities.",
+    "url": "https://joinuniversity.org.uk",
+    "locale": "en_GB",
+    "founded": 2017,
+    "phone": {
+      "display": "+442071836569",
+      "href": "tel:+442071836569"
+    },
+    "phones": [
+      {
+        "display": "+442071836569",
+        "href": "tel:+442071836569"
+      },
+      {
+        "display": "+442071836855",
+        "href": "tel:+442071836855"
+      }
+    ],
+    "email": "info@joinuniversity.org.uk",
+    "address": "G21, ExpressWay, 1 Dock Rd, London E16 1AH, United Kingdom",
+    "whatsapp": {
+      "display": "+442071836569",
+      "number": "442071836569",
+      "href": "https://wa.me/442071836569"
+    },
+    "companyRegistration": "UK Company Reg. No: 10616261 And VAT Reg. No: 379530464",
+    "developer": "Developed by Octopi Digital LLC",
+    "socials": {
+      "facebook": "https://www.facebook.com/joinuniversityuk",
+      "instagram": "https://www.instagram.com/joinuniversityuk/",
+      "youtube": "https://www.youtube.com/@LondonLanguageClub",
+      "linkedin": "https://www.linkedin.com/company/londonlanguageclub/",
+      "tiktok": "https://www.tiktok.com/@joinuniversityuk"
+    },
+    "youtubeShorts": "https://www.youtube.com/@LondonLanguageClub/shorts",
+    "googleReviews": {
+      "rating": "4.9",
+      "count": "562 Google reviews",
+      "url": "https://www.google.com/search?q=London+Language+Club+reviews",
+      "name": "Join University",
+      "avatar": {
+        "src": "/images/home/reviews/ju-profile.webp",
+        "alt": "Join University on Google"
+      },
+      "writeReviewLabel": "Write a review"
+    },
+    "businessHours": [
+      "10am to 6pm (GMT)",
+      "Monday to Sunday"
+    ],
+    "defaultOgImage": {
+      "src": "/images/shared/graduate.webp",
+      "alt": "Join University"
+    },
+    "themeColor": "#1B285A"
+  }
+]

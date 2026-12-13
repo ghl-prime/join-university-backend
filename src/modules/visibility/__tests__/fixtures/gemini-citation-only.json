@@ -1,0 +1,10 @@
+{
+  "candidates": [
+    {
+      "content": { "parts": [{ "text": "NCUK courses are offered at several UK study centres and partner schools." }] },
+      "groundingMetadata": {
+        "groundingChunks": [{ "web": { "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/CCC", "title": "londonlanguageclub.co.uk" } }]
+      }
+    }
+  ]
+}

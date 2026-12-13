@@ -1,0 +1,3785 @@
+[
+  {
+    "slug": "home",
+    "title": "Home",
+    "path": "/",
+    "sections": {
+      "homeAbout": {
+        "eyebrow": "About Join University",
+        "eyebrowHref": "/about-us",
+        "title": "Why Students Choose Join University",
+        "teamImage": {
+          "src": "/images/home/advisors.webp",
+          "alt": "Join University education advisors"
+        },
+        "progress": [
+          {
+            "label": "University Admissions Success",
+            "value": 95
+          },
+          {
+            "label": "Application & Compliance Accuracy",
+            "value": 99
+          },
+          {
+            "label": "One-to-One Counselling Satisfaction",
+            "value": 98
+          }
+        ],
+        "lead": {
+          "before": "We provide free, personalised guidance to help you choose the right course, ",
+          "link": {
+            "label": "apply with confidence",
+            "href": "/courses"
+          },
+          "after": ", and succeed at top UK universities."
+        },
+        "cardsTop": [
+          {
+            "iconSrc": "/images/icons/about-end-to-end.svg",
+            "title": "End-to-End Guidance",
+            "description": "We handle every step of your application."
+          },
+          {
+            "iconSrc": "/images/icons/about-diverse-team.svg",
+            "title": "Diverse Team",
+            "description": "Friendly consultants with global expertise."
+          }
+        ],
+        "collabImage": {
+          "src": "/images/shared/students-collaborating.webp",
+          "alt": "Students collaborating with advisor"
+        },
+        "cardsBottom": [
+          {
+            "iconSrc": "/images/icons/about-proven-success.svg",
+            "title": "Proven Success",
+            "description": "Hundreds of students placed in top UK universities."
+          },
+          {
+            "iconSrc": "/images/icons/about-established.svg",
+            "title": "Established in 2017",
+            "description": "Years of experience with international admissions."
+          }
+        ],
+        "cta": {
+          "label": "More About Us",
+          "href": "/about-us"
+        },
+        "badge": {
+          "title": "Established in 2017",
+          "subtitle": "UK university admissions"
+        },
+        "secondaryCta": {
+          "label": "Book a Free Consultation",
+          "href": "/contact"
+        },
+        "photo": {
+          "src": "/images/about-1.webp",
+          "alt": "Students discussing their course options"
+        },
+        "insetPhoto": {
+          "src": "/images/friends-on-campus.webp",
+          "alt": "Join University students together"
+        },
+        "establishedLabel": "Established"
+      },
+      "homeHero": {
+        "videoSrc": "/videos/hero.mp4",
+        "poster": {
+          "src": "/images/shared/students-corridor.webp",
+          "alt": "University students talking in a corridor"
+        },
+        "unmuteLabel": "Tap to Unmute",
+        "backdrop": {
+          "src": "/images/courses/hero-campus.webp",
+          "alt": ""
+        }
+      },
+      "homeIntroHeadline": "Join University: Find Your Perfect UK University Course - Free Expert Guidance",
+      "homeStats": [
+        {
+          "label": "Successfully Enrolled",
+          "value": "1,000+",
+          "caption": "Across UK Universities"
+        },
+        {
+          "label": "Languages Supported",
+          "value": "15+",
+          "caption": "For Global Students"
+        },
+        {
+          "label": "UK Universities & Colleges",
+          "value": "50+",
+          "caption": "Trusted Partnerships"
+        },
+        {
+          "label": "Years of Experience",
+          "value": "8+",
+          "caption": "In Student Recruitment"
+        }
+      ],
+      "homeStatsBackdrop": {
+        "src": "/images/shared/students-corridor.webp",
+        "alt": "University students talking in a corridor"
+      },
+      "keyServices": {
+        "eyebrow": "Our Key Services",
+        "title": "Take The Next Step Towards Your UK University Journey",
+        "description": "We make admissions simple with free guidance, multilingual support and trusted partnerships across the UK.",
+        "items": [
+          {
+            "iconSrc": "/images/icons/finding-university.svg",
+            "title": "Finding the Right University",
+            "description": "We match you with universities that fit your career goals and budget."
+          },
+          {
+            "iconSrc": "/images/icons/course-selection.svg",
+            "title": "Course Selection",
+            "description": "Explore programmes tailored to your future.",
+            "href": "/courses"
+          },
+          {
+            "iconSrc": "/images/icons/document-preparation.svg",
+            "title": "Document Preparation",
+            "description": "Hassle-free documentation and compliance checking.",
+            "href": "/services"
+          },
+          {
+            "iconSrc": "/images/icons/interview-preparation.svg",
+            "title": "Interview Preparation",
+            "description": "Build confidence with mock interviews and coaching."
+          },
+          {
+            "iconSrc": "/images/icons/preparation-classes.svg",
+            "title": "Preparation Classes",
+            "description": "Get ready for academic and language requirements."
+          },
+          {
+            "iconSrc": "/images/icons/one-to-one-counselling.svg",
+            "title": "One-to-One Counselling",
+            "description": "Personalised support for your journey.",
+            "href": "/contact"
+          }
+        ],
+        "allLink": {
+          "label": "All services",
+          "href": "/services"
+        }
+      },
+      "lifeAtJu": {
+        "title": "Life at Join University",
+        "description": "Real moments, real community, real progress.",
+        "source": {
+          "collection": "gallery",
+          "album": "life-at-ju"
+        }
+      },
+      "studyFlexibly": {
+        "eyebrow": "Start Your Journey",
+        "title": "Study Flexibly and Build Your Future in the UK",
+        "subjects": [
+          "Business & Management",
+          "Computing & Technology",
+          "Health & Social Care",
+          "Psychology",
+          "Fashion & Creative Arts",
+          "Music and Performing Arts"
+        ],
+        "subjectsHref": "/courses",
+        "intro": "Choose from flexible class schedules and career-focused courses, with expert guidance and funding options to support your goals.",
+        "video": {
+          "title": "Join University",
+          "src": "/videos/ju-intro.mp4"
+        }
+      },
+      "subjectAreas": {
+        "eyebrow": "Subject Areas",
+        "title": "Explore Subject Areas by Interest",
+        "intro": "Explore courses from Business to Science and Arts. Choose what inspires you and start your UK journey.",
+        "rows": [
+          [
+            "foundation-degree-health-and-care-management-fdsc",
+            "foundation-degree-computing-and-digital-futures-fdsc",
+            "foundation-degree-business-and-innovation-fda",
+            "hnd-construction-management",
+            "hnd-digital-technologies-cyber-security",
+            "tourism-and-events-management-fda",
+            "foundation-degree-hospitality-and-event-management-fda"
+          ],
+          [
+            "bsc-hons-digital-marketing-and-management",
+            "bsc-hons-supply-chain-management",
+            "ba-hons-criminology-and-psychology",
+            "bsc-hons-project-management",
+            "bsc-hons-psychology",
+            "bsc-hons-computing",
+            "llb-hons-law",
+            "bsc-hons-accounting-and-finance",
+            "ba-hons-graphic-design"
+          ]
+        ],
+        "cardCta": "more details",
+        "cta": {
+          "label": "Explore Subjects",
+          "href": "/courses"
+        }
+      },
+      "testimonials": {
+        "eyebrow": "Testimonials",
+        "title": "Read More Reviews on Google",
+        "summary": {
+          "name": "Join University",
+          "avatar": {
+            "src": "/images/home/reviews/ju-profile.webp",
+            "alt": "Join University on Google"
+          },
+          "writeReview": "Write a review"
+        },
+        "readMore": "Read more",
+        "source": {
+          "collection": "testimonials"
+        },
+        "intro": "Real reviews from students we’ve guided into UK universities."
+      },
+      "videoShorts": {
+        "title": "Find Out More About Us",
+        "description": "Explore helpful insights, experiences, and opportunities shared by our community.",
+        "cta": {
+          "label": "See More Videos"
+        },
+        "source": {
+          "collection": "gallery",
+          "album": "video-shorts"
+        }
+      },
+      "whyChooseBanner": {
+        "title": "Why Students Choose Join University",
+        "textBefore": "At ",
+        "link": {
+          "label": "Join University",
+          "href": "/about-us"
+        },
+        "textAfter": ", we support students at every stage of their UK university course journey – from choosing the right course and preparing applications to verifying documents and getting ready for interviews. Our experienced team provides personalised guidance to help each student find the university that best fits their goals, interests, and qualifications.",
+        "cta": {
+          "label": "About Us",
+          "href": "/about-us"
+        },
+        "image": {
+          "src": "/images/shared/graduate.webp",
+          "alt": "UK university graduate"
+        }
+      },
+      "featuredCoursesSection": {
+        "intro": "Explore courses from Business to Science and Arts. Choose what inspires you and start your UK journey.",
+        "cardCta": "More Details",
+        "cta": {
+          "label": "Explore Subjects",
+          "href": "/courses"
+        }
+      },
+      "keyServicesDetails": {
+        "cta": {
+          "label": "Contact us",
+          "href": "/contact"
+        },
+        "descriptions": {
+          "Finding the Right University": "We match you with universities that fit your career goals and budget, so you can compare your options with confidence before you apply.",
+          "Course Selection": "Explore programmes tailored to your future. We help you understand what each course involves so you choose the one that suits you.",
+          "Document Preparation": "Hassle-free documentation and compliance checking. We review your paperwork so your application is complete when you submit it.",
+          "Interview Preparation": "Build confidence with mock interviews and coaching, so you know what to expect and can present yourself clearly on the day.",
+          "Preparation Classes": "Get ready for academic and language requirements with classes that help you reach the standard your chosen course expects.",
+          "One-to-One Counselling": "Personalised support for your journey, with an advisor who talks through your plans and guides you at every step."
+        }
+      },
+      "whyChooseSteps": {
+        "image": {
+          "src": "/images/home/why-choose.webp",
+          "alt": "Graduate holding a mortarboard up outside a university building"
+        },
+        "steps": [
+          "Choose the right course",
+          "Prepare your application",
+          "Verify your documents",
+          "Get ready for interviews"
+        ]
+      },
+      "studentJourney": {
+        "eyebrow": "Your Student Journey",
+        "title": "From One Message To Your First Day On Campus",
+        "description": "Every Join University student follows the same route, and you never walk it alone. Scroll to see what happens after you get in touch.",
+        "stops": [
+          {
+            "word": "Hello",
+            "title": "Send us a message",
+            "body": "Fill in the enquiry form, call us or message us on WhatsApp. An advisor replies within one working day.",
+            "time": "Day 1",
+            "visual": "form",
+            "image": null
+          },
+          {
+            "word": "Talk",
+            "title": "Free one-to-one consultation",
+            "body": "We talk through your goals, grades, budget and English level, in person, by phone or on video, in your language.",
+            "time": "Week 1",
+            "visual": "photo",
+            "image": {
+              "src": "/images/home/advisors.webp",
+              "alt": "Join University advisors meeting a student"
+            }
+          },
+          {
+            "word": "Match",
+            "title": "Find the right course",
+            "body": "We shortlist UK universities and courses that fit you, and explain entry requirements and student finance.",
+            "time": "Week 1 to 2",
+            "visual": "match",
+            "image": null
+          },
+          {
+            "word": "Apply",
+            "title": "Apply together",
+            "body": "We help with your personal statement, check every document and submit your application with you.",
+            "time": "Week 2 to 4",
+            "visual": "checklist",
+            "image": null
+          },
+          {
+            "word": "Offer",
+            "title": "Receive your offer",
+            "body": "The university reviews your application. We coach you for interviews and tests until the offer arrives.",
+            "time": "Week 4 to 8",
+            "visual": "offer",
+            "image": null
+          },
+          {
+            "word": "Ready",
+            "title": "Prepare and enrol",
+            "body": "Student finance, accommodation and enrolment, sorted step by step so nothing is missed before you start.",
+            "time": "Before term",
+            "visual": "photo",
+            "image": {
+              "src": "/images/shared/students-corridor.webp",
+              "alt": "Students walking along a university corridor"
+            }
+          },
+          {
+            "word": "Campus",
+            "title": "Start at university",
+            "body": "Your first day as a UK university student. We stay in touch through your studies, and after.",
+            "time": "Day one",
+            "visual": "destination",
+            "image": {
+              "src": "/images/shared/uk-campus.webp",
+              "alt": "A UK university campus"
+            }
+          }
+        ],
+        "form": {
+          "name": "Amara Okafor",
+          "course": "BSc Business Management",
+          "button": "Send enquiry",
+          "sent": "Enquiry sent"
+        },
+        "matches": [
+          "Business",
+          "Health & Social Care",
+          "Computing",
+          "Psychology",
+          "Law"
+        ],
+        "checklist": [
+          "Course chosen",
+          "Personal statement",
+          "Documents checked",
+          "Application submitted"
+        ],
+        "offer": {
+          "university": "University offer",
+          "status": "Offer received",
+          "line": "We are pleased to offer you a place on"
+        },
+        "cta": {
+          "label": "Start Your Journey",
+          "href": "/contact"
+        },
+        "secondaryCta": {
+          "label": "Book An Appointment",
+          "href": "/contact"
+        }
+      },
+      "homeFaq": {
+        "eyebrow": "FAQs",
+        "title": "Questions Students Ask Us",
+        "description": "Quick answers about our free guidance, the courses we cover and how to get started.",
+        "items": [
+          {
+            "question": "Is Join University’s guidance really free?",
+            "answer": "Yes. Your consultation, course matching and application support are all free for students."
+          },
+          {
+            "question": "Who can apply through Join University?",
+            "answer": "We support UK learners and international students from across Europe, Asia, Africa and the Middle East who want to study at a UK university or college."
+          },
+          {
+            "question": "What can I study?",
+            "answer": "Undergraduate and postgraduate degrees, foundation degrees, HNC/HND and degree apprenticeships across subjects such as Business, Law, Health & Social Care, Computing, Hospitality and Psychology. Browse every course on our Courses page."
+          },
+          {
+            "question": "Can I get advice in my own language?",
+            "answer": "Yes. Our multilingual advisers support students in more than 15 languages, so you can talk through courses, applications and visas in the language you are most comfortable with."
+          },
+          {
+            "question": "Do you help with documents and interviews?",
+            "answer": "Yes. We help you prepare and check your documents before you apply, support your personal statement and run interview preparation so you know what to expect."
+          },
+          {
+            "question": "How do I get started?",
+            "answer": "Fill in the enquiry form, call us or message us on WhatsApp to book a free one-to-one consultation, at our London office, by phone or on video."
+          }
+        ]
+      },
+      "whyChooseJourney": {
+        "degreeLabel": "I want to study",
+        "careerLabel": "I want to become",
+        "stepDetails": [
+          "We match courses to your goals, grades and budget.",
+          "We prepare and submit your application with you.",
+          "We check every document so nothing holds you back.",
+          "Mock interviews and coaching so you feel ready."
+        ],
+        "stepTimes": {
+          "default": [
+            "1 week",
+            "2 to 3 weeks",
+            "1 to 2 weeks",
+            "1 week"
+          ],
+          "Postgraduate": [
+            "1 to 2 weeks",
+            "3 to 4 weeks",
+            "2 weeks",
+            "1 to 2 weeks"
+          ],
+          "Undergraduate": [
+            "1 week",
+            "2 to 3 weeks",
+            "1 to 2 weeks",
+            "1 week"
+          ],
+          "FdA/FdSc": [
+            "1 week",
+            "2 weeks",
+            "1 week",
+            "1 week"
+          ],
+          "HNC/HND": [
+            "1 week",
+            "2 weeks",
+            "1 week",
+            "1 week"
+          ]
+        },
+        "careers": {
+          "Business & Management": "Business Manager",
+          "Computing & Technology": "Software Engineer",
+          "Health & Social Care": "Healthcare Manager",
+          "Hospitality & Tourism": "Hotel & Events Manager",
+          "Fashion & Creative Arts": "Graphic Designer",
+          "Psychology": "Psychologist",
+          "Music and Performing Arts": "Performing Artist",
+          "Law": "Lawyer",
+          "Construction & Built Environment": "Construction Manager",
+          "Foundation & Pathways": "University Graduate"
+        },
+        "eyebrow": "Your Journey With Join University",
+        "stepItems": [
+          [
+            "One-to-one consultation",
+            "Course shortlist",
+            "Budget and location fit"
+          ],
+          [
+            "Personal statement review",
+            "Application forms",
+            "Deadline tracking"
+          ],
+          [
+            "Transcripts",
+            "References",
+            "Compliance check"
+          ],
+          [
+            "Mock interviews",
+            "Feedback",
+            "Coaching"
+          ]
+        ],
+        "goal": {
+          "titlePrefix": "Your goal: ",
+          "text": "Begin your {level} studies in the UK on the path to becoming a {career}.",
+          "time": "Your goal",
+          "items": [
+            "Offer accepted",
+            "Career path planned",
+            "Ongoing support"
+          ]
+        },
+        "consultCta": {
+          "label": "Book a Free Consultation",
+          "href": "/contact"
+        },
+        "destinationCta": {
+          "label": "View this course",
+          "fallbackHref": "/courses"
+        }
+      },
+      "homeStatsIntro": {
+        "eyebrow": "Join University in Numbers",
+        "title": "Results Our Students Can Count On",
+        "text": "Since 2017 we have guided students from every corner of the world into UK universities, in their own language and at no cost to them.",
+        "cta": {
+          "label": "Book a Free Consultation",
+          "href": "/contact"
+        }
+      },
+      "heroBanner": {
+        "badge": "Free expert guidance · Since 2017",
+        "title": {
+          "before": "Find your perfect ",
+          "highlight": "UK university",
+          "after": " course"
+        },
+        "text": "Free, personalised guidance to help you choose the right course, apply with confidence, and succeed at top UK universities, in your own language.",
+        "primaryCta": {
+          "label": "Start My FREE Consultation",
+          "href": "#consultation"
+        },
+        "secondaryCta": {
+          "label": "Explore Courses",
+          "href": "#courses"
+        },
+        "reviewsLabel": "Google reviews",
+        "intakesLabel": "Upcoming intakes",
+        "whatsapp": {
+          "eyebrow": "Questions?",
+          "label": "Chat on WhatsApp"
+        },
+        "slides": [
+          {
+            "src": "/images/hero/hero-campus.webp",
+            "alt": "",
+            "position": "object-[60%_45%]"
+          },
+          {
+            "src": "/images/hero/hero-students.webp",
+            "alt": "",
+            "position": "object-[50%_30%]"
+          },
+          {
+            "src": "/images/hero/hero-library.webp",
+            "alt": "",
+            "position": "object-[70%_50%]"
+          },
+          {
+            "src": "/images/hero/hero-medical.webp",
+            "alt": "",
+            "position": "object-[50%_35%]"
+          }
+        ]
+      },
+      "trustBand": {
+        "eyebrow": "Rated by our students",
+        "title": "Trusted by students across London",
+        "text": "Independent feedback from the students we’ve guided through UK university admissions.",
+        "google": {
+          "label": "Google Reviews",
+          "caption": "reviews from our students",
+          "link": "Read reviews"
+        },
+        "cards": [
+          {
+            "label": "Counselling",
+            "value": "98%",
+            "caption": "one-to-one counselling satisfaction",
+            "quote": "“Extremely helpful and understanding throughout the process.”"
+          },
+          {
+            "label": "Admissions",
+            "value": "95%",
+            "caption": "university admissions success",
+            "quote": "“A dream come true, thanks entirely to Petruta’s guidance.”"
+          }
+        ]
+      },
+      "consultation": {
+        "eyebrow": "Get in touch · Free consultations",
+        "title": {
+          "before": "Book your ",
+          "highlight": "FREE",
+          "after": " consultation today"
+        },
+        "text": "Enter your details and our expert counsellors will reach out to discuss the next steps. Best part? Our support is completely free.",
+        "perks": [
+          "Personalised course & university shortlist",
+          "Application and document checks",
+          "Interview preparation and coaching",
+          "Support in your own language"
+        ],
+        "whatsappText": "Chat with an advisor",
+        "form": {
+          "eyebrow": "Free consultation",
+          "title": "Tell us about your plans",
+          "text": "Takes under a minute. No fees, no obligation."
+        },
+        "trust": [
+          {
+            "title": "Since 2017",
+            "text": "Advising students"
+          },
+          {
+            "title": "100% free",
+            "text": "No obligation"
+          }
+        ]
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "about-us",
+    "title": "About Us",
+    "path": "/about-us",
+    "sections": {
+      "aboutFaq": {
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is Join University and what do you do?",
+            "answer": "Join University is an educational representative connecting students with leading UK universities and colleges, offering free guidance and admissions support."
+          },
+          {
+            "question": "Is Join University’s guidance service free for students?",
+            "answer": "Yes, our consultation, course matching, and application support services are completely free for students."
+          },
+          {
+            "question": "Which countries do you recruit students from?",
+            "answer": "We support both UK domestic learners and international students from across Europe, Asia, Africa, and the Middle East."
+          },
+          {
+            "question": "How does Join University match me with the right UK university?",
+            "answer": "Our advisors review your academic background, career goals, and preferred study mode to recommend the best-fit universities and programmes."
+          },
+          {
+            "question": "How many students has Join University helped, and what is your success rate?",
+            "answer": "Since 2017, Join University has guided hundreds of students into UK universities with a consistently high enrolment success rate."
+          }
+        ]
+      },
+      "aboutOverview": {
+        "matrix": [
+          {
+            "icon": {
+              "src": "/images/about/icons/uk-student-recruitment.webp",
+              "width": 63,
+              "height": 63
+            },
+            "title": "UK Student Recruitment",
+            "description": "Connecting students with leading universities and colleges across the United Kingdom.",
+            "tone": "light"
+          },
+          {
+            "icon": {
+              "src": "/images/about/icons/guidance-support.webp",
+              "width": 50,
+              "height": 62
+            },
+            "title": "Guidance & Support",
+            "description": "Helping students make informed decisions about their study options and university choices in the UK.",
+            "tone": "navy",
+            "backdrop": "/images/about/matrix-backdrop.webp"
+          },
+          {
+            "icon": {
+              "src": "/images/about/icons/application-assistance.webp",
+              "width": 50,
+              "height": 50
+            },
+            "title": "Application Assistance",
+            "description": "Assisting students in navigating the admission formalities smoothly.",
+            "tone": "dark",
+            "backdrop": "/images/about/application-assistance.webp",
+            "poppinsTitle": true
+          },
+          {
+            "icon": {
+              "src": "/images/about/icons/independent-advice.webp",
+              "width": 63,
+              "height": 63
+            },
+            "title": "Independent & Honest Advice",
+            "description": "Providing transparent, unbiased guidance on UK universities, entry requirements, and available programmes.",
+            "tone": "frosted",
+            "backdrop": "/images/about/honest-advice.webp"
+          }
+        ],
+        "eyebrow": "About Join University",
+        "title": "Join University Guiding Students Towards UK Universities",
+        "paragraphs": {
+          "firstBefore": "Founded in 2017, the ",
+          "firstHighlight": {
+            "label": "Join University",
+            "href": "/"
+          },
+          "firstAfter": " serves as an educational representative for several prestigious colleges and universities, facilitating student recruitment across the globe. Our role involves guiding potential students in making well-informed decisions about their choice of study and assisting them in navigating the formalities associated with applying for admission to their preferred institutions.",
+          "second": "We are dedicated to offering independent and honest advice to prospective students regarding colleges, universities, and their respective programmes."
+        },
+        "supportLabel": "Get Support",
+        "supportIcon": "/images/about/icons/get-support.svg"
+      },
+      "aboutStats": [
+        {
+          "label": "Successfully Enrolled",
+          "value": "1,000+",
+          "caption": "Across UK Universities"
+        },
+        {
+          "label": "Languages Supported",
+          "value": "15+",
+          "caption": "For Global Students"
+        },
+        {
+          "label": "UK Universities & Colleges",
+          "value": "50+",
+          "caption": "Trusted Partnerships"
+        },
+        {
+          "label": "Years of Experience",
+          "value": "8+",
+          "caption": "In Student Recruitment"
+        }
+      ],
+      "careerOpportunity": {
+        "eyebrow": "Career Opportunity",
+        "title": "Build Your Career with the University of Greater Manchester",
+        "textBefore": "Want to move forward in your career and secure better job opportunities? Join the University of Greater Manchester (Manchester campus) and ",
+        "link": {
+          "label": "choose a course",
+          "href": "/courses"
+        },
+        "textAfter": " that aligns with your goals. Study just two days a week with fully funded, flexible classes and career-focused programmes designed to support real-world progression. The upcoming intake is now open, and places are limited, so early applications are encouraged.",
+        "cta": {
+          "label": "Apply Now",
+          "href": "/contact"
+        },
+        "video": {
+          "src": "/videos/university-of-greater-manchester.mp4",
+          "label": "University of Greater Manchester upcoming intake"
+        }
+      },
+      "missionVision": {
+        "eyebrow": "Our Mission & Vision",
+        "crest": {
+          "src": "/images/brand/ju-crest.svg",
+          "alt": "Join University crest"
+        },
+        "title": "Helping You Step Into a Brighter Future",
+        "mission": {
+          "title": "Our Mission",
+          "text": "At Join University, our mission is to empower students in pursuing higher education by providing expert guidance, transparent information, and personalised assistance throughout the admission process."
+        },
+        "vision": {
+          "title": "Our Vision",
+          "text": "Our vision is to be the premier educational representative, fostering a community where aspiring minds receive transparent, honest advice. We aspire to continue facilitating seamless student recruitment, empowering individuals to step into a brighter future."
+        }
+      },
+      "qualityAssurance": {
+        "eyebrow": "Quality Assurance",
+        "title": "Guiding Students Towards Academic Success",
+        "text": "At Join University, we carefully review every application and provide complete support for all required documentation. Tailored preparation and aptitude-based placement help students transition smoothly and achieve success.",
+        "video": {
+          "src": "/videos/sunderland-upcoming-intake.mp4",
+          "label": "University of Sunderland in London upcoming intake"
+        }
+      },
+      "studentPortfolio": {
+        "eyebrow": "Student Portfolio",
+        "title": "Celebrating The Success of Our UK-Bound Students",
+        "description": "Welcoming learners from diverse nationalities and backgrounds, we empower them to achieve success at top universities across the United Kingdom.",
+        "bulletIcon": "/images/about/icons/flag-bullet.svg",
+        "points": [
+          "Join University’s vibrant and welcoming student community reflects a rich mix of learners who have chosen to study in the UK.",
+          "Our diverse portfolio includes students from various cultural and ethnic backgrounds, proudly celebrating inclusivity and global representation.",
+          "This supportive environment highlights equality, opportunity, and academic success, helping every student thrive in their UK education journey."
+        ],
+        "image": {
+          "src": "/images/about/student-portfolio.webp",
+          "alt": "Diverse group of UK-bound university students"
+        }
+      },
+      "uniqueApproach": {
+        "eyebrow": "Our Unique Approach",
+        "title": "Shaping Futures Through Personalised Guidance",
+        "description": "Connecting students with the right universities while providing personalised guidance, ethical practice, and comprehensive support.",
+        "items": [
+          {
+            "icon": {
+              "src": "/images/about/icons/student-alignment.svg",
+              "width": 32,
+              "height": 46
+            },
+            "title": "Student Alignment",
+            "description": "Carefully matching each student with the right university for their goals."
+          },
+          {
+            "icon": {
+              "src": "/images/about/icons/inclusive-support.svg",
+              "width": 46,
+              "height": 46
+            },
+            "title": "Inclusive Support",
+            "description": "Providing full guidance for a smooth transition to their chosen college."
+          },
+          {
+            "icon": {
+              "src": "/images/about/icons/ethics-diversity.svg",
+              "width": 45,
+              "height": 46
+            },
+            "title": "Ethics & Diversity",
+            "description": "Fostering an inclusive culture that values every student’s unique needs."
+          },
+          {
+            "icon": {
+              "src": "/images/about/icons/future-success.svg",
+              "width": 60,
+              "height": 45
+            },
+            "title": "Future Success",
+            "description": "Going above and beyond to pave the way for every student towards a successful future."
+          }
+        ]
+      },
+      "aboutIntro": {
+        "eyebrow": "About Join University",
+        "title": "Guiding Students Towards UK Universities Since 2017",
+        "description": "Join University is an educational representative for colleges and universities across the UK. We help students choose the right course and apply with confidence, with free, independent advice from the first conversation to enrolment day.",
+        "primaryCta": {
+          "label": "Get Support",
+          "href": "/contact"
+        },
+        "secondaryCta": {
+          "label": "Explore Courses",
+          "href": "/courses"
+        },
+        "photos": {
+          "main": {
+            "src": "/images/home/services-bg.webp",
+            "alt": "A UK university campus building across a lawn"
+          },
+          "side": {
+            "src": "/images/home/life-17.jpg",
+            "alt": "Join University students at an Arden University welcome event"
+          }
+        },
+        "mainCaption": "Our students outside a partner university",
+        "card": {
+          "crest": {
+            "src": "/images/brand/ju-crest.svg",
+            "alt": ""
+          },
+          "name": "Join University",
+          "since": "Est. 2017, London",
+          "badge": "UK admissions",
+          "cta": {
+            "label": "Talk to an adviser",
+            "href": "/contact"
+          }
+        },
+        "points": [
+          "Free, independent advice",
+          "Advisers who speak your language",
+          "Support until enrolment day"
+        ]
+      },
+      "aboutWhoWeAre": {
+        "eyebrow": "Who We Are",
+        "title": "Independent Advice for Every Step to a UK University",
+        "paragraphs": [
+          "Founded in 2017, Join University represents a network of colleges and universities and recruits students from the UK and around the world. We help you make a well-informed choice about what and where to study, then guide you through every admission formality.",
+          "Our advice is independent and honest. We explain entry requirements, study modes and funding in plain language, and our multilingual advisers can talk it through in your own language."
+        ],
+        "missionLabel": "Our Mission",
+        "missionCta": {
+          "label": "Talk to an adviser",
+          "href": "/contact"
+        }
+      },
+      "aboutGallery": {
+        "eyebrow": "Our Community",
+        "title": "Life at Join University in Pictures",
+        "description": "Enrolment days, workshops and first days on campus. These are our students at the colleges and universities they chose with us.",
+        "photos": [
+          {
+            "src": "/images/home/life-1.jpg",
+            "alt": "Join University student at the University of Sunderland in London",
+            "caption": "University of Sunderland in London"
+          },
+          {
+            "src": "/images/home/life-15.jpg",
+            "alt": "Join University students holding their new student IDs",
+            "caption": "New student IDs"
+          },
+          {
+            "src": "/images/home/life-3.jpg",
+            "alt": "Join University students at a group workshop",
+            "caption": "Group workshop"
+          },
+          {
+            "src": "/images/home/life-14.jpg",
+            "alt": "Join University student at London College of Contemporary Arts",
+            "caption": "London College of Contemporary Arts"
+          },
+          {
+            "src": "/images/home/life-2.jpg",
+            "alt": "Join University students at enrolment",
+            "caption": "Enrolment day"
+          },
+          {
+            "src": "/images/home/life-16.jpg",
+            "alt": "Join University student with his student ID card",
+            "caption": "First week on campus"
+          },
+          {
+            "src": "/images/home/life-10.jpg",
+            "alt": "Join University student with her student ID",
+            "caption": "Student ID in hand"
+          },
+          {
+            "src": "/images/home/life-5.jpg",
+            "alt": "Join University students together at a partner college",
+            "caption": "Friends from day one"
+          }
+        ]
+      },
+      "aboutNetwork": {
+        "eyebrow": "Geographic Coverage",
+        "title": "Where Our Students Study",
+        "description": "Join University works with universities and colleges across the UK, with flexible entry options, a choice of campuses and a wide range of programmes.",
+        "institutions": [
+          {
+            "name": "University of Sunderland in London",
+            "note": "Join University students study at its London campus.",
+            "image": {
+              "src": "/images/home/life-1.jpg",
+              "alt": "Join University student outside the University of Sunderland in London"
+            }
+          },
+          {
+            "name": "Arden University",
+            "note": "Join University students at the Arden University welcome event.",
+            "image": {
+              "src": "/images/home/life-12.jpg",
+              "alt": "Join University student at Arden University"
+            }
+          },
+          {
+            "name": "London College of Contemporary Arts",
+            "note": "Join University students study at its London campus.",
+            "image": {
+              "src": "/images/home/life-14.jpg",
+              "alt": "Join University student at London College of Contemporary Arts"
+            }
+          }
+        ],
+        "networkCard": {
+          "value": "50+",
+          "label": "UK universities and colleges in our network",
+          "cta": {
+            "label": "Explore Courses",
+            "href": "/courses"
+          }
+        },
+        "footnote": "Courses, campuses and intake dates are confirmed with you during your free consultation."
+      },
+      "aboutHelp": {
+        "eyebrow": "What We Do",
+        "title": "Four Ways We Help You",
+        "cta": {
+          "label": "Our Services",
+          "href": "/services"
+        }
+      },
+      "aboutVisit": {
+        "eyebrow": "Visit Our Office",
+        "title": "Meet Our Advisers in London",
+        "description": "Book a free one-to-one consultation at our London office, by phone or on video. Bring your questions, your documents and your plans.",
+        "primaryCta": {
+          "label": "Book An Appointment",
+          "href": "/contact"
+        },
+        "secondaryCta": {
+          "label": "Explore Courses",
+          "href": "/courses"
+        },
+        "cardTitle": "Join University",
+        "offers": [
+          "Free one-to-one consultation",
+          "Course and university matching",
+          "Application and document support"
+        ]
+      },
+      "aboutHero": {
+        "text": "Independent, honest and free guidance for students choosing and applying to UK universities and colleges, since 2017."
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "courses",
+    "title": "Courses",
+    "path": "/courses",
+    "sections": {
+      "coursesPage": {
+        "hero": {
+          "title": "Courses",
+          "image": {
+            "src": "/images/courses/hero-campus.webp",
+            "alt": "UK University Campus"
+          }
+        },
+        "intro": {
+          "eyebrow": "Explore Subjects",
+          "title": "Discover Courses That Match Your Interests",
+          "description": "Browse our range of subjects and discover what excites you most. Explore courses tailored to your interests and career goals."
+        },
+        "searchPlaceholder": "Search Courses...",
+        "searchLabel": "Search Courses",
+        "searchButtonLabel": "Search Button",
+        "emptyState": "No courses match your search.",
+        "sidebar": {
+          "contactTitle": "Contact Details:",
+          "phones": [
+            {
+              "display": "+442071836569",
+              "href": "tel:+442071836569"
+            },
+            {
+              "display": "+442071836855",
+              "href": "tel:+442071836855"
+            }
+          ],
+          "hoursTitle": "Business Hours",
+          "hours": [
+            "9:00am to 6pm (GMT)",
+            "Monday to Sunday"
+          ],
+          "cta": {
+            "label": "Contact us",
+            "href": "/contact"
+          }
+        }
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "course-detail",
+    "title": "Course detail template",
+    "path": "/course/[slug]",
+    "sections": {
+      "courseDetailPage": {
+        "hero": {
+          "image": {
+            "src": "/images/courses/course-hero.webp",
+            "alt": "Students in a meeting room"
+          }
+        },
+        "fallbackTabs": {
+          "about": "About",
+          "quickFacts": "Quick facts",
+          "quickFactsTitle": "Academic Journey",
+          "durationLabel": "Duration"
+        },
+        "interested": {
+          "title": "Interested in this course?",
+          "description": "We’re here to help you take the next step in your educational journey. Contact us for more information or to apply for this course."
+        },
+        "applyCta": {
+          "label": "Apply Now",
+          "href": "/contact"
+        },
+        "contactCta": {
+          "label": "Contact us",
+          "href": "/contact"
+        }
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "medical-foundation",
+    "title": "Medical Foundation",
+    "path": "/medical-foundation",
+    "sections": {
+      "applicationJourney": {
+        "eyebrow": "How to Apply",
+        "title": "Your Step-By-Step Application Journey",
+        "description": "Join University guides you through every stage, from first enquiry to arriving in the UK. Here's what to expect.",
+        "steps": [
+          {
+            "badge": "/images/medical-foundation/steps/1.webp",
+            "title": "Complete Application",
+            "description": "Fill in the online form with your basic academic and personal details."
+          },
+          {
+            "badge": "/images/medical-foundation/steps/2.webp",
+            "title": "Pre-Assessment",
+            "description": "Attend a short interview or academic screening to assess suitability."
+          },
+          {
+            "badge": "/images/medical-foundation/steps/3.webp",
+            "title": "Submit Qualifications",
+            "description": "Provide transcripts, certificates, and English test scores."
+          },
+          {
+            "badge": "/images/medical-foundation/steps/4.webp",
+            "title": "Get Offer Letter",
+            "description": "Receive a conditional or unconditional offer from Veritas Pathways."
+          },
+          {
+            "badge": "/images/medical-foundation/steps/5.webp",
+            "title": "Pay Deposit & Confirm",
+            "description": "Secure your place, apply for your visa, and confirm accommodation & arrival."
+          }
+        ],
+        "cta": {
+          "label": "Start My Application - Free",
+          "href": "/contact"
+        }
+      },
+      "coreModules": {
+        "eyebrow": "What You Will Study",
+        "title": "Core Modules & Subject Areas",
+        "description": "Master the language of medicine. Our curriculum integrates core sciences with English for Scientific Communication, ensuring you can debate complex ethics and present clinical findings with confidence.",
+        "items": [
+          {
+            "code": "MODULE 01",
+            "title": "Genes, Cells & Life Principles",
+            "description": "Explore cellular biology, genetics, and the fundamental building blocks of biological systems."
+          },
+          {
+            "code": "MODULE 02",
+            "title": "Atoms & Molecules",
+            "description": "Foundational inorganic chemistry for medical science."
+          },
+          {
+            "code": "MODULE 03",
+            "title": "Periodicity & Organic Chemistry",
+            "description": "Organic chemistry pathways and biochemical reactions."
+          },
+          {
+            "code": "MODULE 04",
+            "title": "Tissues & Systems",
+            "description": "Anatomy and human physiology across major organ systems."
+          },
+          {
+            "code": "MODULE 05",
+            "title": "Measurements & Maths For Medics",
+            "description": "Biostatistics, dosage calculations, and analytical methods used in clinical research."
+          },
+          {
+            "code": "MODULE 06",
+            "title": "Medicine & Disease",
+            "description": "Pathology and the introduction to clinical medicine."
+          },
+          {
+            "code": "MODULE 07",
+            "title": "Clinical & Diagnostic Investigations",
+            "description": "Laboratory diagnostics and evidence-based practice."
+          }
+        ]
+      },
+      "entryRequirements": {
+        "eyebrow": "Entry Requirements",
+        "title": "Do You Meet The Requirements?",
+        "description": "This programme welcomes international applicants from a wide range of educational backgrounds. Here's what you need:",
+        "groups": [
+          {
+            "title": "Academic Qualifications",
+            "items": [
+              "Completed secondary education with strong academic results",
+              "Subject-specific background may be required depending on programme",
+              "Recognised national and international qualifications accepted"
+            ]
+          },
+          {
+            "title": "English Language",
+            "items": [
+              "Minimum IELTS 5.5 overall (or equivalent)",
+              "TOEFL accepted",
+              "PTE Academic accepted",
+              "Pre-sessional English courses available if below requirement"
+            ]
+          },
+          {
+            "title": "International Students",
+            "items": [
+              "Country-specific qualifications accepted",
+              "Certified translations required if documents are not in English",
+              "Pre-sessional English support available",
+              "Visa and documentation guidance provided by Join University"
+            ]
+          }
+        ],
+        "bulletIcon": "/images/medical-foundation/icons/arrow-right.svg"
+      },
+      "medicalHero": {
+        "eyebrow": "Join University",
+        "title": "Medical Foundation Programme",
+        "text": "Secure your progression into competitive UK medical, dental, and life science degrees. Delivered in partnership with Veritas Pathways, this regulated foundation track bridges the gap between your current qualifications and medical school.",
+        "cta": {
+          "label": "Apply Now",
+          "href": "/contact"
+        },
+        "image": {
+          "src": "/images/medical-foundation/hero.webp",
+          "alt": "Medical foundation students"
+        }
+      },
+      "medicalReadyCta": {
+        "title": "Ready To Start Your Medical Journey?",
+        "text": "Book a free consultation with Join University team. We'll assess your background and map out the fastest route to your medical school goal.",
+        "primary": {
+          "label": "Book Free Consultation",
+          "href": "/contact"
+        },
+        "phone": {
+          "label": "Call +44 207 183 6569",
+          "href": "tel:+442071836569"
+        },
+        "eyebrow": "Free consultation",
+        "image": {
+          "src": "/images/medical-foundation/doctors.webp",
+          "alt": ""
+        }
+      },
+      "medicalStats": [
+        {
+          "iconSrc": "/images/medical-foundation/icons/stat-students.svg",
+          "value": "500+",
+          "label": "Students Enrolled"
+        },
+        {
+          "iconSrc": "/images/medical-foundation/icons/stat-partners.svg",
+          "value": "10+",
+          "label": "Partner Medical Schools"
+        },
+        {
+          "iconSrc": "/images/medical-foundation/icons/stat-experience.svg",
+          "value": "8+",
+          "label": "Years of Experience"
+        },
+        {
+          "iconSrc": "/images/medical-foundation/icons/stat-satisfaction.svg",
+          "value": "98%",
+          "label": "Student Satisfaction"
+        }
+      ],
+      "partnerSchools": {
+        "eyebrow": "Progression Universities",
+        "title": "Partner Medical Schools & Universities",
+        "description": "Your foundation qualification is recognised by a growing network of prestigious institutions. Not all programmes are available at all schools, contact us for details.",
+        "logos": [
+          {
+            "src": "/images/medical-foundation/partners/uclan.jpg",
+            "alt": "University of Central Lancashire (UCLan)",
+            "width": 256,
+            "height": 100
+          },
+          {
+            "src": "/images/medical-foundation/partners/buckingham.jpg",
+            "alt": "The University of Buckingham Medical School",
+            "width": 218,
+            "height": 98
+          },
+          {
+            "src": "/images/medical-foundation/partners/rcsi.jpg",
+            "alt": "RCSI University of Medicine and Health Sciences",
+            "width": 218,
+            "height": 100
+          },
+          {
+            "src": "/images/medical-foundation/partners/rcsi-ucd-malaysia.jpg",
+            "alt": "RCSI & UCD Malaysia Campus",
+            "width": 218,
+            "height": 98
+          },
+          {
+            "src": "/images/medical-foundation/partners/st-georges.jpg",
+            "alt": "St. George's University",
+            "width": 218,
+            "height": 100
+          },
+          {
+            "src": "/images/medical-foundation/partners/european-university-cyprus.jpg",
+            "alt": "European University Cyprus",
+            "width": 218,
+            "height": 100
+          },
+          {
+            "src": "/images/medical-foundation/partners/nicosia.jpg",
+            "alt": "University of Nicosia Medical School",
+            "width": 218,
+            "height": 100
+          },
+          {
+            "src": "/images/medical-foundation/partners/sarajevo-school.jpg",
+            "alt": "Sarajevo School of Science and Technology",
+            "width": 218,
+            "height": 100
+          },
+          {
+            "src": "/images/medical-foundation/partners/mua.jpg",
+            "alt": "Medical University of the Americas",
+            "width": 218,
+            "height": 100
+          },
+          {
+            "src": "/images/medical-foundation/partners/sunderland.webp",
+            "alt": "University of Sunderland",
+            "width": 250,
+            "height": 117
+          },
+          {
+            "src": "/images/medical-foundation/partners/idea-college.webp",
+            "alt": "IDEA College",
+            "width": 256,
+            "height": 121
+          }
+        ]
+      },
+      "programmeAudience": {
+        "eyebrow": "Programme Overview",
+        "title": "Who Is This Programme For?",
+        "description": "Designed especially for international students who need a strong academic bridge before entering medical or dental school.",
+        "items": [
+          {
+            "iconSrc": "/images/medical-foundation/icons/overview-doctors.svg",
+            "title": "Aspiring Doctors & Dentists",
+            "description": "Students aiming for undergraduate entry into Medicine (MBBS/MBChB) or Dentistry (BDS) programmes."
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/overview-healthcare.svg",
+            "title": "Healthcare Career Seekers",
+            "description": "Aiming for Pharmacy, Nursing, Physiotherapy, or Biomedical Science."
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/overview-academic.svg",
+            "title": "Students Needing Academic Prep",
+            "description": "Require structured preparation before entering university-level study."
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/overview-international.svg",
+            "title": "International Students",
+            "description": "Need English language support and application guidance for UK universities."
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/overview-support.svg",
+            "title": "Those Wanting Full Application Support",
+            "description": "Need guidance on UCAS, personal statements, and interviews."
+          }
+        ],
+        "image": {
+          "src": "/images/medical-foundation/doctors.webp",
+          "alt": "Medical doctors and students"
+        }
+      },
+      "programmeFacts": {
+        "image": {
+          "src": "/images/medical-foundation/location.webp",
+          "alt": ""
+        },
+        "items": [
+          {
+            "iconSrc": "/images/medical-foundation/icons/fact-location.svg",
+            "label": "Location",
+            "value": "London / Partner Campuses"
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/fact-duration.svg",
+            "label": "Duration",
+            "value": "24 Weeks / 12 Months"
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/fact-mode.svg",
+            "label": "Study Mode",
+            "value": "Full-time On Campus"
+          }
+        ]
+      },
+      "progressionPathways": {
+        "eyebrow": "Progression Pathways",
+        "title": "Where Can You Progress After Completing?",
+        "description": "Successfully completing this programme can lead to entry into a wide range of healthcare degrees, subject to meeting academic criteria set by the receiving institution.",
+        "items": [
+          {
+            "iconSrc": "/images/medical-foundation/icons/path-medicine.svg",
+            "title": "Medicine (MBBS)",
+            "description": "Full medical degree at UK & international schools"
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/path-dentistry.svg",
+            "title": "Dentistry (BDS)",
+            "description": "Dental degree programmes worldwide"
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/path-pharmacy.svg",
+            "title": "Pharmacy",
+            "description": "MPharm programmes at accredited schools"
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/path-physiotherapy.svg",
+            "title": "Physiotherapy",
+            "description": "BSc (Hons) Physiotherapy"
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/path-nursing.svg",
+            "title": "Nursing",
+            "description": "Adult, Mental Health & General Nursing degrees"
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/path-biomedical.svg",
+            "title": "Biomedical Science",
+            "description": "BSc Biomedical Science and research tracks"
+          }
+        ]
+      },
+      "studentExperience": {
+        "eyebrow": "Student Experience",
+        "title": "You're Supported Every Step Of The Way",
+        "description": "From academic mentoring to London orientation tours, we make your transition to UK university life as smooth as possible.",
+        "checkIcon": "/images/medical-foundation/icons/check.svg",
+        "columns": [
+          {
+            "title": "Academic Support Throughout the Programme",
+            "items": [
+              "Academic mentoring from subject specialists",
+              "Study skills workshops and coaching",
+              "Assignment guidance and feedback",
+              "Progression and career planning sessions",
+              "One-to-one counselling with Join University advisors"
+            ]
+          },
+          {
+            "title": "Orientation & Life in London",
+            "items": [
+              "London orientation tour for new students",
+              "University campus visits",
+              "Academic preparation induction sessions",
+              "Student readiness starter pack",
+              "Airport pickup assistance (on request)"
+            ]
+          }
+        ]
+      },
+      "whyChooseMedical": {
+        "eyebrow": "Why Choose Join University",
+        "title": "More Than A Foundation Course - A Springboard To Your Medical Career",
+        "description": "Join University combines Veritas Pathways' accredited academic programme with our expert admissions support to give you the complete package.",
+        "items": [
+          {
+            "iconSrc": "/images/medical-foundation/icons/why-pathways.svg",
+            "title": "Recognised Pathways to Medical Degrees",
+            "description": "Our NCFE-accredited programme provides academic eligibility to apply for degree programmes at the University of Buckingham Medical School, UCLan, RCSI, and other leading international institutions."
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/why-interview.svg",
+            "title": "Interview Mastery Coaching",
+            "description": "Medical schools require more than grades. Our expert coaches deliver mock interviews and personalised application advice so you walk in fully prepared."
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/why-research.svg",
+            "title": "Hands-On, Research-Driven Learning",
+            "description": "Design and complete your own biomedicine projects, experience that mirrors university-level research expectations and strengthens your application."
+          },
+          {
+            "iconSrc": "/images/medical-foundation/icons/why-language.svg",
+            "title": "We Speak Your Language",
+            "description": "Our multilingual team supports students in Bangla, Urdu, Hindi, Arabic, and 15+ other languages, so no question goes unanswered."
+          }
+        ],
+        "highlight": {
+          "iconSrc": "/images/medical-foundation/icons/why-guidance.svg",
+          "title": "Free End-To-End Admissions Guidance",
+          "description": "From choosing your programme and preparing documents to securing your visa and confirming accommodation, Join University guides you at every step, completely free of charge."
+        }
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "international-foundation-year",
+    "title": "International Foundation Year",
+    "path": "/international-foundation-year",
+    "sections": {
+      "ifyAlumni": {
+        "title": "NCUK International Foundation Year alumni!",
+        "description": "NCUK has supported thousands of students in their journey to study abroad with the International Foundation Year. These include students such as Victoria, who progressed to the UK to study Music Production at Leeds Beckett University!",
+        "phoneIconSrc": "/images/international-foundation-year/icons/phone-white.svg",
+        "cta": {
+          "label": "Call +44 207 183 6569",
+          "href": "tel:+442071836569"
+        },
+        "eyebrow": "Real student stories"
+      },
+      "ifyBenefits": {
+        "eyebrow": "NCUK International Foundation Year",
+        "title": "Key benefits",
+        "description": "*Subject to meeting the entry requirements of the receiving university.",
+        "items": [
+          {
+            "iconSrc": "/images/international-foundation-year/icons/award.svg",
+            "text": "Guaranteed* entry to one of 100+ NCUK University Partners worldwide."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/hands-helping.svg",
+            "text": "Get support throughout the entire university application process."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/globe.svg",
+            "text": "Choose from thousands of degree courses at universities in the UK, Australia, New Zealand, the USA, Canada and more."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/language.svg",
+            "text": "Benefit from our English for Academic Purposes module, which improves your reading, writing, speaking and listening skills and is accepted by universities in place of IELTS."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/book-open.svg",
+            "text": "Study modules that allow you to progress to your preferred degree subject."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/chalkboard-teacher.svg",
+            "text": "Learn from highly qualified teachers in small classes, so you get the support you need."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/clock.svg",
+            "text": "Complete the International Foundation Year in just 6 months."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/map-marker.svg",
+            "text": "Study in London at Veritas Pathways, with personal support from our academic and admissions teams."
+          }
+        ],
+        "highlight": {
+          "iconSrc": "/images/international-foundation-year/icons/star.svg",
+          "title": "98%",
+          "text": "of International Foundation Year students successfully complete their university degree. Source: NCUK"
+        }
+      },
+      "ifyHero": {
+        "eyebrow": "Delivered in partnership with NCUK – University Pathways",
+        "title": "International Foundation Year",
+        "text": "Accelerate your journey to an undergraduate degree at universities worldwide!",
+        "cta": {
+          "label": "Apply now",
+          "href": "/international-foundation-year-application"
+        },
+        "image": {
+          "src": "/images/international-foundation-year/hero.webp",
+          "alt": "International students studying together in a classroom"
+        }
+      },
+      "ifyJourney": {
+        "eyebrow": "Start your journey",
+        "title": "Get to where you want to be",
+        "description": "Start your journey to a world-class university and study the International Foundation Year today, with expert support and guidance every step of the way.",
+        "steps": [
+          {
+            "imageSrc": "/images/international-foundation-year/step-1.png",
+            "text": "Join the International Foundation Year at Veritas Pathways",
+            "title": "Join"
+          },
+          {
+            "imageSrc": "/images/international-foundation-year/step-2.png",
+            "text": "Improve your academic and English language skills by completing the International Foundation Year",
+            "title": "Build your skills"
+          },
+          {
+            "imageSrc": "/images/international-foundation-year/step-3.png",
+            "text": "Get a place at a leading university",
+            "title": "Progress to university"
+          },
+          {
+            "imageSrc": "/images/international-foundation-year/step-4.png",
+            "text": "Graduate with an internationally recognised degree, ready to succeed in your career",
+            "title": "Graduate"
+          }
+        ],
+        "cta": {
+          "label": "Apply Now",
+          "href": "/international-foundation-year-application"
+        }
+      },
+      "ifyOverview": {
+        "eyebrow": "Programme overview",
+        "title": "What is the International Foundation Year?",
+        "paragraphs": [
+          "The International Foundation Year is a pre-university foundation programme, designed with NCUK University Partners, that effectively prepares you for first-year university entry. By studying the International Foundation Year at Veritas Pathways, you will develop your subject knowledge, study skills and English language competency, allowing you to choose from thousands of degree courses across 100+ leading universities in the UK, Australia, New Zealand, the USA, Canada and more.",
+          "This document gives you an overview of what to expect from the International Foundation Year, including the aims of the programme, the modules offered, course structures, assessment methods and more. Click the button below to view it."
+        ],
+        "video": {
+          "youtubeId": "79cuxaeyIg8",
+          "title": "Study the NCUK International Foundation Year and progress to leading universities worldwide!"
+        },
+        "features": [
+          {
+            "iconSrc": "/images/international-foundation-year/icons/globe.svg",
+            "title": "Tailored for international students",
+            "text": "Tailored specifically for international students, the International Foundation Year offers a transformative educational experience."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/language.svg",
+            "title": "Confidence to thrive",
+            "text": "It is designed to give you the confidence to thrive at an international university, with a solid foundation in English language proficiency and the academic study skills that are essential for success in higher education."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/chalkboard-teacher.svg",
+            "title": "Expert teaching",
+            "text": "Delivered by Veritas Pathways in London in partnership with NCUK, the programme gives you expert teaching, small classes and personal support as you start your journey to university."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/graduation-cap.svg",
+            "title": "A stepping stone",
+            "text": "The International Foundation Year is structured not only to support your immediate success, but also to act as a stepping stone to a smooth transition into the first year of an undergraduate degree."
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/certificate.svg",
+            "title": "Independently benchmarked",
+            "text": "Ecctis has independently benchmarked the NCUK International Foundation Year as comparable to the following secondary education qualifications: GCE A Level (United Kingdom), Hong Kong Diploma of Secondary Education (HKDSE), Advanced Placement (United States), Senior Secondary School Certificate of Education (Australia) and Alberta High School Diploma (Canada)."
+          }
+        ]
+      },
+      "ifyProgression": {
+        "eyebrow": "NCUK University Partners",
+        "title": "University progression",
+        "description": "International Foundation Year students have the option of progressing to one of 9,000+ degree courses at NCUK University Partners in the UK, Australia, New Zealand, the USA, Canada and more!",
+        "universities": [
+          "The University of Alabama at Birmingham",
+          "University of Alberta",
+          "Aston University",
+          "The University of Auckland",
+          "Auckland University of Technology (AUT)",
+          "University of Birmingham",
+          "University of Birmingham Dubai",
+          "University of Bradford",
+          "University of Bristol",
+          "Brock University",
+          "Brunel University of London",
+          "University of Canterbury",
+          "Cardiff University",
+          "University for the Creative Arts",
+          "De Montfort University",
+          "Drew University",
+          "University of Dundee",
+          "Durham University",
+          "University of Essex",
+          "University of Exeter",
+          "Falmouth University",
+          "George Mason University",
+          "University of Glasgow",
+          "Harper Adams University",
+          "Heriot-Watt University",
+          "University of Huddersfield",
+          "Illinois State University",
+          "International College of Liberal Arts at Yamanashi Gakuin University",
+          "Keele University",
+          "University of Kent",
+          "Kingston University London",
+          "University of Lancashire",
+          "Lancaster University",
+          "The University of Law",
+          "University of Leeds",
+          "Leeds Beckett University",
+          "University of Leicester",
+          "Lincoln University",
+          "University of Liverpool",
+          "Liverpool Hope University",
+          "Liverpool John Moores University",
+          "The University of Manchester",
+          "Manchester Metropolitan University",
+          "Massey University",
+          "NABA – Nuova Accademia Di Belle Arti",
+          "Newcastle University",
+          "Newcastle University Medicine Malaysia",
+          "The University of Newcastle, Australia",
+          "Northumbria University, Newcastle",
+          "UNSW Sydney",
+          "Oregon State University",
+          "University of Otago",
+          "University of Ottawa",
+          "Oxford Brookes University",
+          "University of Portsmouth",
+          "Queen Mary University of London",
+          "Queen Mary University of London, Malta Campus",
+          "Queen’s University Belfast",
+          "Queensland University of Technology (QUT)",
+          "University of Reading",
+          "University of Reading Malaysia",
+          "University of Regina",
+          "RMIT University",
+          "Robert Gordon University",
+          "University of Salford",
+          "University of Sheffield",
+          "Sheffield Hallam University",
+          "University of Southampton Malaysia",
+          "State University of New York (SUNY) at Oswego",
+          "St. George’s University, Grenada",
+          "Suffolk University",
+          "University of Sussex",
+          "Swansea University",
+          "Swinburne University of Technology",
+          "Toronto Metropolitan University",
+          "Victoria University of Wellington",
+          "University of Waikato",
+          "University of the West of England – UWE Bristol",
+          "The University of Western Australia",
+          "University of Westminster",
+          "University of York"
+        ],
+        "disclaimer": {
+          "label": "Conditional disclaimer:",
+          "text": "Progression to partner universities is subject to students meeting the academic, English language, attendance and non-academic entry requirements of each receiving institution."
+        }
+      },
+      "ifyRequirements": {
+        "eyebrow": "International Foundation Year",
+        "title": "Entry requirements",
+        "description": "To be accepted onto the International Foundation Year, you must meet the minimum entry criteria shown below.",
+        "arrowIconSrc": "/images/international-foundation-year/icons/arrow-right.svg",
+        "groups": [
+          {
+            "title": "Academic requirements",
+            "items": [
+              "Completion of local high school",
+              "Completion of IGCSE, O Level or GCSE qualifications with 4 subjects at grade 4 or above (normally including English and Maths)",
+              "NB: As the programme is taught in the UK, you will need to complete a UKVI IELTS test for visa purposes."
+            ]
+          },
+          {
+            "title": "English language requirements",
+            "items": [
+              "You must be able to show English language ability at IELTS 5.0 level or equivalent before you start."
+            ]
+          },
+          {
+            "title": "Don’t meet the English language requirements?",
+            "items": [
+              "If you haven’t yet met the English language requirements for the International Foundation Year, you can improve your skills with our English Language Programmes."
+            ]
+          }
+        ],
+        "highlights": [
+          {
+            "value": "IELTS 5.0",
+            "label": "Minimum English level, or equivalent"
+          }
+        ],
+        "stepsTitle": "Not sure if you qualify? We check for you",
+        "steps": [
+          {
+            "title": "Send us your results",
+            "text": "Share your high school and IGCSE, O Level or GCSE results, plus any English test score."
+          },
+          {
+            "title": "We check them, free",
+            "text": "An Join University advisor compares them with the entry criteria and tells you where you stand."
+          },
+          {
+            "title": "Get your best route",
+            "text": "Start the International Foundation Year, or build your English first and join later."
+          }
+        ],
+        "cta": {
+          "label": "Check my eligibility",
+          "href": "/contact"
+        },
+        "applyCta": {
+          "label": "Apply now",
+          "href": "/international-foundation-year-application"
+        }
+      },
+      "ifyStats": [
+        {
+          "iconSrc": "/images/international-foundation-year/icons/stat-partners.svg",
+          "value": "100+",
+          "label": "NCUK University Partners worldwide"
+        },
+        {
+          "iconSrc": "/images/international-foundation-year/icons/stat-courses.svg",
+          "value": "9,000+",
+          "label": "Degree courses at NCUK University Partners"
+        },
+        {
+          "iconSrc": "/images/international-foundation-year/icons/layer-group.svg",
+          "value": "12",
+          "label": "Subject modules available"
+        },
+        {
+          "iconSrc": "/images/international-foundation-year/icons/clock.svg",
+          "value": "6 months",
+          "label": "Full-time"
+        }
+      ],
+      "ifyStudyLocation": {
+        "eyebrow": "Veritas Pathways",
+        "title": "Where can you study?",
+        "description": "You study the International Foundation Year at Veritas Pathways, an independent education institute in London. Our supportive learning environment, experienced teachers and small classes give you everything you need to excel in your academic journey and progress to a leading university.",
+        "image": {
+          "src": "/images/international-foundation-year/where-can-you-study.webp",
+          "alt": "Graduate in a gown holding a diploma in front of a university building"
+        },
+        "facts": [
+          {
+            "iconSrc": "/images/international-foundation-year/icons/location-white.svg",
+            "label": "Where",
+            "value": "Veritas Pathways"
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/clock-white.svg",
+            "label": "Duration",
+            "value": "6 months full-time"
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/calendar-white.svg",
+            "label": "Start date",
+            "value": "January"
+          },
+          {
+            "iconSrc": "/images/international-foundation-year/icons/pound-white.svg",
+            "label": "Tuition fee",
+            "value": "£18,000",
+            "note": "No hidden charges • all inclusive"
+          }
+        ]
+      },
+      "ifySubjectRoutes": {
+        "eyebrow": "Subject routes",
+        "title": "Choose your subject route",
+        "description": "With the International Foundation Year, you will study three academic subject modules plus an English for Academic Purposes module.",
+        "coreModules": [
+          {
+            "label": "Module",
+            "title": "English for Academic Purposes",
+            "description": "Improves your reading, writing, speaking and listening skills and is accepted by universities in place of IELTS."
+          },
+          {
+            "label": "Module",
+            "title": "Skills for Success",
+            "description": "A fully online module designed to build essential academic and transferable skills in preparation for university study."
+          }
+        ],
+        "subjectModules": [
+          {
+            "label": "Subject module 01",
+            "title": "Art & Design"
+          },
+          {
+            "label": "Subject module 02",
+            "title": "Biology"
+          },
+          {
+            "label": "Subject module 03",
+            "title": "Business Studies"
+          },
+          {
+            "label": "Subject module 04",
+            "title": "Chemistry"
+          },
+          {
+            "label": "Subject module 05",
+            "title": "Computer Science"
+          },
+          {
+            "label": "Subject module 06",
+            "title": "Economics"
+          },
+          {
+            "label": "Subject module 07",
+            "title": "Further Maths"
+          },
+          {
+            "label": "Subject module 08",
+            "title": "Global Studies"
+          },
+          {
+            "label": "Subject module 09",
+            "title": "Integrated Maths"
+          },
+          {
+            "label": "Subject module 10",
+            "title": "Physics"
+          },
+          {
+            "label": "Subject module 11",
+            "title": "Sociology"
+          },
+          {
+            "label": "Subject module 12",
+            "title": "Technical Maths"
+          }
+        ],
+        "note": "With 12 subject modules available, there are many combinations to choose from. Your choice shapes the degree courses and university progression options open to you, so you can start on the path that’s right for you."
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "international-foundation-year-application",
+    "title": "International Foundation Year Application",
+    "path": "/international-foundation-year-application",
+    "sections": {
+      "ifyApplicationForm": {
+        "fullName": {
+          "label": "Full Name",
+          "placeholder": "Full Name"
+        },
+        "mobile": {
+          "label": "Mobile Number",
+          "placeholder": "Phone"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "Email"
+        },
+        "progressTo": {
+          "label": "What do you want to progress to?",
+          "options": [
+            "Medicine (MBBS)",
+            "Dentistry",
+            "Not sure yet"
+          ]
+        },
+        "qualification": {
+          "label": "Highest qualification right now?",
+          "options": [
+            "GCSEs only",
+            "GCSEs + A levels (not completed)",
+            "A levels completed (grades not achieved)",
+            "Access to HE / other",
+            "Mature learner (no recent qualifications)"
+          ]
+        },
+        "intake": {
+          "label": "Intake",
+          "options": [
+            "March 2026",
+            "March 2027"
+          ]
+        },
+        "postcode": {
+          "label": "Postcode",
+          "placeholder": "Postal Code"
+        },
+        "consent": "I agree to be contacted by Join University by phone, email, and WhatsApp about my enquiry.",
+        "submit": "Submit",
+        "submitting": "Submitting…",
+        "selectPlaceholder": "Select an option",
+        "messages": {
+          "required": "This field is required.",
+          "email": "Please enter a valid email address.",
+          "phone": "Please enter a valid mobile number, including the country code.",
+          "consent": "Please agree to be contacted so we can process your application.",
+          "failed": "Sorry, we could not send your application. Please try again or call us."
+        },
+        "success": {
+          "title": "Thank you!",
+          "text": "Your application has been received. Our Admissions Team will contact you after reviewing it."
+        }
+      },
+      "ifyApplicationFormMeta": {
+        "formKey": "international-foundation-year-application",
+        "formName": "International Foundation Year"
+      },
+      "ifyApplicationHero": {
+        "eyebrow": "Join University",
+        "title": "Start Your Application Journey",
+        "subtitle": "International Foundation Year",
+        "image": {
+          "src": "/images/international-foundation-year/hero.webp",
+          "alt": "Students in a lecture, International Foundation Year"
+        }
+      },
+      "ifyApplicationIntro": {
+        "title": "Application Form",
+        "text": "Please complete all sections of this application form. Fields marked with (*) are mandatory. Our Admissions Team will contact you after reviewing your application.",
+        "lead": "Tell us a little about yourself and the degree you are aiming for."
+      },
+      "ifyApplicationAside": {
+        "eyebrow": "What happens next",
+        "steps": [
+          {
+            "title": "Send your application",
+            "text": "Takes about two minutes."
+          },
+          {
+            "title": "Talk to an advisor",
+            "text": "We review it and call you back."
+          },
+          {
+            "title": "Secure your place",
+            "text": "We guide you to enrolment, free."
+          }
+        ],
+        "note": "6-month, full-time programme in London",
+        "helpTitle": "Questions before you apply?",
+        "backLabel": "Back to programme details"
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "services",
+    "title": "Services",
+    "path": "/services",
+    "sections": {
+      "applicationSubmission": {
+        "eyebrow": "Your Next Step",
+        "title": "Application Submission Made Simple",
+        "description": "We take care of the entire submission process so you can focus on your future.",
+        "items": [
+          "Collect and verify all required documents",
+          "Submit your application directly to the chosen university",
+          "Handle administrative tasks on your behalf",
+          "Provide continuous support until you receive your unconditional offer"
+        ],
+        "checkIconSrc": "/images/services/icon-check-circle.svg",
+        "video": {
+          "poster": {
+            "src": "/images/services/application-video.webp",
+            "alt": "Application submission preview"
+          },
+          "duration": "0:46",
+          "src": "/videos/application-support.mp4"
+        }
+      },
+      "contactStrip": {
+        "backdrop": {
+          "src": "/images/shared/students-corridor.webp",
+          "alt": "University students talking in a corridor"
+        },
+        "items": [
+          {
+            "label": "Call Us Anytime",
+            "value": "+44 20 7183 6569",
+            "href": "tel:+442071836569",
+            "caption": "Speak directly with our advisors"
+          },
+          {
+            "label": "E-mail Us",
+            "value": "info@joinuniversity.org.uk",
+            "href": "mailto:info@joinuniversity.org.uk",
+            "caption": "Get quick replies from our team"
+          },
+          {
+            "label": "Online Form",
+            "value": "Submit Here",
+            "href": "/contact",
+            "caption": "Fill out our contact form in minutes",
+            "withArrow": true
+          }
+        ]
+      },
+      "documentVerification": {
+        "eyebrow": "What We Do",
+        "title": "Document Verification",
+        "description": "We ensure all required documents are properly arranged and meet each university's unique requirements.",
+        "items": [
+          {
+            "iconSrc": "/images/services/fi_8783682.svg",
+            "iconWidth": 32,
+            "iconHeight": 42,
+            "title": "ID Verification",
+            "description": "Making sure all identity documents meet official standards."
+          },
+          {
+            "iconSrc": "/images/services/fi_12454063.svg",
+            "iconWidth": 42,
+            "iconHeight": 43,
+            "title": "CV Assessment",
+            "description": "Reviewing and improving student CVs."
+          },
+          {
+            "iconSrc": "/images/services/fi_10227649.svg",
+            "iconWidth": 40,
+            "iconHeight": 41,
+            "title": "Personal Statements & SOPs",
+            "description": "Crafting tailored documents for each university."
+          },
+          {
+            "iconSrc": "/images/services/fi_9015312.svg",
+            "iconWidth": 38,
+            "iconHeight": 39,
+            "title": "Student Portfolios",
+            "description": "Support for creative fields (graphic design, illustration, etc.)."
+          }
+        ]
+      },
+      "mockInterviews": {
+        "eyebrow": "Your Final Step",
+        "title": "Mock Interviews and Test Guidance",
+        "description": "Comprehensive preparation to help you ace your university admissions interviews and English language tests.",
+        "items": [
+          {
+            "title": "Tailored Training",
+            "description": "Coaching designed for the interview style of your chosen university.",
+            "image": {
+              "src": "/images/services/tailored-training.webp",
+              "alt": "Tailored Training"
+            }
+          },
+          {
+            "title": "Test Guidance",
+            "description": "Support for English proficiency exams including IELTS, PTE, and Duolingo English Test, ensuring you're fully prepared.",
+            "image": {
+              "src": "/images/services/test-guidance.webp",
+              "alt": "Test Guidance"
+            }
+          },
+          {
+            "title": "Mock Practice",
+            "description": "Realistic mock interviews to build confidence, improve communication, and perform your best.",
+            "image": {
+              "src": "/images/services/mock-practice.webp",
+              "alt": "Mock Practice"
+            }
+          }
+        ]
+      },
+      "servicesHero": {
+        "title": "Our Services",
+        "image": {
+          "src": "/images/services/hero-graduates.webp",
+          "alt": "Graduating students holding diplomas on a university staircase"
+        },
+        "eyebrow": "Free admissions support",
+        "primaryCta": {
+          "label": "Book a free consultation",
+          "href": "/contact"
+        },
+        "secondaryCta": {
+          "label": "Browse courses",
+          "href": "/courses"
+        }
+      },
+      "servicesIntro": {
+        "title": "Comprehensive Join University Services for UK University Admission Programmes",
+        "image": {
+          "src": "/images/services/advisor-partnering.webp",
+          "alt": "Advisor partnering with students"
+        },
+        "eyebrow": "UK Partnerships",
+        "subtitle": "Partnering With Leading UK Institutions",
+        "text": "We connect students with top UK universities and trusted partner institutions for successful placements.",
+        "features": [
+          {
+            "iconSrc": "/images/services/icon-target.svg",
+            "iconSize": 36,
+            "title": "Personalised Guidance & Recommendations",
+            "description": "One-to-one counselling to understand your goals, with tailored course and university suggestions that fit your future."
+          },
+          {
+            "iconSrc": "/images/services/icon-headset.svg",
+            "iconSize": 41,
+            "title": "Support Made Simple",
+            "description": "Multilingual advice in your own language and easy access via phone, email, WhatsApp, or our online form."
+          }
+        ]
+      },
+      "servicesHelp": {
+        "eyebrow": "How we help",
+        "title": "Everything you need to get into a UK university"
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "blog",
+    "title": "Blog",
+    "path": "/blog",
+    "sections": {
+      "blogHero": {
+        "title": "Blog & Resources",
+        "image": {
+          "src": "/images/blog/hero.webp",
+          "alt": "University students exploring London"
+        }
+      },
+      "blogIntro": {
+        "eyebrow": "Our Blog",
+        "title": "Latest Insights & Student Guides",
+        "description": "Stay up to date with expert admissions advice, UK visa updates, and practical guides to help you succeed throughout your university journey."
+      },
+      "blogPostHelp": {
+        "title": "Need help applying?",
+        "text": "Free, one-to-one advice on courses, applications and visas, in your language."
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "career",
+    "title": "Career",
+    "path": "/career",
+    "sections": {
+      "careerContactCard": {
+        "detailsTitle": "Contact Details:",
+        "details": [
+          {
+            "icon": "phone",
+            "label": "+442071836569",
+            "href": "tel:+442071836569"
+          },
+          {
+            "icon": "whatsapp",
+            "label": "+442071836569",
+            "href": "https://wa.me/442071836569",
+            "external": true
+          },
+          {
+            "icon": "mail",
+            "label": "info@joinuniversity.org.uk",
+            "href": "mailto:info@joinuniversity.org.uk"
+          }
+        ],
+        "hoursTitle": "Business Hours",
+        "hours": [
+          {
+            "icon": "clock",
+            "label": "10:00 – 18:00 (GMT)"
+          },
+          {
+            "icon": "calendar",
+            "label": "Monday – Sunday"
+          }
+        ]
+      },
+      "careerHero": {
+        "title": "Careers at Join University",
+        "image": {
+          "src": "/images/courses/course-hero.webp",
+          "alt": "Join University advisers in a team meeting at the London office"
+        },
+        "eyebrow": "Careers"
+      },
+      "joinTeam": {
+        "title": "Join Our Growing Team in London",
+        "text": "We are actively recruiting passionate, driven individuals to join Join University. Whether you are an experienced education consultant or taking your first steps in student recruitment, we provide the platform and training to help you build a rewarding career.",
+        "perks": [
+          "Offering attractive salaries and flexible working hours",
+          "Full training will be provided",
+          "Applicants with little or no prior experience are also welcome."
+        ],
+        "hrPrompt": "If you are interested, please contact our HR team below:",
+        "hrContacts": [
+          {
+            "icon": "phone",
+            "label": "+44 20 7183 6569",
+            "href": "tel:+442071836569"
+          },
+          {
+            "icon": "whatsapp",
+            "label": "+44 20 7183 6569",
+            "href": "https://wa.me/442071836569",
+            "external": true
+          }
+        ]
+      },
+      "recruitingTicker": {
+        "label": "We Are recruiting!!!",
+        "count": 12
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "contact",
+    "title": "Contact",
+    "path": "/contact",
+    "sections": {
+      "contactCard": {
+        "detailsTitle": "Contact Details:",
+        "details": [
+          {
+            "icon": "phone",
+            "label": "+442071836569",
+            "href": "tel:+442071836569"
+          },
+          {
+            "icon": "whatsapp",
+            "label": "+442071836569",
+            "href": "https://wa.me/442071836569",
+            "external": true
+          },
+          {
+            "icon": "mail",
+            "label": "info@joinuniversity.org.uk",
+            "href": "mailto:info@joinuniversity.org.uk"
+          }
+        ],
+        "hoursTitle": "Business Hours",
+        "hours": [
+          {
+            "icon": "clock",
+            "label": "10am to 6pm (GMT)"
+          },
+          {
+            "icon": "calendar",
+            "label": "Monday to Sunday"
+          }
+        ]
+      },
+      "contactForm": {
+        "fields": {
+          "fullName": {
+            "label": "Full name",
+            "placeholder": "Full name",
+            "required": true
+          },
+          "email": {
+            "label": "Email",
+            "placeholder": "Email address",
+            "required": true
+          },
+          "phone": {
+            "label": "Phone number",
+            "placeholder": "Phone number",
+            "required": true
+          },
+          "subject": {
+            "label": "Subject",
+            "placeholder": "What is it about, Keep it short",
+            "required": true
+          },
+          "note": {
+            "label": "Add a note",
+            "placeholder": "Add a note....",
+            "required": false
+          }
+        },
+        "terms": "Agree to terms and conditions",
+        "submit": "Submit",
+        "messages": {
+          "required": "This field is required.",
+          "email": "Please enter a valid email address.",
+          "phone": "Please enter a valid phone number.",
+          "terms": "Please agree to the terms and conditions.",
+          "success": "Thank you, your email app has opened with your message ready to send to info@joinuniversity.org.uk."
+        }
+      },
+      "contactHero": {
+        "title": "Contact Us",
+        "image": {
+          "src": "/images/contact/hero.webp",
+          "alt": "Students collaborating together"
+        },
+        "eyebrow": "Get in touch"
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "privacy-policy",
+    "title": "Privacy Policy",
+    "path": "/privacy-policy",
+    "sections": {
+      "legalDocument": {
+        "metadata": {
+          "title": "Privacy Policy - Join University",
+          "description": "Join UniversityPrivacy Policy : Student Recruitment Support providerEffective Date: 17.02.2026Version: 2.0"
+        },
+        "title": "Privacy Policy",
+        "titleStyle": "hidden",
+        "bodySize": "compact",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "Join University",
+                  "bold": true
+                }
+              ],
+              [
+                {
+                  "text": "Privacy Policy : Student Recruitment Support provider",
+                  "bold": true
+                }
+              ],
+              [
+                {
+                  "text": "Effective Date:",
+                  "bold": true
+                },
+                " 17.02.2026"
+              ],
+              [
+                {
+                  "text": "Version:",
+                  "bold": true
+                },
+                " 2.0"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "1. Introduction"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Join University (“Join University”, “we”, “our”, “us”) is an Education Consultancy Firm providing student recruitment and academic placement support within the United Kingdom."
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We support individuals who hold:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Pre-settled status",
+              "Settled status",
+              "Indefinite Leave to Remain (ILR)",
+              "British citizenship",
+              "Recognised refugee status"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "And other categories of students who are eligible for UK Student Finance",
+              "Join University:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Does not provide visa advisory services",
+              "Does not guarantee Student Finance eligibility",
+              "Does not guarantee admission to any institution"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "All admissions decisions are made solely by the relevant partner institutions in accordance with their own admissions procedures."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "This Privacy Policy explains how we collect, use, share, retain, and protect personal data in accordance with:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "UK General Data Protection Regulation (UK GDPR)",
+              "Data Protection Act 2018",
+              "ICO transparency requirements",
+              "Privacy and Electronic Communications Regulations (PECR)"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "2. Identity and Contact Details of the Data Controller"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "The Data Controller is:"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "Join University",
+                  "bold": true
+                }
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Registered Office: [ 20 Wythenshawe Road, Dagenham, England, RM10 7PL ]",
+              "Business Address: G21, ExpressWay, 1 Dock Rd, London E16 1AH, United Kingdom",
+              "Telephone: +44 20 7183 6569",
+              "Email: info@joinuniversity.org.uk"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We do not appoint a Data Protection Officer (DPO), as we are not legally required to do so. All data protection enquiries should be directed to the contact details above."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "3. Categories of Personal Data Collected"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We may collect and process the following categories of personal data:"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "3.1 Identity and Contact Data"
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Full name",
+              "Date of birth",
+              "Nationality",
+              "Residential address",
+              "Email address",
+              "Telephone number"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "3.2 Residency Status Documentation (Eligibility Validation Only)"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "To assess suitability for UK academic programmes, we may review documentation confirming:"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Pre-settled or settled status",
+              "Indefinite Leave to Remain",
+              "British citizenship",
+              "Recognised refugee status",
+              "Other relevant criteria that define eligibility for Home Fee status and statutory student support (Student Finance) in the United Kingdom"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "This information is used solely to validate eligibility for institutional application purposes.",
+                  "bold": true
+                }
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "3.3 Academic Data"
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Educational history",
+              "Academic transcripts",
+              "Certificates",
+              "English language proficiency evidence",
+              "Personal statement",
+              "Curriculum vitae",
+              "References (if provided)"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "3.4 Special Category Data (Where Applicable)"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Where strictly necessary, we may process:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Information relating to disabilities",
+              "Information relevant to reasonable adjustments"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "Such data is processed under Article 9 UK GDPR with explicit consent or substantial public interest grounds.",
+                  "bold": true
+                }
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "3.5 Technical Data"
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "IP address",
+              "Device information",
+              "Cookies and usage data"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "4. How We Collect Personal Data"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We collect personal data:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Directly from you via enquiry forms, consultations, or application processes",
+              "From referees (where you provide details)",
+              "From partner institutions (where relevant)",
+              "Automatically via cookies when you visit our website"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "5. Purposes of Processing and Lawful Basis"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We process personal data for the following purposes:"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "table",
+            "head": [
+              "Purpose",
+              "Lawful Basis"
+            ],
+            "rows": [
+              [
+                "Providing student recruitment support",
+                "Article 6(1)(b) – Contract"
+              ],
+              [
+                "Submitting applications to institutions",
+                "Contract"
+              ],
+              [
+                "Assessing course suitability",
+                "Legitimate interests"
+              ],
+              [
+                "Validating residency status for application purposes",
+                "Legitimate interests"
+              ],
+              [
+                "Maintaining records for compliance",
+                "Legitimate interests / Legal obligation"
+              ],
+              [
+                "Responding to enquiries",
+                "Legitimate interests"
+              ],
+              [
+                "Marketing communications",
+                "Consent"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Where special category data is processed, the lawful basis includes:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Article 9(2)(a) – Explicit consent",
+              "Article 9(2)(g) – Substantial public interest (equality and accessibility)"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "6. Legitimate Interests"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Where we rely on legitimate interests, these include:"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Ensuring accurate and efficient academic placement",
+              "Verifying applicant eligibility for UK institutional requirements",
+              "Maintaining appropriate administrative records",
+              "Preventing fraud or misuse"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "We ensure that such interests do not override your fundamental rights and freedoms.",
+                  "bold": true
+                }
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "7. Whether Provision of Data Is Mandatory"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Provision of certain personal data is necessary to:"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Submit applications to partner institutions",
+              "Assess course suitability",
+              "Verify eligibility for UK-based programmes"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "Failure to provide required information may result in our inability to provide recruitment support services.",
+                  "bold": true
+                }
+              ]
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "8. Recipients of Personal Data"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We may share personal data with:"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "UK universities and higher education institutions",
+              "Further education colleges",
+              "Examination boards (where applicable)",
+              "IT hosting and document management providers",
+              "Legal or regulatory authorities where required"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We share only information necessary for the relevant purpose."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "9. International Transfers"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Our services focus on UK-based recruitment. Where personal data is processed outside the UK (e.g., cloud storage providers), appropriate safeguards such as UK adequacy regulations or Standard Contractual Clauses are implemented."
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "10. Data Retention"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We retain personal data only for as long as necessary:"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Recruitment files: up to 6 years",
+              "Enquiries: up to 2 years",
+              "Marketing data: until consent withdrawn"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "Data may be retained longer where required by law.",
+                  "bold": true
+                }
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "11. Safeguarding and Under-18 Data Processing"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Where we provide recruitment support to individuals under 18 years of age:"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Parental or guardian consent will be obtained where required",
+              "Processing is limited strictly to academic placement purposes",
+              "Enhanced confidentiality measures are applied",
+              "Records are securely stored and access restricted"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "Processing is carried out based on contractual necessity and, where required, parental consent.",
+                  "bold": true
+                }
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "12. Your Data Protection Rights"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Under UK GDPR, you have the right to:"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "list",
+            "marker": "bullets",
+            "items": [
+              "Access your personal data",
+              "Rectify inaccurate data",
+              "Request erasure",
+              "Restrict processing",
+              "Object to processing",
+              "Data portability",
+              "Withdraw consent (where applicable)"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "To exercise your rights, please contact: ",
+                  "bold": true
+                },
+                {
+                  "text": "info@joinuniversity.org.uk",
+                  "bold": true,
+                  "href": "mailto:info@joinuniversity.org.uk"
+                }
+              ],
+              [
+                {
+                  "text": "We will respond within one calendar month.",
+                  "bold": true
+                }
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "13. Automated Decision-Making"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Join University does not undertake automated decision-making or profiling that produces legal or similarly significant effects. Admissions decisions are made solely by partner institutions."
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "14. Complaints"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "If you are dissatisfied with how we process your personal data, you may lodge a complaint with:",
+              "Information Commissioner’s Office (ICO)",
+              "Wycliffe House",
+              "Water Lane, Wilmslow",
+              "Cheshire SK9 5AF",
+              "Website: https://ico.org.uk",
+              "Helpline: 0303 123 1113"
+            ],
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "We encourage you to contact us first to allow us to address your concerns.",
+                  "bold": true
+                }
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "15. Updates to This Policy"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "This Privacy Policy may be updated periodically to reflect changes in legislation or operational practice. The latest version will always be published on our website."
+            ],
+            "joinPrev": true
+          }
+        ]
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "cookies-policy",
+    "title": "Cookies Policy",
+    "path": "/cookies-policy",
+    "sections": {
+      "legalDocument": {
+        "metadata": {
+          "title": "Cookies Policy - Join University",
+          "description": "Last updated: 18 February 2026"
+        },
+        "title": "Cookie Policy",
+        "titleStyle": "medium",
+        "bodySize": "comfortable",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "Last updated:",
+                  "bold": true
+                },
+                " 18 February 2026"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "This Cookie Policy explains how Join University (“we”, “us”, “our”) uses cookies and similar technologies when you visit our website:",
+              "https://joinuniversity.org.uk/"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "This policy should be read alongside our Privacy Policy and Legal Disclaimer."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "What Are Cookies"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Cookies are small text files placed on your device (computer, smartphone, or tablet) when you visit a website. They help the website function properly, improve user experience, and provide information to the website owners."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Cookies may collect information such as:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "IP address",
+              "Browser type",
+              "Device information",
+              [
+                {
+                  "text": "Pages visited",
+                  "compact": true
+                }
+              ],
+              "Time spent on the website"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "While cookies do not usually identify you directly by name, they may collect unique device and online identifiers that constitute personal data under the UK GDPR."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "How We Use Cookies"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We use cookies to:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "Ensure our website functions properly",
+              "Improve website performance and usability",
+              "Understand how visitors use our website",
+              "Enhance your browsing experience",
+              "Support our student guidance and consultancy services",
+              "Maintain website security"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Types of Cookies We Use"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "1. Strictly Necessary Cookies",
+            "joinPrev": true
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "These cookies are essential for the website to function and cannot be switched off."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "They are used for:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "Security",
+              "Page navigation",
+              "Form submissions"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Without these cookies, the website may not work properly."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "2. Performance and Analytics Cookies"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "These cookies help us understand how visitors interact with our website."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "They help us:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "Measure website traffic",
+              "Improve website functionality",
+              "Identify popular pages"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Example:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "Google Analytics (if used)"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "3. Functionality Cookies"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "These cookies allow the website to remember your preferences."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "For example:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "Language preferences",
+              "Form inputs"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "4. Marketing Cookies (if applicable)"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "These cookies may be used to:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "Deliver relevant advertisements",
+              "Track marketing performance"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We only use these cookies with your consent."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Your Cookie Choices"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "When you visit our website, you can:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "Accept all cookies",
+              "Reject non-essential cookies",
+              "Manage your cookie preferences"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "You can also change or withdraw your consent at any time."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "How to Control Cookies in Your Browser"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "You can control and delete cookies through your browser settings."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Here are links to help pages for common browsers:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "Google Chrome",
+              "Mozilla Firefox",
+              "Microsoft Edge",
+              "Safari"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              [
+                {
+                  "text": "Please note",
+                  "bold": true
+                },
+                ":"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Disabling cookies may affect website functionality."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Third-Party Cookies"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Some cookies may be set by third-party services such as:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "Google Analytics",
+              "Embedded content",
+              "External tools"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "These third parties have their own privacy policies."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We do not control these cookies directly."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Data Protection and Privacy"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "We use cookies in compliance with:"
+            ]
+          },
+          {
+            "type": "list",
+            "marker": "disc",
+            "items": [
+              "UK GDPR",
+              "Data Protection Act 2018",
+              "Information Commissioner’s Office (ICO) guidelines"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "For more information, please read our Privacy Policy:"
+            ]
+          },
+          {
+            "type": "embed",
+            "label": "Privacy Policy",
+            "href": "/privacy-policy"
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Contact Us"
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "If you have any questions about our Cookie Policy, please contact:"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Join University",
+              "Website: https://joinuniversity.org.uk/"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Email: info@joinuniversity.org.uk"
+            ]
+          }
+        ]
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "legal-disclaimer",
+    "title": "Legal Disclaimer",
+    "path": "/legal-disclaimer",
+    "sections": {
+      "legalDocument": {
+        "metadata": {
+          "title": "Legal Disclaimer - Join University",
+          "description": "Join University is an independent education consultancy providing student recruitment and academic placement support within the United Kingdom."
+        },
+        "title": "Legal Disclaimer",
+        "titleStyle": "large",
+        "bodySize": "comfortable",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "lines": [
+              "Join University is an independent education consultancy providing student recruitment and academic placement support within the United Kingdom."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Join University is not a university, awarding body, funding authority, or immigration advisory service."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "All admissions decisions are made solely by the relevant partner institutions in accordance with their academic and regulatory requirements. Submission of an application through Join University does not guarantee admission."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "Whilst reasonable care is taken to ensure the accuracy of information provided, Join University makes no representations or warranties regarding course availability, entry requirements, tuition fees, or institutional policies, which may change without notice."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "To the fullest extent permitted by law, Join University accepts no liability for admission decisions, funding decisions, institutional changes, or third-party actions."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "lines": [
+              "This disclaimer shall be governed by the laws of England and Wales."
+            ]
+          }
+        ]
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "shared",
+    "title": "Shared blocks (all pages)",
+    "path": "*",
+    "sections": {
+      "ctaBanner": {
+        "eyebrow": "Get in Touch",
+        "titleLight": "We Offer",
+        "titleBold": "Free Consultations",
+        "cta": {
+          "label": "Contact Us",
+          "href": "/contact"
+        },
+        "backdrop": {
+          "src": "/images/shared/cta-backdrop.webp",
+          "alt": ""
+        },
+        "photo": {
+          "src": "/images/shared/cta-students.webp",
+          "alt": "Smiling university students"
+        }
+      },
+      "reachOut": {
+        "title": "Reach Out",
+        "text": "Send us a message online, and one of our representatives will respond promptly."
+      },
+      "sharedImages": {
+        "ctaBackdrop": {
+          "src": "/images/shared/cta-backdrop.webp",
+          "alt": ""
+        },
+        "ctaStudents": {
+          "src": "/images/shared/cta-students.webp",
+          "alt": "Smiling university students"
+        },
+        "campus": {
+          "src": "/images/shared/uk-campus.webp",
+          "alt": "UK university campus"
+        },
+        "contactCardBackdrop": {
+          "src": "/images/shared/contact-card-backdrop.webp",
+          "alt": ""
+        },
+        "graduate": {
+          "src": "/images/shared/graduate.webp",
+          "alt": "UK university graduate"
+        },
+        "studentsCollaborating": {
+          "src": "/images/shared/students-collaborating.webp",
+          "alt": "Students collaborating with advisor"
+        },
+        "studentsCorridor": {
+          "src": "/images/shared/students-corridor.webp",
+          "alt": "University students talking in a corridor"
+        }
+      },
+      "languagesTitle": "We Speak Your Language",
+      "languages": [
+        {
+          "name": "English",
+          "greeting": "Welcome 👋",
+          "flagSrc": "/images/flags/english.svg"
+        },
+        {
+          "name": "Spanish",
+          "greeting": "Bienvenido 👋",
+          "flagSrc": "/images/flags/spanish.svg"
+        },
+        {
+          "name": "Italian",
+          "greeting": "Benvenuto 👋",
+          "flagSrc": "/images/flags/italian.svg"
+        },
+        {
+          "name": "Romanian",
+          "greeting": "Bine ai venit 👋",
+          "flagSrc": "/images/flags/romanian.svg"
+        },
+        {
+          "name": "Bulgarian",
+          "greeting": "Добре дошъл 👋",
+          "flagSrc": "/images/flags/bulgarian.svg"
+        },
+        {
+          "name": "Greek",
+          "greeting": "Καλώς ήρθες 👋",
+          "flagSrc": "/images/flags/greek.svg"
+        },
+        {
+          "name": "Polish",
+          "greeting": "Witamy 👋",
+          "flagSrc": "/images/flags/polish.svg"
+        },
+        {
+          "name": "Russian",
+          "greeting": "Добро пожаловать 👋",
+          "flagSrc": "/images/flags/russian.svg"
+        },
+        {
+          "name": "Lithuanian",
+          "greeting": "Sveikas atvykęs 👋",
+          "flagSrc": "/images/flags/lithuanian.svg"
+        },
+        {
+          "name": "Portuguese",
+          "greeting": "Bem-vindo 👋",
+          "flagSrc": "/images/flags/portuguese.svg"
+        },
+        {
+          "name": "Bangla",
+          "greeting": "স্বাগতম 👋",
+          "flagSrc": "/images/flags/bangla.svg"
+        },
+        {
+          "name": "Hindi",
+          "greeting": "स्वागत है 👋",
+          "flagSrc": "/images/flags/hindi.svg"
+        },
+        {
+          "name": "Urdu",
+          "greeting": "خوش آمدید 👋",
+          "flagSrc": "/images/flags/urdu.svg"
+        },
+        {
+          "name": "Czech",
+          "greeting": "Vítej 👋",
+          "flagSrc": "/images/flags/czech.svg"
+        },
+        {
+          "name": "Ukrainian",
+          "greeting": "Ласкаво просимо 👋",
+          "flagSrc": "/images/flags/ukrainian.svg"
+        },
+        {
+          "name": "Latvian",
+          "greeting": "Laipni lūdzam 👋",
+          "flagSrc": "/images/flags/latvian.svg"
+        }
+      ],
+      "intakes": {
+        "months": [
+          "February",
+          "April",
+          "July",
+          "October"
+        ],
+        "years": [
+          "2027",
+          "2028"
+        ]
+      },
+      "languagesIntro": {
+        "eyebrow": "Multilingual support",
+        "text": "Our advisors guide students in {count} languages, so nothing about your future gets lost in translation."
+      },
+      "ctaPanel": {
+        "badge": "Now enrolling for {count} intakes a year",
+        "title": "Your UK university place starts with one free conversation",
+        "text": "Business, Computing, Health, Psychology, Law and more, we’ll match you with the right course and guide your application from start to finish.",
+        "points": [
+          "Course & university matching",
+          "Application and document support",
+          "Interview preparation"
+        ],
+        "primaryCta": {
+          "label": "Book a Free Consultation",
+          "href": "/#consultation"
+        },
+        "whatsappLabel": "Chat on WhatsApp",
+        "image": {
+          "src": "/images/advisor-meeting.webp",
+          "alt": "An Join University advisor talking a student through their options"
+        },
+        "intakesLabel": "Next intakes",
+        "free": {
+          "eyebrow": "Our guidance is",
+          "value": "100% free"
+        }
+      },
+      "megaMenu": {
+        "courseGroups": [
+          {
+            "label": "Foundation & HND",
+            "blurb": "Start with flexible, career-focused routes"
+          },
+          {
+            "label": "Bachelor’s degrees",
+            "blurb": "Full honours degrees at UK universities"
+          }
+        ],
+        "allCourses": {
+          "label": "Browse all courses",
+          "href": "/courses"
+        },
+        "promo": {
+          "badge": "Free · No obligation",
+          "title": "Not sure which course fits? Let an advisor match you.",
+          "cta": {
+            "label": "Free consultation",
+            "href": "/#consultation"
+          },
+          "image": {
+            "src": "/images/students-studying.webp",
+            "alt": ""
+          }
+        },
+        "servicesLabel": "Our services",
+        "allServices": {
+          "label": "All services",
+          "href": "/services"
+        },
+        "languagesLabel": "Support in {count} languages",
+        "howItWorks": {
+          "label": "How it works",
+          "steps": [
+            {
+              "title": "Free consultation",
+              "text": "Tell us your goals, in your language"
+            },
+            {
+              "title": "Shortlist & apply",
+              "text": "We match courses and check documents"
+            },
+            {
+              "title": "Interview & enrol",
+              "text": "Coaching until you start your course"
+            }
+          ],
+          "cta": {
+            "label": "Free consultation",
+            "href": "/#consultation"
+          }
+        }
+      },
+      "footerCta": {
+        "title": "Start your UK university journey with Join University",
+        "text": "Talk to our advisors about courses, entry requirements and start dates, free.",
+        "primaryCta": {
+          "label": "Book a Free Consultation",
+          "href": "/#consultation"
+        },
+        "whatsappLabel": "Talk to an Advisor"
+      },
+      "footerLabels": {
+        "subjectsTitle": "Study with Join University",
+        "subjectsAllLabel": "View all courses",
+        "servicesTitle": "Our Services"
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "reviews",
+    "title": "Student Reviews",
+    "path": "/reviews",
+    "sections": {
+      "reviewsPage": {
+        "eyebrow": "Student Reviews",
+        "title": "What Our Students Say About Join University",
+        "description": "Every review here was written by a student we helped, from choosing a course to enrolment day. Read their words, then leave your own on Google.",
+        "writeCta": {
+          "label": "Write a review on Google",
+          "href": ""
+        },
+        "consultCta": {
+          "label": "Book a Free Consultation",
+          "href": "/contact"
+        },
+        "ratingLabel": "Google rating",
+        "allReviewsLabel": "Read all reviews on Google",
+        "featuredLabel": "Featured review",
+        "wallTitle": "In Their Own Words"
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "gallery",
+    "title": "Gallery",
+    "path": "/gallery",
+    "sections": {
+      "galleryPage": {
+        "eyebrow": "Gallery",
+        "title": "Life at Join University",
+        "text": "Graduations, campus visits, open days and everyday moments with the students we support.",
+        "image": {
+          "src": "/images/campus-students.webp",
+          "alt": ""
+        },
+        "photosEyebrow": "Photos",
+        "photosTitle": "Real moments, real progress."
+      }
+    },
+    "status": "published"
+  }
+]

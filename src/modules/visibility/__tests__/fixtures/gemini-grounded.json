@@ -1,0 +1,22 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Several consultancies help international students apply to UK universities:\n\n1. **Study Group** - large provider of pathway programmes.\n2. **IDP Education**: offers IELTS and application support.\n3. **London Language Club** - specialist in NCUK International Foundation Year routes.\n4. **Hotcourses Abroad** - course search and advice.\n\nCheck each provider's accreditation before paying."
+          }
+        ]
+      },
+      "finishReason": "STOP",
+      "groundingMetadata": {
+        "webSearchQueries": ["best education consultancy international students UK"],
+        "groundingChunks": [
+          { "web": { "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AAA", "title": "londonlanguageclub.co.uk" } },
+          { "web": { "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/BBB", "title": "studygroup.com" } },
+          { "web": { "uri": "https://www.idp.com/uk/?utm_source=x", "title": "IDP" } }
+        ]
+      }
+    }
+  ]
+}

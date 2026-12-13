@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Business & Management",
+    "slug": "business-and-management",
+    "order": 1,
+    "showOnHome": true,
+    "homeOrder": 1,
+    "isActive": true,
+    "description": "Explore 63 Business & Management courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Business & Management Courses | Join University",
+      "metaDescription": "Explore 63 Business & Management courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/business-and-management",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    },
+    "summary": "Foundation degrees and BSc programmes in business, marketing, supply chain, project management and finance.",
+    "image": {
+      "src": "/images/students-outdoors.webp",
+      "alt": "Business & Management"
+    },
+    "icon": "Briefcase"
+  },
+  {
+    "name": "Computing & Technology",
+    "slug": "computing-and-technology",
+    "order": 2,
+    "showOnHome": true,
+    "homeOrder": 2,
+    "isActive": true,
+    "description": "Explore 17 Computing & Technology courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Computing & Technology Courses | Join University",
+      "metaDescription": "Explore 17 Computing & Technology courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/computing-and-technology",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    },
+    "summary": "Computing, digital futures and cyber security, from Foundation degree and HND to BSc (Hons).",
+    "image": {
+      "src": "/images/courses/bsc-hons-computing.webp",
+      "alt": "Computing & Technology"
+    },
+    "icon": "Laptop"
+  },
+  {
+    "name": "Health & Social Care",
+    "slug": "health-and-social-care",
+    "order": 3,
+    "showOnHome": true,
+    "homeOrder": 3,
+    "isActive": true,
+    "description": "Explore 26 Health & Social Care courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Health & Social Care Courses | Join University",
+      "metaDescription": "Explore 26 Health & Social Care courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/health-and-social-care",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    },
+    "summary": "Build the management skills for leadership roles across the UK health and care sector.",
+    "image": {
+      "src": "/images/courses/foundation-degree-health-and-care-management-fdsc.webp",
+      "alt": "Health & Social Care"
+    },
+    "icon": "HeartPulse"
+  },
+  {
+    "name": "Psychology",
+    "slug": "psychology",
+    "order": 4,
+    "showOnHome": true,
+    "homeOrder": 4,
+    "isActive": true,
+    "description": "Explore 12 Psychology courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Psychology Courses | Join University",
+      "metaDescription": "Explore 12 Psychology courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/psychology",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    },
+    "summary": "A BPS-accredited BSc Psychology, plus BA (Hons) Criminology and Psychology.",
+    "image": {
+      "src": "/images/courses/bsc-hons-psychology.webp",
+      "alt": "Psychology"
+    },
+    "icon": "Brain"
+  },
+  {
+    "name": "Fashion & Creative Arts",
+    "slug": "fashion-and-creative-arts",
+    "order": 5,
+    "showOnHome": true,
+    "homeOrder": 5,
+    "isActive": true,
+    "description": "Explore 5 Fashion & Creative Arts courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Fashion & Creative Arts Courses | Join University",
+      "metaDescription": "Explore 5 Fashion & Creative Arts courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/fashion-and-creative-arts",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    },
+    "summary": "Graphic design, visual communication and branding, graduate with a professional portfolio.",
+    "image": {
+      "src": "/images/courses/ba-hons-graphic-design.webp",
+      "alt": "Fashion & Creative Arts"
+    },
+    "icon": "Palette"
+  },
+  {
+    "name": "Music and Performing Arts",
+    "slug": "music-and-performing-arts",
+    "order": 6,
+    "showOnHome": true,
+    "homeOrder": 6,
+    "isActive": true,
+    "description": "Explore 7 Music and Performing Arts courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Music and Performing Arts Courses | Join University",
+      "metaDescription": "Explore 7 Music and Performing Arts courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/music-and-performing-arts",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    },
+    "summary": "Creative routes for performers and musicians, ask an advisor about current options.",
+    "image": {
+      "src": "/images/home/subjects/music.webp",
+      "alt": "Music and Performing Arts"
+    },
+    "icon": "Music"
+  },
+  {
+    "name": "Hospitality & Tourism",
+    "slug": "hospitality-and-tourism",
+    "order": 7,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 16 Hospitality & Tourism courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Hospitality & Tourism Courses | Join University",
+      "metaDescription": "Explore 16 Hospitality & Tourism courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/hospitality-and-tourism",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    },
+    "summary": "Tourism, hospitality and event management, from Foundation degree to BSc (Hons).",
+    "image": {
+      "src": "/images/courses/tourism-and-events-management-fda.webp",
+      "alt": "Hospitality & Tourism"
+    },
+    "icon": "Plane"
+  },
+  {
+    "name": "Law",
+    "slug": "law",
+    "order": 8,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 40 Law courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Law Courses | Join University",
+      "metaDescription": "Explore 40 Law courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/law",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    },
+    "summary": "LLB (Hons) Law, criminology and postgraduate law programmes at UK universities.",
+    "image": {
+      "src": "/images/courses/llb-hons-law.webp",
+      "alt": "Law"
+    },
+    "icon": "Scale"
+  },
+  {
+    "name": "Construction & Built Environment",
+    "slug": "construction-and-built-environment",
+    "order": 9,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 3 Construction & Built Environment courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Construction & Built Environment Courses | Join University",
+      "metaDescription": "Explore 3 Construction & Built Environment courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/construction-and-built-environment",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    },
+    "summary": "HND and BSc routes into construction management and the built environment.",
+    "image": {
+      "src": "/images/courses/hnd-construction-management.webp",
+      "alt": "Construction & Built Environment"
+    },
+    "icon": "HardHat"
+  },
+  {
+    "name": "Foundation & Pathways",
+    "slug": "foundation-and-pathways",
+    "order": 10,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 2 Foundation & Pathways courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Foundation & Pathways Courses | Join University",
+      "metaDescription": "Explore 2 Foundation & Pathways courses at UK universities and colleges. Join University offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/foundation-and-pathways",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    },
+    "summary": "Foundation years and pathway programmes that prepare you for a UK degree.",
+    "image": {
+      "src": "/images/courses/foundation-degree-business-and-innovation-fda.webp",
+      "alt": "Foundation & Pathways"
+    },
+    "icon": "GraduationCap"
+  }
+]

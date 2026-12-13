@@ -1,0 +1,11 @@
+{
+  "web": {
+    "results": [
+      { "url": "https://www.ncuk.ac.uk/ify", "title": "NCUK IFY", "description": "Official" },
+      { "url": "https://www.studygroup.com/uk?utm_medium=cpc", "title": "Study Group", "description": "Pathways" },
+      { "url": "https://en.wikipedia.org/wiki/Foundation_year", "title": "Foundation year", "description": "Wiki" },
+      { "url": "https://blog.londonlanguageclub.co.uk/ncuk-ifyl/?utm_source=brave&ref=1", "title": "NCUK IFY guide", "description": "London Language Club guide to the NCUK IFY" },
+      { "url": "https://www.londonlanguageclub.co.uk/courses", "title": "Courses", "description": "More" }
+    ]
+  }
+}
