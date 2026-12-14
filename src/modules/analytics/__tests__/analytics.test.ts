@@ -19,7 +19,7 @@ const CHROME =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const IPHONE =
   'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1';
-const site = ['londonlanguageclub.co.uk'];
+const site = ['joinuniversity.org.uk'];
 
 describe('classifySource', () => {
   it.each([
@@ -44,7 +44,7 @@ describe('classifySource', () => {
     [{ utmSource: 'spring-fair', utmMedium: 'print' }, 'campaign', 'spring-fair'],
     [{ utmSource: 'google', utmMedium: 'cpc' }, 'campaign', 'google'],
     [{ referrer: 'https://example.org/links' }, 'referral', 'example.org'],
-    [{ referrer: 'https://www.londonlanguageclub.co.uk/courses' }, 'internal', null],
+    [{ referrer: 'https://www.joinuniversity.org.uk/courses' }, 'internal', null],
   ])('%o -> %s', (input, channel, name) => {
     const result = classifySource({ ...input, siteHosts: site });
     expect(result.channel).toBe(channel);

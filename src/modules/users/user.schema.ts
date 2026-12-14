@@ -34,6 +34,8 @@ export const userSchemas = {
       role: roleSchema.default('editor'),
     }),
   },
+  invite: { body: z.object({ name: personName, email, role: roleSchema.default('editor') }) },
+  resendInvite: { params: idParams },
   get: { params: idParams },
   update: {
     params: idParams,
@@ -46,5 +48,6 @@ export const userSchemas = {
   remove: { params: idParams },
 };
 
+export type InviteUserInput = z.infer<typeof userSchemas.invite.body>;
 export type CreateUserInput = z.infer<typeof userSchemas.create.body>;
 export type UpdateUserInput = z.infer<typeof userSchemas.update.body>;

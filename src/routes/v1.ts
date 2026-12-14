@@ -4,6 +4,7 @@ import { requireAuth, requireRole } from '@/core/middleware/auth.js';
 import { visitorsAdminRoutes, visitorsPublicRoutes } from '@/modules/visitors/visitors.routes.js';
 import { analyticsAdminRoutes, analyticsPublicRoutes } from '@/modules/analytics/analytics.routes.js';
 import { authRoutes } from '@/modules/auth/auth.routes.js';
+import { deliveryAdminRoutes } from '@/modules/delivery/delivery.routes.js';
 import { blogAdminRoutes, blogPublicRoutes } from '@/modules/blog/blog.routes.js';
 import {
   careerEnquiryAdminRoutes,
@@ -61,6 +62,7 @@ const adminApi = Router()
   .use('/career-enquiries', admin, careerEnquiryAdminRoutes)
   .use('/form-submissions', admin, formSubmissionAdminRoutes)
   .use('/settings', settingsAdminRoutes)
+  .use('/delivery', deliveryAdminRoutes)
   .use('/users', userAdminRoutes)
   // AI / search visibility tracker: manual entry is editor+, everything else admin+ (enforced inside the router)
   .use('/visibility', editor, visibilityAdminRoutes);

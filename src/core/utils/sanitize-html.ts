@@ -5,7 +5,7 @@ import sanitizeHtml from 'sanitize-html';
  * formatting, links, images, tables and YouTube embeds stay; scripts, forms, event handlers and inline styles go.
  * Same policy as the source backend, plus YouTube iframes (the live WordPress posts embed videos).
  */
-const OWN_SITE = /^https?:\/\/(www\.)?londonlanguageclub\.co\.uk/i;
+const OWN_SITE = /^https?:\/\/(www\.)?joinuniversity\.org\.uk/i;
 
 const OPTIONS: sanitizeHtml.IOptions = {
   allowedTags: [

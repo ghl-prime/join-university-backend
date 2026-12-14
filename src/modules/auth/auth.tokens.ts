@@ -11,8 +11,8 @@ import { type Role, roleSchema } from '@/modules/users/user.schema.js';
  * domain can use `Authorization: Bearer`) and refresh token (long-lived, httpOnly cookie scoped to /api/v1/auth).
  * Both carry the user's tokenVersion; bumping it revokes every token issued before.
  */
-export const ACCESS_COOKIE = 'llc_access';
-export const REFRESH_COOKIE = 'llc_refresh';
+export const ACCESS_COOKIE = 'ju_access';
+export const REFRESH_COOKIE = 'ju_refresh';
 const REFRESH_COOKIE_PATH = '/api/v1/auth';
 const ISSUER = 'ju-backend';
 

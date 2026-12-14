@@ -1,4 +1,3 @@
-import { env } from '@/config/env.js';
 import {
   type IncomingAttachment,
   attachmentLink,
@@ -9,6 +8,7 @@ import {
 import { attachmentColumn, createInboxService, triageColumns } from '@/core/inbox-service.js';
 import type { RequestMeta } from '@/core/submissions.js';
 import { markLead } from '@/modules/visitors/visitors.service.js';
+import { getDelivery } from '@/modules/delivery/delivery.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
 import { postWebhook } from '@/services/webhook.js';
@@ -45,7 +45,8 @@ const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: 
   }
   await markLead(vid, enquiry._id, 'career').catch(() => undefined);
 
-  const to = env.CAREERS_NOTIFY_EMAIL ?? env.NOTIFY_EMAIL;
+  const delivery = await getDelivery();
+  const to = delivery.careersEmail;
   const email = async () => {
     if (!to) return;
     const { html, text } = renderEmail({
@@ -71,7 +72,7 @@ const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: 
   };
 
   const [webhook] = await Promise.all([
-    postWebhook(env.CAREER_WEBHOOK_URL, {
+    postWebhook(delivery.careerWebhook, {
       ...fields,
       ...(attachment ? { attachmentUrl: attachmentLink(attachment), attachmentName: attachment.name } : {}),
       createdAt: enquiry.createdAt,

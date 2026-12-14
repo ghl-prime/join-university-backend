@@ -207,12 +207,12 @@ async function main() {
   }
 
   // ---- 4. rows (not on the live sitemap) whose image still points at the live site: fetch those too
-  const leftovers = await PageSeo.find({ $or: [{ ogImageUrl: /^https?:\/\/(www\.)?londonlanguageclub\.co\.uk\// }, { twitterImageUrl: /^https?:\/\/(www\.)?londonlanguageclub\.co\.uk\// }] }).lean();
+  const leftovers = await PageSeo.find({ $or: [{ ogImageUrl: /^https?:\/\/(www\.)?joinuniversity\.org\.uk\// }, { twitterImageUrl: /^https?:\/\/(www\.)?joinuniversity\.org\.uk\// }] }).lean();
   for (const row of leftovers) {
     const set: Json = {};
     for (const key of ['ogImageUrl', 'twitterImageUrl'] as const) {
       const src = row[key];
-      if (!src || !/^https?:\/\/(www\.)?londonlanguageclub\.co\.uk\//.test(src)) continue;
+      if (!src || !/^https?:\/\/(www\.)?joinuniversity\.org\.uk\//.test(src)) continue;
       if (!uploaded.has(src)) {
         const name = decodeURIComponent(path.basename(new URL(src).pathname)).replace(/[^\w.-]+/g, '-');
         const filename = `seo-${name}`;

@@ -19,6 +19,15 @@ export const userController = {
     message: 'Account created',
     data: await userService.create(actorOf(req), body),
   })),
+  invite: endpoint(userSchemas.invite, async ({ body, req }) => ({
+    status: 201,
+    message: 'Invitation created',
+    data: await userService.invite(actorOf(req), body),
+  })),
+  resendInvite: endpoint(userSchemas.resendInvite, async ({ params, req }) => ({
+    message: 'Invitation renewed',
+    data: await userService.resendInvite(actorOf(req), params.id),
+  })),
   update: endpoint(userSchemas.update, async ({ params, body, req }) => ({
     message: 'Account updated',
     data: await userService.update(actorOf(req), params.id, body),

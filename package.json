@@ -2,7 +2,7 @@
   "name": "ju-backend",
   "version": "1.0.0",
   "private": true,
-  "description": "London Language Club admin backend — Express 5 + TypeScript + MongoDB (Mongoose) API for the LLC website and admin dashboard.",
+  "description": "Join University admin backend — Express 5 + TypeScript + MongoDB (Mongoose) API for the Join University website and admin dashboard.",
   "type": "module",
   "engines": {
     "node": ">=20.12"

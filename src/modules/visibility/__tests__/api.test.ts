@@ -309,8 +309,8 @@ describe('manual results', () => {
       body: {
         questionId: q.id,
         provider: 'chatgpt',
-        answerText: '1. Study Group - pathways\n2. London Language Club - NCUK specialists\n3. IDP Education',
-        citations: ['https://www.londonlanguageclub.co.uk/ncuk?utm_source=chatgpt.com'],
+        answerText: '1. Study Group - pathways\n2. Join University - NCUK specialists\n3. IDP Education',
+        citations: ['https://www.joinuniversity.org.uk/ncuk?utm_source=chatgpt.com'],
       },
     });
     expect(res.status).toBe(201);
@@ -333,7 +333,7 @@ describe('manual results', () => {
       body: {
         questionId: q.id,
         provider: 'claude',
-        answerText: 'London Language Club is a consultancy that helps students.',
+        answerText: 'Join University is a consultancy that helps students.',
       },
     });
     expect(res.body.data).toMatchObject({ mentioned: true, position: null });
@@ -472,7 +472,7 @@ describe('reports, providers and schedule', () => {
     const res = await call('GET', '/overview');
     expect(res.status).toBe(200);
     expect(res.body.data).toMatchObject({
-      business: { domain: 'londonlanguageclub.co.uk', names: ['London Language Club', 'LLC'] },
+      business: { domain: 'joinuniversity.org.uk', names: ['Join University', 'JU'] },
       questions: { total: 0, active: 0 },
       lastRun: null,
       overall: { checks: 0, mentionRate: null },

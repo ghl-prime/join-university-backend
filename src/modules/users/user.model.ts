@@ -18,12 +18,16 @@ const userSchema = new Schema(
     tokenVersion: { type: Number, default: 0, select: false },
     passwordResetTokenHash: { type: String, select: false },
     passwordResetExpires: { type: Date, select: false },
+    /** Set while an invitation is waiting to be accepted (the invited person has not chosen a password yet). */
+    invitedAt: { type: Date },
   },
   {
     timestamps: true,
     versionKey: false,
     toJSON: {
       transform: (_doc, ret: Record<string, unknown>) => {
+        ret.invitePending = Boolean(ret.invitedAt);
+        delete ret.invitedAt;
         delete ret.password;
         delete ret.tokenVersion;
         delete ret.passwordResetTokenHash;

@@ -9,7 +9,7 @@ import type { CheckOutput } from '../../visibility.types.js';
 import { createMemoryStore } from './memory-store.js';
 
 export const testConfig = (overrides: Partial<VisibilityConfig> = {}): VisibilityConfig => ({
-  profile: buildBusinessProfile('londonlanguageclub.co.uk', ['London Language Club', 'LLC']),
+  profile: buildBusinessProfile('joinuniversity.org.uk', ['Join University', 'JU']),
   requestTimeoutMs: 5_000,
   maxRetries: 2,
   lockTtlMs: 120_000,
@@ -23,7 +23,7 @@ export const okOutput = (overrides: Partial<CheckOutput> = {}): CheckOutput => (
   mentioned: true,
   position: 2,
   matchedBy: ['name'],
-  citations: ['https://www.londonlanguageclub.co.uk/'],
+  citations: ['https://www.joinuniversity.org.uk/'],
   competitors: [{ name: 'Study Group', domain: null }],
   snippet: 'ok',
   metrics: null,

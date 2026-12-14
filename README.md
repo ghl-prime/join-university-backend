@@ -124,7 +124,7 @@ Auth column: **—** public · **auth** any signed-in user · **editor** / **adm
 | ------ | ---------------------------- | ---- | ----------------------------------------------------------------------------------- |
 | GET    | `/health`                    | —    | Liveness                                                                            |
 | GET    | `/health/ready`              | —    | Readiness (DB connected)                                                            |
-| POST   | `/auth/login`                | —    | `{email,password}` → sets `llc_access`/`llc_refresh` cookies; returns user + tokens |
+| POST   | `/auth/login`                | —    | `{email,password}` → sets `ju_access`/`ju_refresh` cookies; returns user + tokens |
 | POST   | `/auth/refresh`              | —    | Rotate tokens (refresh cookie or `{refreshToken}`)                                  |
 | POST   | `/auth/logout`               | —    | Clear cookies; `?all=true` revokes all sessions                                     |
 | POST   | `/auth/forgot-password`      | —    | Email a reset link (needs mail configured)                                          |

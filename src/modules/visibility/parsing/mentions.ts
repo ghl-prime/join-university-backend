@@ -10,7 +10,7 @@ export interface MentionResult {
 
 const LETTER_OR_DIGIT = String.raw`\p{L}\p{N}`;
 
-/** Aliases of up to 4 characters ("LLC") are matched case-sensitively and are not company suffixes ("Acme LLC"). */
+/** Aliases of up to 4 characters ("JU") are matched case-sensitively and are not company suffixes ("Acme Ltd"). */
 const isShortAlias = (name: string): boolean => name.length <= 4;
 
 const namePattern = (name: string, flags: string): RegExp => {
@@ -22,14 +22,14 @@ const namePattern = (name: string, flags: string): RegExp => {
   return new RegExp(`(?<![${LETTER_OR_DIGIT}])${body}(?![${LETTER_OR_DIGIT}])`, flags);
 };
 
-/** True when `text` contains the alias as the business, not as someone else's "<Capitalised Word> LLC". */
+/** True when `text` contains the alias as the business, not as someone else's "<Capitalised Word> Ltd". */
 const hasNameMention = (text: string, name: string): boolean => {
   const folded = foldDiacritics(text);
   if (!isShortAlias(name)) return namePattern(name, 'iu').test(folded);
   for (const match of folded.matchAll(namePattern(name, 'gu'))) {
     const before = folded.slice(Math.max(0, match.index - 40), match.index);
     const after = folded.slice(match.index + match[0].length, match.index + match[0].length + 3);
-    // "Acme Education LLC" / "Foo Visa Services, LLC.": a company suffix, not our alias.
+    // "Acme Education Ltd" / "Foo Visa Services, Ltd.": a company suffix, not our alias.
     if (/[A-Z][\w&'.-]*\s+$/.test(before)) continue;
     if (/[A-Z][\w&'.-]*,\s*$/.test(before) && /^\s*(?:[.,;:)]|$)/.test(after)) continue;
     return true;

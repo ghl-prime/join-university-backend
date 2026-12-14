@@ -9,7 +9,7 @@
       },
       {
         "label": "About",
-        "href": "/about-us"
+        "href": "/about"
       },
       {
         "label": "Courses",
@@ -17,7 +17,7 @@
       },
       {
         "label": "Medical Foundation",
-        "href": "/medical-foundation"
+        "href": "/medical-foundation-programme"
       },
       {
         "label": "NCUK Foundation",
@@ -72,7 +72,7 @@
       {
         "key": "readMore",
         "label": "Read More →",
-        "href": "/about-us"
+        "href": "/about"
       }
     ],
     "columns": [
@@ -85,7 +85,7 @@
           },
           {
             "label": "About",
-            "href": "/about-us"
+            "href": "/about"
           },
           {
             "label": "Courses",
