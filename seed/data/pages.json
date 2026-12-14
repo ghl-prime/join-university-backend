@@ -240,7 +240,18 @@
         "source": {
           "collection": "testimonials"
         },
-        "intro": "Real reviews from students we’ve guided into UK universities."
+        "intro": "Real reviews from students we’ve guided into UK universities.",
+        "featured": [
+          "Cîrciumaru Andreea",
+          "Luis De Sousa",
+          "Aurelia Vasconcelos",
+          "Lela Ionela",
+          "Gheorghe Vilagi",
+          "Rahimullah Saighani",
+          "Pathmasri Vimalendira",
+          "Mădălina Valentina Bodescu",
+          "Straus Herbert"
+        ]
       },
       "videoShorts": {
         "title": "Find Out More About Us",
@@ -642,6 +653,42 @@
             "text": "No obligation"
           }
         ]
+      },
+      "studyInUk": {
+        "eyebrow": "Study in the UK",
+        "title": "Start Your UK University Journey with Confidence",
+        "text": "Whether you are starting out or coming back to education, our advisors map out the right course, funding and visa route for you, completely free.",
+        "image": {
+          "src": "/images/home/study-in-uk-poster-ju.webp",
+          "alt": "Want to study in the UK? With scholarships. Free university application guidance, UCAS and student finance support, pre-sessional English preparation, expert counselling and visa help."
+        },
+        "items": [
+          {
+            "icon": "BadgePercent",
+            "title": "Scholarship guidance",
+            "text": "We help you find and apply for funding you may qualify for."
+          },
+          {
+            "icon": "Landmark",
+            "title": "UCAS & student finance",
+            "text": "Support with your UCAS application and student finance forms."
+          },
+          {
+            "icon": "ShieldCheck",
+            "title": "Visa assistance",
+            "text": "Clear guidance on documents and your student visa application."
+          },
+          {
+            "icon": "FileCheck2",
+            "title": "Free, start to finish",
+            "text": "One advisor from choosing a course to accepting your offer."
+          }
+        ],
+        "primaryCta": {
+          "label": "Apply now",
+          "href": "/application-form"
+        },
+        "whatsappLabel": "Chat on WhatsApp"
       }
     },
     "status": "published"
@@ -1032,8 +1079,8 @@
       "aboutHero": {
         "title": "About Us",
         "image": {
-          "src": "/images/about/hero.webp",
-          "alt": "Graduating student smiling"
+          "src": "/images/about/hero-students.webp",
+          "alt": "Two smiling students taking a selfie in a university lecture hall"
         },
         "text": "Free, honest and independent guidance for students choosing and applying to UK universities and colleges, since 2017."
       }
@@ -1248,8 +1295,8 @@
           "href": "/medical-foundation-application"
         },
         "image": {
-          "src": "/images/medical-foundation/hero.webp",
-          "alt": "Medical foundation students"
+          "src": "/images/medical-foundation/hero-doctors.webp",
+          "alt": "Two doctors in white coats reviewing notes on a tablet"
         }
       },
       "medicalReadyCta": {
@@ -1396,8 +1443,8 @@
           }
         ],
         "image": {
-          "src": "/images/medical-foundation/doctors.webp",
-          "alt": "Medical doctors and students"
+          "src": "/images/medical-foundation/medical-team-hq.webp",
+          "alt": "Team of smiling doctors and medical staff in white coats and scrubs"
         }
       },
       "programmeFacts": {
@@ -1458,7 +1505,20 @@
             "title": "Biomedical Science",
             "description": "BSc Biomedical Science and research tracks"
           }
-        ]
+        ],
+        "images": [
+          {
+            "src": "/images/medical-foundation/progression-anatomy-session.webp",
+            "alt": "Medical foundation students learning human anatomy with a tutor",
+            "position": "60% 40%"
+          },
+          {
+            "src": "/images/medical-foundation/progression-chemistry-lab.webp",
+            "alt": "Students working on a chemistry experiment in a science lab",
+            "position": "65% 50%"
+          }
+        ],
+        "badge": "Healthcare degree routes"
       },
       "studentExperience": {
         "eyebrow": "Student Experience",
