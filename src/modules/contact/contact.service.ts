@@ -1,7 +1,7 @@
-import { env } from '@/config/env.js';
 import { createInboxService, triageColumns } from '@/core/inbox-service.js';
 import type { RequestMeta } from '@/core/submissions.js';
 import { markLead } from '@/modules/visitors/visitors.service.js';
+import { getDelivery } from '@/modules/delivery/delivery.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
 import { postWebhook } from '@/services/webhook.js';
@@ -16,7 +16,8 @@ const notify = async (contact: {
   subject: string;
   message: string;
 }) => {
-  if (!env.NOTIFY_EMAIL) return;
+  const to = (await getDelivery()).formsEmail;
+  if (!to) return;
   const { html, text } = renderEmail({
     heading: 'New contact form message',
     rows: [
@@ -28,7 +29,7 @@ const notify = async (contact: {
     ],
   });
   await sendMail({
-    to: env.NOTIFY_EMAIL,
+    to,
     subject: `Contact form: ${contact.subject}, ${contact.fullName}`,
     text,
     html,
@@ -51,8 +52,9 @@ const submit = async (input: ContactSubmission, meta: RequestMeta) => {
   }
   const contact = await Contact.create({ ...fields, ...meta, pageUrl: pageUrl ?? meta.pageUrl });
   await markLead(vid, contact._id, 'contact').catch(() => undefined);
+  const delivery = await getDelivery();
   const [webhook] = await Promise.all([
-    postWebhook(env.CONTACT_WEBHOOK_URL, {
+    postWebhook(delivery.contactWebhook, {
       fullName: contact.fullName,
       email: contact.email,
       phone: contact.phone,

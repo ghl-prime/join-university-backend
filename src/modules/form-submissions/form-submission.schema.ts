@@ -39,7 +39,7 @@ export const formSubmissionSchemas = {
           .max(100),
       ),
       pageUrl: optionalText(500),
-      /** Visitor-tracker browser id (llc_vid cookie); links the submission to its visit on the Visitors page. */
+      /** Visitor-tracker browser id (ju_vid cookie); links the submission to its visit on the Visitors page. */
       vid: optionalText(64),
       ...honeypot,
     }),

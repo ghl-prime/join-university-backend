@@ -8,7 +8,7 @@ import { DomUtils, parseDocument } from 'htmlparser2';
 
 const { getAttributeValue, getChildren, getName, getText, findAll, findOne } = DomUtils;
 
-const LIVE_HOSTS = /^https?:\/\/(?:www\.)?londonlanguageclub\.co\.uk/i;
+const LIVE_HOSTS = /^https?:\/\/(?:www\.)?joinuniversity\.org\.uk/i;
 
 const hasClass = (node, name) =>
   isTag(node) && (getAttributeValue(node, 'class') ?? '').split(/\s+/).includes(name);

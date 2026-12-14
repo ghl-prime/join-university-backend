@@ -23,7 +23,7 @@ const visitSchema = new Schema(
   {
     /** Random id for the tab session (sessionStorage). One document per session. */
     sid: { type: String, required: true, maxlength: 64 },
-    /** Random id for the browser (first-party cookie "llc_vid"), shared by its visits. */
+    /** Random id for the browser (first-party cookie "ju_vid"), shared by its visits. */
     vid: { type: String, required: true, maxlength: 64 },
 
     startedAt: { type: Date, required: true },

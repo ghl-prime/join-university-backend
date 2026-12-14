@@ -1,4 +1,3 @@
-import { env } from '@/config/env.js';
 import {
   type Attachment,
   type IncomingAttachment,
@@ -11,10 +10,13 @@ import { AppError } from '@/core/http/app-error.js';
 import { type InboxRow, attachmentColumn, createInboxService, triageColumns } from '@/core/inbox-service.js';
 import type { RequestMeta } from '@/core/submissions.js';
 import { markLead } from '@/modules/visitors/visitors.service.js';
+import { getDelivery } from '@/modules/delivery/delivery.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
 import { postWebhook } from '@/services/webhook.js';
 
+import type { Contact } from '@/modules/contact/contact.model.js';
+import { CareerEnquiry } from '@/modules/career-enquiries/career-enquiry.model.js';
 import { FormSetting, FormSubmission } from './form-submission.model.js';
 import type { FormSettingInput, FormSubmissionInput } from './form-submission.schema.js';
 
@@ -25,15 +27,17 @@ interface Answer {
 }
 
 /** Settings row for a form, created with defaults the first time the form is submitted. */
-const settingFor = (formKey: string, formName: string) =>
-  FormSetting.findOneAndUpdate(
+const settingFor = async (formKey: string, formName: string) => {
+  const defaultUrl = (await getDelivery()).formsDefaultWebhook ?? '';
+  return FormSetting.findOneAndUpdate(
     { formKey },
     {
       $set: { formName },
-      $setOnInsert: { webhookUrl: env.FORMS_DEFAULT_WEBHOOK_URL ?? '', webhookEnabled: true },
+      $setOnInsert: { webhookUrl: defaultUrl, webhookEnabled: true },
     },
     { upsert: true, new: true },
   ).lean();
+};
 
 /** Webhook body: { "Question label": value, ... } plus request details (Elementor-style, as in the source). */
 const webhookBody = (submission: {
@@ -97,7 +101,7 @@ const submit = async (input: FormSubmissionInput, meta: RequestMeta, file?: Inco
   await markLead(vid, submission._id, 'form').catch(() => undefined);
   const { setting } = await deliver(String(submission._id));
 
-  const to = setting.notifyEmail || env.NOTIFY_EMAIL;
+  const to = setting.notifyEmail || (await getDelivery()).formsEmail;
   if (to) {
     const { html, text } = renderEmail({
       heading: `New submission: ${submission.formName}`,
@@ -177,7 +181,49 @@ const listForms = async () => {
       notifyEmail: setting.notifyEmail ?? '',
     });
   }
-  return rows.sort((a, b) => b.new - a.new || a.formName.localeCompare(b.formName));
+  // The site has six forms; each always gets a card, even before its first submission.
+  const canonical: [string, string][] = [
+    ['free-consultation', 'Free Consultation & Contact'],
+    ['application-form', 'Course Application'],
+    ['international-foundation-year-application', 'International Foundation Year'],
+    ['medical-foundation-application', 'Medical Foundation'],
+  ];
+  for (const [formKey, formName] of canonical) {
+    if (rows.some((r) => r.formKey === formKey)) continue;
+    const setting = settingByKey.get(formKey);
+    rows.push({
+      formKey,
+      formName: setting?.formName || formName,
+      total: 0,
+      new: 0,
+      unread: 0,
+      lastAt: undefined as unknown as Date,
+      webhookUrl: setting?.webhookUrl ?? '',
+      webhookEnabled: setting?.webhookEnabled ?? true,
+      notifyEmail: setting?.notifyEmail ?? '',
+    });
+  }
+  const stats = async (model: typeof Contact) => {
+    const [total, fresh, unread, last] = await Promise.all([
+      model.countDocuments(),
+      model.countDocuments({ status: 'new' }),
+      model.countDocuments({ isRead: false }),
+      model.findOne().sort({ createdAt: -1 }).select('createdAt').lean<{ createdAt?: Date }>(),
+    ]);
+    return { total, new: fresh, unread, lastAt: last?.createdAt as Date };
+  };
+  const delivery = await getDelivery();
+  const careerStats = await stats(CareerEnquiry as unknown as typeof Contact);
+  const external = [
+    { formKey: 'career', formName: 'Career / Join Our Team', ...careerStats, webhookUrl: delivery.careerWebhook ?? '', webhookEnabled: true, notifyEmail: delivery.careersEmail ?? '', href: '/dashboard/career' },
+  ];
+  const order = ['free-consultation', 'career', 'international-foundation-year-application', 'application-form', 'medical-foundation-application'];
+  const all = [...rows.map((r) => ({ ...r, href: undefined as string | undefined })), ...external];
+  return all.sort((a, b) => {
+    const ia = order.indexOf(a.formKey);
+    const ib = order.indexOf(b.formKey);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.formName.localeCompare(b.formName);
+  });
 };
 
 const answersOf = (row: InboxRow) => (Array.isArray(row.fields) ? (row.fields as Answer[]) : []);

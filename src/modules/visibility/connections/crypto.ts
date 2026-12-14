@@ -76,7 +76,7 @@ export const resolveEncryptionKey = (options: KeyOptions): Buffer => {
     'SETTINGS_ENCRYPTION_KEY is not set; deriving the credential encryption key from JWT_ACCESS_SECRET (development only)',
   );
   return Buffer.from(
-    hkdfSync('sha256', options.jwtSecret, 'llc-integration-secrets', 'settings-encryption-key-v1', 32),
+    hkdfSync('sha256', options.jwtSecret, 'ju-integration-secrets', 'settings-encryption-key-v1', 32),
   );
 };
 

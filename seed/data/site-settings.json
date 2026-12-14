@@ -34,15 +34,15 @@
     "socials": {
       "facebook": "https://www.facebook.com/joinuniversityuk",
       "instagram": "https://www.instagram.com/joinuniversityuk/",
-      "youtube": "https://www.youtube.com/@LondonLanguageClub",
-      "linkedin": "https://www.linkedin.com/company/londonlanguageclub/",
+      "youtube": "",
+      "linkedin": "",
       "tiktok": "https://www.tiktok.com/@joinuniversityuk"
     },
-    "youtubeShorts": "https://www.youtube.com/@LondonLanguageClub/shorts",
+    "youtubeShorts": "",
     "googleReviews": {
       "rating": "4.9",
       "count": "562 Google reviews",
-      "url": "https://www.google.com/search?q=London+Language+Club+reviews",
+      "url": "https://www.google.com/search?q=Join+University+reviews",
       "name": "Join University",
       "avatar": {
         "src": "/images/home/reviews/ju-profile.webp",

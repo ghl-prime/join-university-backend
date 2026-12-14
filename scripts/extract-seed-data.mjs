@@ -45,7 +45,7 @@ const args = new Map(
 const frontendRoot = path.resolve(backendRoot, args.get('frontend') ?? '../frontend');
 const offline = args.has('offline');
 const outDir = path.join(backendRoot, 'seed', 'data');
-const cacheDir = path.join(tmpdir(), 'llc-seed-cache');
+const cacheDir = path.join(tmpdir(), 'ju-seed-cache');
 mkdirSync(cacheDir, { recursive: true });
 mkdirSync(outDir, { recursive: true });
 

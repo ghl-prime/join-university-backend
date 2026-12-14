@@ -1,10 +1,10 @@
 import { createHash, randomBytes } from 'node:crypto';
 
-import { env } from '@/config/env.js';
 import { AppError } from '@/core/http/app-error.js';
 import { logger } from '@/core/logger.js';
 import { DUMMY_HASH, hashPassword, verifyPassword } from '@/core/utils/password.js';
 import { exactRegex } from '@/core/utils/text.js';
+import { getDelivery } from '@/modules/delivery/delivery.service.js';
 import { isMailConfigured, sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
 import { User } from '@/modules/users/user.model.js';
@@ -53,11 +53,11 @@ const revokeSessions = async (userId: string) => {
   await User.updateOne({ _id: userId }, { $inc: { tokenVersion: 1 } });
 };
 
-const resetLinkBase = () => env.ADMIN_URL ?? env.FRONTEND_URL ?? 'http://localhost:3000';
+const resetLinkBase = async () => (await getDelivery()).adminUrl ?? 'http://localhost:3000';
 
 /** Same reply whether or not the account exists. */
 const forgotPassword = async (emailAddress: string) => {
-  if (!isMailConfigured()) {
+  if (!(await isMailConfigured())) {
     throw new AppError(
       503,
       'Password reset emails are not set up. Ask an administrator to reset your password.',
@@ -71,7 +71,7 @@ const forgotPassword = async (emailAddress: string) => {
   user.passwordResetExpires = new Date(Date.now() + RESET_TTL_MINUTES * 60_000);
   await user.save();
 
-  const url = `${resetLinkBase()}/reset-password?token=${token}`;
+  const url = `${await resetLinkBase()}/reset-password?token=${token}`;
   const { html, text } = renderEmail({
     heading: 'Reset your password',
     paragraphs: [
@@ -114,6 +114,7 @@ const resetPassword = async (token: string, password: string) => {
   user.password = await hashPassword(password);
   user.passwordResetTokenHash = undefined;
   user.passwordResetExpires = undefined;
+  user.invitedAt = undefined;
   user.tokenVersion = (user.tokenVersion ?? 0) + 1;
   await user.save();
   logger.info({ userId: String(user._id) }, 'Password reset via email link');

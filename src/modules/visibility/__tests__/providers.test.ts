@@ -165,7 +165,7 @@ describe('Search Console adapter', () => {
   const { privateKey } = generateKeyPairSync('rsa', { modulusLength: 2048 });
   const pem = privateKey.export({ type: 'pkcs8', format: 'pem' }) as string;
   const config = {
-    siteUrl: 'sc-domain:londonlanguageclub.co.uk',
+    siteUrl: 'sc-domain:joinuniversity.org.uk',
     clientEmail: 'tracker@project.iam.gserviceaccount.com',
     privateKey: pem.replace(/\n/g, '\\n'), // as stored in a .env file
   };
@@ -187,7 +187,7 @@ describe('Search Console adapter', () => {
     const urls = fetchMock.mock.calls.map(([url]) => url);
     expect(urls.filter((u) => u.includes('oauth2.googleapis.com'))).toHaveLength(1);
     const queryCall = fetchMock.mock.calls.find(([url]) => url.includes('searchAnalytics'));
-    expect(queryCall?.[0]).toContain(encodeURIComponent('sc-domain:londonlanguageclub.co.uk'));
+    expect(queryCall?.[0]).toContain(encodeURIComponent('sc-domain:joinuniversity.org.uk'));
     const body = JSON.parse(queryCall?.[1]?.body as string) as {
       dimensionFilterGroups: { filters: { expression: string }[] }[];
     };
@@ -218,7 +218,7 @@ describe('Bing Webmaster adapter', () => {
   it('fetches the query stats once and answers several keywords from the cache', async () => {
     const fetchMock = vi.fn<FetchLike>().mockResolvedValue(json(fixtureJson('bing-stats.json')));
     const provider = createBingProvider(
-      { apiKey: 'bing-key-1234', siteUrl: 'https://www.londonlanguageclub.co.uk/' },
+      { apiKey: 'bing-key-1234', siteUrl: 'https://www.joinuniversity.org.uk/' },
       { fetch: fetchMock },
     );
     const ctx = { ...context(), now: new Date('2026-02-10T12:00:00Z') };

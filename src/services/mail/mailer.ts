@@ -1,11 +1,11 @@
 import nodemailer, { type Transporter } from 'nodemailer';
 
-import { env } from '@/config/env.js';
 import { logger } from '@/core/logger.js';
+import { type EffectiveDelivery, getDelivery } from '@/modules/delivery/delivery.service.js';
 
 /**
  * Provider abstraction kept from the source backend (Gmail / SMTP via nodemailer), plus SendGrid over its HTTP API
- * (no SDK needed). Configuration is env-only. When nothing is configured every send is a logged no-op, so form
+ * (no SDK needed). Configured in the dashboard (Settings → Email), with .env values as the fallback. When nothing is configured every send is a logged no-op, so form
  * submissions are still stored and the request never fails because of email.
  */
 export interface MailMessage {
@@ -77,52 +77,63 @@ const sendgridProvider = (apiKey: string): MailProvider => ({
   },
 });
 
-const resolveProvider = (): MailProvider | null => {
-  switch (env.MAIL_PROVIDER) {
+/** One SMTP transporter per distinct account, so connections are reused between sends. */
+const smtpCache = new Map<string, MailProvider>();
+const smtpFor = (o: { host: string; port: number; secure: boolean; user: string; pass: string }) => {
+  const k = JSON.stringify(o);
+  let p = smtpCache.get(k);
+  if (!p) {
+    smtpCache.clear();
+    p = smtpProvider(o);
+    smtpCache.set(k, p);
+  }
+  return p;
+};
+
+const resolveProvider = (eff: EffectiveDelivery): MailProvider | null => {
+  const m = eff.mail;
+  switch (m.provider) {
     case 'smtp':
-      return env.SMTP_HOST && env.SMTP_USER && env.SMTP_PASS
-        ? smtpProvider({
-            host: env.SMTP_HOST,
-            port: env.SMTP_PORT,
-            secure: env.SMTP_SECURE ?? env.SMTP_PORT === 465,
-            user: env.SMTP_USER,
-            pass: env.SMTP_PASS,
-          })
+      return m.host && m.user && m.pass
+        ? smtpFor({ host: m.host, port: m.port, secure: m.secure ?? m.port === 465, user: m.user, pass: m.pass })
         : null;
     case 'gmail':
-      return env.SMTP_USER && env.SMTP_PASS
-        ? smtpProvider({
-            host: 'smtp.gmail.com',
-            port: 465,
-            secure: true,
-            user: env.SMTP_USER,
-            // Google shows app passwords in groups of four.
-            pass: env.SMTP_PASS.replace(/\s+/g, ''),
-          })
+      return m.user && m.pass
+        ? // Google shows app passwords in groups of four.
+          smtpFor({ host: 'smtp.gmail.com', port: 465, secure: true, user: m.user, pass: m.pass.replace(/\s+/g, '') })
         : null;
     case 'sendgrid':
-      return env.SENDGRID_API_KEY ? sendgridProvider(env.SENDGRID_API_KEY) : null;
-    case 'none':
+      return m.sendgridKey ? sendgridProvider(m.sendgridKey) : null;
+    default:
       return null;
   }
 };
 
-const provider = resolveProvider();
-const fromAddress = env.MAIL_FROM ?? env.SMTP_USER;
+/** Mail settings come from the dashboard (Settings → Email), falling back to the .env values. */
+export const isMailConfigured = async (): Promise<boolean> => {
+  const eff = await getDelivery();
+  return Boolean(resolveProvider(eff) && eff.mail.fromEmail);
+};
 
-export const isMailConfigured = (): boolean => Boolean(provider && fromAddress);
+/** Sends an email and throws when it cannot be delivered (used by "send test email"). */
+export const sendMailOrThrow = async (message: MailMessage): Promise<void> => {
+  const eff = await getDelivery();
+  const provider = resolveProvider(eff);
+  if (!provider || !eff.mail.fromEmail) throw new Error('Email is not set up yet. Save the mail settings first.');
+  await provider.send({ ...message, from: eff.mail.fromEmail, fromName: eff.mail.fromName });
+};
 
 /** Sends an email; resolves `false` (and logs) instead of throwing when mail is off or delivery fails. */
 export const sendMail = async (message: MailMessage): Promise<boolean> => {
-  if (!provider || !fromAddress) {
+  if (!(await isMailConfigured())) {
     logger.debug({ subject: message.subject }, 'Mail not configured; skipping email');
     return false;
   }
   try {
-    await provider.send({ ...message, from: fromAddress, fromName: env.MAIL_FROM_NAME });
+    await sendMailOrThrow(message);
     return true;
   } catch (error) {
-    logger.error({ err: error, provider: provider.name, subject: message.subject }, 'Email delivery failed');
+    logger.error({ err: error, subject: message.subject }, 'Email delivery failed');
     return false;
   }
 };

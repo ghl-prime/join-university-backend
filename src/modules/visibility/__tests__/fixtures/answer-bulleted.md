@@ -1,5 +1,5 @@
 Popular consultancies include:
 
 - Study Group
-- London Language Club - specialises in NCUK
+- Join University - specialises in NCUK
 - IDP Education

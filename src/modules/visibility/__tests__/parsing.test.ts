@@ -21,8 +21,8 @@ import { fixtureJson, fixtureText, profile } from './helpers/fixtures.js';
 
 describe('domain normalisation', () => {
   it('normalises hosts: protocol, www, port, credentials, case, trailing dot', () => {
-    expect(normaliseHost('HTTPS://User:pw@WWW.LondonLanguageClub.co.uk:8443/path?x=1')).toBe(
-      'londonlanguageclub.co.uk',
+    expect(normaliseHost('HTTPS://User:pw@WWW.joinuniversity.org.uk:8443/path?x=1')).toBe(
+      'joinuniversity.org.uk',
     );
     expect(normaliseHost('www.example.com.')).toBe('example.com');
     expect(normaliseHost('not a host')).toBeNull();
@@ -49,11 +49,11 @@ describe('domain normalisation', () => {
   });
 
   it('treats subdomains as the same site but not look-alike domains', () => {
-    const domain = 'londonlanguageclub.co.uk';
-    expect(isSameSite('blog.londonlanguageclub.co.uk', domain)).toBe(true);
-    expect(isSameSite('www.londonlanguageclub.co.uk', domain)).toBe(true);
-    expect(isSameSite('notlondonlanguageclub.co.uk', domain)).toBe(false);
-    expect(isSameSite('londonlanguageclub.co.uk.evil.com', domain)).toBe(false);
+    const domain = 'joinuniversity.org.uk';
+    expect(isSameSite('blog.joinuniversity.org.uk', domain)).toBe(true);
+    expect(isSameSite('www.joinuniversity.org.uk', domain)).toBe(true);
+    expect(isSameSite('notjoinuniversity.org.uk', domain)).toBe(false);
+    expect(isSameSite('joinuniversity.org.uk.evil.com', domain)).toBe(false);
   });
 
   it('computes registrable domains with common second-level suffixes', () => {
@@ -74,19 +74,19 @@ describe('domain normalisation', () => {
 
 describe('mention detection', () => {
   it('detects the full name case-insensitively, with hyphen/space variants and accents folded', () => {
-    expect(detectMention('We like london language club.', [], profile).matchedBy).toEqual(['name']);
-    expect(detectMention('London-Language-Club helps students', [], profile).mentioned).toBe(true);
+    expect(detectMention('We like join university.', [], profile).matchedBy).toEqual(['name']);
+    expect(detectMention('Join-University helps students', [], profile).mentioned).toBe(true);
     expect(detectMention('Study with a different club', [], profile).mentioned).toBe(false);
   });
 
   it('detects the domain in text, including subdomains and trailing punctuation', () => {
-    expect(detectMention('see www.londonlanguageclub.co.uk.', [], profile).matchedBy).toContain('domain');
-    expect(detectMention('visit blog.londonlanguageclub.co.uk/ncuk', [], profile).mentioned).toBe(true);
-    expect(detectMention('visit notlondonlanguageclub.co.uk', [], profile).mentioned).toBe(false);
+    expect(detectMention('see www.joinuniversity.org.uk.', [], profile).matchedBy).toContain('domain');
+    expect(detectMention('visit blog.joinuniversity.org.uk/ncuk', [], profile).mentioned).toBe(true);
+    expect(detectMention('visit notjoinuniversity.org.uk', [], profile).mentioned).toBe(false);
   });
 
   it('counts a citation to the business domain as visibility, and can be told not to', () => {
-    const citations = ['https://www.londonlanguageclub.co.uk/courses?utm_source=x'];
+    const citations = ['https://www.joinuniversity.org.uk/courses?utm_source=x'];
     expect(detectMention('NCUK is offered widely.', citations, profile)).toEqual({
       mentioned: true,
       matchedBy: ['citation'],
@@ -94,14 +94,14 @@ describe('mention detection', () => {
     expect(
       detectMention('NCUK is offered widely.', citations, profile, { citationCounts: false }).mentioned,
     ).toBe(false);
-    expect(detectMention('x', ['https://other.com/londonlanguageclub.co.uk'], profile).mentioned).toBe(false);
+    expect(detectMention('x', ['https://other.com/joinuniversity.org.uk'], profile).mentioned).toBe(false);
   });
 
-  it('matches the short alias LLC only as a standalone, case-sensitive word and not as a company suffix', () => {
-    expect(detectMention(fixtureText('answer-llc-suffix.md'), [], profile).mentioned).toBe(false);
-    expect(detectMention('Many students choose LLC for NCUK.', [], profile).mentioned).toBe(true);
-    expect(detectMention('also, LLC is mentioned', [], profile).mentioned).toBe(true);
-    expect(detectMention('llc is not us', [], profile).mentioned).toBe(false);
+  it('matches the short alias JU only as a standalone, case-sensitive word and not as a company suffix', () => {
+    expect(detectMention(fixtureText('answer-ju-suffix.md'), [], profile).mentioned).toBe(false);
+    expect(detectMention('Many students choose JU for NCUK.', [], profile).mentioned).toBe(true);
+    expect(detectMention('also, JU is mentioned', [], profile).mentioned).toBe(true);
+    expect(detectMention('ju is not us', [], profile).mentioned).toBe(false);
     expect(detectMention('SKILLCRAFT teaches', [], profile).mentioned).toBe(false);
   });
 });
@@ -128,24 +128,24 @@ describe('rank extraction', () => {
     // Named only in another item's description: never guessed.
     expect(extractRank(fixtureText('answer-description-only.md'), profile)).toBeNull();
     expect(extractRankDetail(fixtureText('answer-description-only.md'), profile).reason).toBe('not-in-list');
-    expect(extractRankDetail('London Language Club is great.', profile).reason).toBe('no-lists');
-    expect(extractRank('1. London Language Club only', profile)).toBeNull(); // one-item "list"
+    expect(extractRankDetail('Join University is great.', profile).reason).toBe('no-lists');
+    expect(extractRank('1. Join University only', profile)).toBeNull(); // one-item "list"
     expect(extractRank('', profile)).toBeNull();
   });
 
   it('returns null for numbered lists that do not start at 1 or have gaps', () => {
-    expect(extractRank('3. Study Group\n4. London Language Club\n5. IDP', profile)).toBeNull();
-    expect(extractRank('1. Study Group\n3. London Language Club\n4. IDP', profile)).toBeNull();
+    expect(extractRank('3. Study Group\n4. Join University\n5. IDP', profile)).toBeNull();
+    expect(extractRank('1. Study Group\n3. Join University\n4. IDP', profile)).toBeNull();
   });
 
   it('returns null when the business is in several items of the same list', () => {
     expect(
-      extractRank('1. London Language Club\n2. Study Group\n3. London Language Club', profile),
+      extractRank('1. Join University\n2. Study Group\n3. Join University', profile),
     ).toBeNull();
   });
 
   it('only counts top-level items, folding nested bullets into the parent', () => {
-    const text = '1. Study Group\n   - London Language Club partners\n2. IDP\n3. Hotcourses';
+    const text = '1. Study Group\n   - Join University partners\n2. IDP\n3. Hotcourses';
     expect(extractRank(text, profile)).toBeNull();
   });
 });
@@ -161,7 +161,7 @@ describe('competitors', () => {
       [
         'https://www.studygroup.com/uk',
         'https://studygroup.com/other',
-        'https://blog.londonlanguageclub.co.uk/x',
+        'https://blog.joinuniversity.org.uk/x',
         'https://en.wikipedia.org/wiki/X',
         'https://www.kaplan.co.uk/a',
       ],
@@ -178,7 +178,7 @@ describe('provider response parsing', () => {
     expect(out.position).toBe(3);
     expect(out.matchedBy).toEqual(['name', 'citation']);
     expect(out.citations).toEqual([
-      'https://londonlanguageclub.co.uk',
+      'https://joinuniversity.org.uk',
       'https://studygroup.com',
       'https://www.idp.com/uk/?utm_source=x',
     ]);
@@ -205,7 +205,7 @@ describe('provider response parsing', () => {
     const out = parseBraveResponse(fixtureJson('brave-results.json'), profile);
     expect(out).toMatchObject({ mentioned: true, position: 4, matchedBy: ['citation'] });
     expect(out.competitors.map((c) => c.domain)).toEqual(['ncuk.ac.uk', 'studygroup.com']);
-    expect(out.snippet).toContain('London Language Club');
+    expect(out.snippet).toContain('Join University');
   });
 
   it('reports absent / look-alike domains and empty results as not mentioned with null position', () => {

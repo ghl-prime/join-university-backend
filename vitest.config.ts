@@ -14,7 +14,7 @@ export default defineConfig({
     env: {
       NODE_ENV: 'test',
       LOG_LEVEL: 'silent',
-      DATABASE_URI: 'mongodb://127.0.0.1:1/llc-test',
+      DATABASE_URI: 'mongodb://127.0.0.1:1/ju-test',
       JWT_ACCESS_SECRET: 'test-access-secret-test-access-secret-0123456789',
       JWT_REFRESH_SECRET: 'test-refresh-secret-test-refresh-secret-0123456789',
       GEMINI_API_KEY: '',

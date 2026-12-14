@@ -6,7 +6,7 @@ Top picks:
 
 Other helpful names:
 
-1. London Language Club
+1. Join University
 2. Kaplan
 
-Also, LLC is mentioned in several reviews.
+Also, JU is mentioned in several reviews.
