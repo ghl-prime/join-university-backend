@@ -40,17 +40,13 @@ const notify = async (contact: {
 /** Stores the message first, then forwards it (CRM webhook + email). Neither can fail the request. */
 const submit = async (input: ContactSubmission, meta: RequestMeta) => {
   const { website, pageUrl, vid, ...fields } = input;
-  // Honeypot filled: keep the message for review as spam (no webhook or email) instead of losing it.
-  if (website) {
-    const spam = await Contact.create({
-      ...fields,
-      ...meta,
-      pageUrl: pageUrl ?? meta.pageUrl,
-      status: 'spam',
-    });
-    return { id: String(spam._id) };
-  }
-  const contact = await Contact.create({ ...fields, ...meta, pageUrl: pageUrl ?? meta.pageUrl });
+  // Every message is stored and forwarded (webhook + email); a filled honeypot only marks it as spam.
+  const contact = await Contact.create({
+    ...fields,
+    ...meta,
+    pageUrl: pageUrl ?? meta.pageUrl,
+    ...(website ? { status: 'spam' } : {}),
+  });
   await markLead(vid, contact._id, 'contact').catch(() => undefined);
   const delivery = await getDelivery();
   const [webhook] = await Promise.all([
@@ -62,6 +58,7 @@ const submit = async (input: ContactSubmission, meta: RequestMeta) => {
       message: contact.message,
       pageUrl: contact.pageUrl,
       createdAt: contact.createdAt,
+      spam: Boolean(website),
       source: 'Join University website',
     }),
     notify(contact),

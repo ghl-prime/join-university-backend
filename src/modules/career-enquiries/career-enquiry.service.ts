@@ -19,16 +19,7 @@ import type { CareerEnquirySubmission } from './career-enquiry.schema.js';
 /** `file` is the optional multipart `attachment` (CV); it is written only after the body passed validation. */
 const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: IncomingAttachment) => {
   const { website, terms, pageUrl, vid, ...fields } = input;
-  if (website) {
-    const spam = await CareerEnquiry.create({
-      ...fields,
-      agreedToTerms: terms,
-      ...meta,
-      pageUrl: pageUrl ?? meta.pageUrl,
-      status: 'spam',
-    });
-    return { id: String(spam._id) };
-  }
+  // Every enquiry is stored and forwarded (webhook + email); a filled honeypot only marks it as spam.
   const attachment = file ? await storeAttachment(file) : undefined;
   let enquiry;
   try {
@@ -38,6 +29,7 @@ const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: 
       ...meta,
       pageUrl: pageUrl ?? meta.pageUrl,
       ...(attachment ? { attachment } : {}),
+      ...(website ? { status: 'spam' } : {}),
     });
   } catch (error) {
     await removeAttachment(attachment);
@@ -76,6 +68,7 @@ const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: 
       ...fields,
       ...(attachment ? { attachmentUrl: attachmentLink(attachment), attachmentName: attachment.name } : {}),
       createdAt: enquiry.createdAt,
+      spam: Boolean(website),
       source: 'Join University website',
     }),
     email(),
