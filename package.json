@@ -23,6 +23,7 @@
     "seed:extract": "node scripts/extract-seed-data.mjs",
     "seed:prod": "node dist/scripts/seed.js",
     "content:sync": "tsx src/scripts/sync-content.ts",
+    "content:aeo": "tsx src/scripts/aeo-content.ts",
     "blog:sync-live": "tsx src/scripts/blog-sync-live.ts",
     "seo:collect": "node scripts/seo-live-collect.mjs",
     "seo:import": "tsx src/scripts/seo-import.ts"
