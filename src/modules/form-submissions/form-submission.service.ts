@@ -46,6 +46,7 @@ const webhookBody = (submission: {
   fields: Answer[];
   pageUrl?: string;
   createdAt?: Date;
+  status?: string;
   attachment?: Partial<Attachment> | null;
 }) => ({
   ...Object.fromEntries(submission.fields.map((f) => [f.label, f.value])),
@@ -59,6 +60,7 @@ const webhookBody = (submission: {
   form_name: submission.formName,
   'Page URL': submission.pageUrl ?? '',
   Date: (submission.createdAt ?? new Date()).toISOString(),
+  Spam: submission.status === 'spam' ? 'Yes' : 'No',
   'Powered by': 'Join University website',
 });
 
@@ -76,15 +78,8 @@ const deliver = async (submissionId: string) => {
 /** `file` is the optional multipart `attachment`; it is written only after the body passed validation. */
 const submit = async (input: FormSubmissionInput, meta: RequestMeta, file?: IncomingAttachment) => {
   const { website, pageUrl, vid, ...fields } = input;
-  if (website) {
-    const spam = await FormSubmission.create({
-      ...fields,
-      ...meta,
-      pageUrl: pageUrl ?? meta.pageUrl,
-      status: 'spam',
-    });
-    return { id: String(spam._id) };
-  }
+  // Every submission is stored and forwarded (webhook + email). A filled honeypot only marks it as spam
+  // (browser autofill can fill it for real people), and the webhook body says so in its "Spam" field.
   const attachment = file ? await storeAttachment(file) : undefined;
   let submission;
   try {
@@ -93,6 +88,7 @@ const submit = async (input: FormSubmissionInput, meta: RequestMeta, file?: Inco
       ...meta,
       pageUrl: pageUrl ?? meta.pageUrl,
       ...(attachment ? { attachment } : {}),
+      ...(website ? { status: 'spam' } : {}),
     });
   } catch (error) {
     await removeAttachment(attachment);

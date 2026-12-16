@@ -1,0 +1,208 @@
+{
+  "description": "AEO / GEO content update (December 2026): a direct-answer opening paragraph, question-style section headings, fact-based copy and a fuller home FAQ. Applied to the database by `npm run content:aeo`, which only changes a field while it still holds one of the `from` values (null = the field is missing), so later edits made in the admin are never overwritten.",
+  "edits": [
+    {
+      "page": "home",
+      "path": "heroBanner.answer",
+      "from": [
+        null
+      ],
+      "to": "Join University (JU) is a free UK university admissions service based in London. Since 2017, our multilingual advisors have helped more than 1,000 students enrol at UK universities and colleges. We work with 50+ partner institutions, offer support in 15+ languages and enrol students for four intakes a year: February, April, July and October."
+    },
+    {
+      "page": "home",
+      "path": "studyFlexibly.title",
+      "from": [
+        "Study Flexibly and Build Your Future in the UK"
+      ],
+      "to": "How Can You Study Flexibly and Build Your Future in the UK?"
+    },
+    {
+      "page": "home",
+      "path": "subjectAreas.title",
+      "from": [
+        "Explore Your Favourite\nSubjects at JU",
+        "Explore Subject Areas by Interest"
+      ],
+      "to": "Which Subjects Can You\nStudy with JU?"
+    },
+    {
+      "page": "home",
+      "path": "studyInUk.title",
+      "from": [
+        "Start Your UK University Journey with Confidence"
+      ],
+      "to": "Ready to Start Your UK University Journey with Confidence?"
+    },
+    {
+      "page": "home",
+      "path": "studyInUk.text",
+      "from": [
+        "Whether you are starting out or coming back to education, our advisors map out the right course, funding and visa route for you, completely free."
+      ],
+      "to": "Whether you are starting out or coming back to education, our advisors map out the right course, funding and visa route for you, completely free. We work with 50+ UK universities and colleges and enrol students for 4 intakes a year: February, April, July and October."
+    },
+    {
+      "page": "home",
+      "path": "homeAbout.title",
+      "from": [
+        "Why Students Choose Join University"
+      ],
+      "to": "Why Do Students Choose Join University?"
+    },
+    {
+      "page": "home",
+      "path": "whyChooseBanner.textAfter",
+      "from": [
+        ", we support students at every stage of their UK university course journey – from choosing the right course and preparing applications to verifying documents and getting ready for interviews. Our experienced team provides personalised guidance to help each student find the university that best fits their goals, interests, and qualifications.",
+        ", we support students at every stage of the journey to a UK university – from choosing the right course and preparing applications to verifying documents and getting ready for interviews. Our experienced team offers personalised guidance so each student can find the university that best fits their goals, interests and qualifications."
+      ],
+      "to": ", we support students at every stage of their UK university course journey – from choosing the right course and preparing applications to verifying documents and getting ready for interviews. Our experienced team provides personalised guidance to help each student find the university that best fits their goals, interests, and qualifications. Since 2017, more than 1,000 students have enrolled at UK universities and colleges with our support, and our admissions data shows a 95% university admissions success rate."
+    },
+    {
+      "page": "home",
+      "path": "keyServices.title",
+      "from": [
+        "Take The Next Step Towards Your UK University Journey",
+        "Take the Next Step on Your UK University Journey"
+      ],
+      "to": "How Does Join University Help You Get Into a UK University?"
+    },
+    {
+      "page": "home",
+      "path": "testimonials.title",
+      "from": [
+        "Read More Reviews on Google"
+      ],
+      "to": "What Do Our Students Say About Join University?"
+    },
+    {
+      "page": "home",
+      "path": "trustBand.title",
+      "from": [
+        "Trusted by students across London"
+      ],
+      "to": "Why Do Students Across London Trust Join University?"
+    },
+    {
+      "page": "home",
+      "path": "videoShorts.title",
+      "from": [
+        "Find Out More About Us"
+      ],
+      "to": "What Is It Like to Study with Join University?"
+    },
+    {
+      "page": "home",
+      "path": "homeFaq.title",
+      "from": [
+        "Questions Students Ask Us"
+      ],
+      "to": "What Do Students Ask Before Applying?"
+    },
+    {
+      "page": "home",
+      "path": "homeFaq.items",
+      "from": [
+        [
+          {
+            "question": "Is Join University’s guidance really free?",
+            "answer": "Yes. Your consultation, course matching and application support are all free for students."
+          },
+          {
+            "question": "Who can apply through JU?",
+            "answer": "We support UK learners and international students from across Europe, Asia, Africa and the Middle East who want to study at a UK university or college."
+          },
+          {
+            "question": "What can I study?",
+            "answer": "Undergraduate and postgraduate degrees, foundation degrees, HNC/HND and degree apprenticeships across subjects such as Business, Law, Health & Social Care, Computing, Hospitality and Psychology. Browse every course on our Courses page."
+          },
+          {
+            "question": "Can I get advice in my own language?",
+            "answer": "Yes. Our multilingual advisers support students in more than 15 languages, so you can talk through courses, applications and visas in the language you are most comfortable with."
+          },
+          {
+            "question": "Do you help with documents and interviews?",
+            "answer": "Yes. We help you prepare and check your documents before you apply, support your personal statement and run interview preparation so you know what to expect."
+          },
+          {
+            "question": "How do I get started?",
+            "answer": "Fill in the enquiry form, call us or message us on WhatsApp to book a free one-to-one consultation, at our London office, by phone or on video."
+          }
+        ],
+        [
+          {
+            "question": "Is Join University’s guidance really free?",
+            "answer": "Yes. Your consultation, course matching and application support are all completely free for students."
+          },
+          {
+            "question": "Who can apply through Join University?",
+            "answer": "We support UK learners as well as international students from Europe, Asia, Africa and the Middle East who want to study at a UK university or college."
+          },
+          {
+            "question": "What can I study?",
+            "answer": "Undergraduate and postgraduate degrees, foundation degrees, HNC/HND qualifications and degree apprenticeships in subjects such as Business, Law, Health & Social Care, Computing, Hospitality and Psychology. You can browse every course on our Courses page."
+          },
+          {
+            "question": "Can I get advice in my own language?",
+            "answer": "Yes. Our multilingual advisers work with students in more than 15 languages, so you can discuss courses, applications and visas in the language you feel most comfortable with."
+          },
+          {
+            "question": "Do you help with documents and interviews?",
+            "answer": "Yes. We prepare and check your documents before you apply, guide your personal statement and run interview practice so you know what to expect."
+          },
+          {
+            "question": "How do I get started?",
+            "answer": "Complete the enquiry form, call us or message us on WhatsApp to book a free one-to-one consultation at our London office, by phone or on video."
+          }
+        ]
+      ],
+      "to": [
+        {
+          "question": "Is Join University’s guidance really free?",
+          "answer": "Yes. Your consultation, course matching, application support and document checks are 100% free for students, with no fees and no obligation to apply. Join University has offered free admissions guidance since 2017, and more than 1,000 students have enrolled at UK universities and colleges with our help."
+        },
+        {
+          "question": "Who can apply through JU?",
+          "answer": "We support UK residents and international students from Europe, Asia, Africa and the Middle East who want to study at a UK university or college. Our London team works with 50+ UK universities and colleges, so we can suggest routes for school leavers, adults returning to education and working professionals alike."
+        },
+        {
+          "question": "What can I study?",
+          "answer": "You can choose undergraduate and postgraduate degrees, foundation degrees, HNC/HND courses and degree apprenticeships in subjects such as Business, Law, Health & Social Care, Computing, Hospitality and Psychology. We enrol students for 4 intakes a year (February, April, July and October), and every course is listed on our Courses page."
+        },
+        {
+          "question": "Can I get advice in my own language?",
+          "answer": "Yes. Our multilingual advisors support students in more than 15 languages, including Romanian, Spanish, Italian, Polish, Portuguese, Bulgarian, Bengali, Hindi and Urdu. You can talk through courses, student finance, applications and visas in the language you are most comfortable with, at our London office, by phone or on a video call."
+        },
+        {
+          "question": "Do you help with documents and interviews?",
+          "answer": "Yes. We check every document before you apply, help you write and review your personal statement and run mock interviews so you know what to expect on the day. Our admissions data shows 99% application and compliance accuracy, a 95% university admissions success rate and 98% satisfaction with one-to-one counselling."
+        },
+        {
+          "question": "How do I get started?",
+          "answer": "Fill in the enquiry form, call our London office or message us on WhatsApp to book a free one-to-one consultation. An advisor replies within 1 working day, and your consultation can take place in person, by phone or on video, in your own language. There is no fee and no obligation to apply."
+        },
+        {
+          "question": "How long does it take to get a university offer?",
+          "answer": "A typical application with JU follows 4 stages: a free consultation in week 1, a course shortlist in weeks 1 to 2, a completed application in weeks 2 to 4 and a university decision in weeks 4 to 8. Timings depend on the course, the university and how quickly your documents are ready."
+        },
+        {
+          "question": "Can I get student finance for my course?",
+          "answer": "According to GOV.UK, eligible students can apply to Student Finance England for a Tuition Fee Loan, which is paid directly to the university or college, and a Maintenance Loan to help with living costs. Eligibility depends on your residency status and your course, so our advisors explain the rules and help you complete each form."
+        },
+        {
+          "question": "Where is Join University based?",
+          "answer": "Our office is at G21, ExpressWay, 1 Dock Road, London E16 1AH, United Kingdom. Join University was founded in 2017 and is a registered UK company (Company Reg. No. 10616261). You can meet an advisor in person at our London office or book a phone or video consultation from anywhere."
+        }
+      ]
+    },
+    {
+      "page": "shared",
+      "path": "languagesTitle",
+      "from": [
+        "We Speak Your Language"
+      ],
+      "to": "Which Languages Do Our Advisors Speak?"
+    }
+  ]
+}

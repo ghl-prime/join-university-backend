@@ -13,7 +13,8 @@ const revalidate = (slug: string, path?: string | null) => {
 
 const getPublic = async (slug: string) => {
   const page = await Page.findOne({ slug, status: 'published' })
-    .select('slug title path sections updatedAt')
+    // createdAt / updatedAt: the website stamps them on the page's structured data (datePublished / dateModified).
+    .select('slug title path sections createdAt updatedAt')
     .lean();
   if (!page) throw AppError.notFound('Page');
   return page;
