@@ -55,8 +55,8 @@
       "Monday to Sunday"
     ],
     "defaultOgImage": {
-      "src": "/images/shared/graduate.webp",
-      "alt": "Join University"
+      "src": "/images/og/og-default.jpg",
+      "alt": "Join University: free UK university admissions guidance in your own language"
     },
     "themeColor": "#1B285A"
   }
