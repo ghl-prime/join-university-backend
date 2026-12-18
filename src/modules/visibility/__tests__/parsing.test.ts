@@ -239,7 +239,7 @@ describe('provider response parsing', () => {
 
   it('filters Bing query stats by keyword and age, weighting position by impressions', () => {
     const rows = parseBingRows(fixtureJson('bing-stats.json'));
-    const since = 1_700_000_000_000; // excludes the 2017 row
+    const since = 1_700_000_000_000; // excludes the 2018 row
     const out = summariseBingRows(rows, 'NCUK international foundation year', since);
     expect(out.mentioned).toBe(true);
     expect(out.position).toBe(9); // (6*50 + 10*150) / 200 = 9
