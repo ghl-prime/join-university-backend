@@ -64,9 +64,19 @@ const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: 
   };
 
   const [webhook] = await Promise.all([
+    // Every key is always present ('' when not given) so the CRM can map each field, CV included, from any sample.
     postWebhook(delivery.careerWebhook, {
-      ...fields,
-      ...(attachment ? { attachmentUrl: attachmentLink(attachment), attachmentName: attachment.name } : {}),
+      fullName: enquiry.fullName,
+      email: enquiry.email,
+      phone: enquiry.phone,
+      position: enquiry.position ?? '',
+      experience: enquiry.experience ?? '',
+      message: enquiry.message ?? '',
+      cvUrl: enquiry.cvUrl ?? '',
+      attachmentUrl: attachmentLink(attachment),
+      attachmentName: attachment?.name ?? '',
+      agreedToTerms: terms,
+      pageUrl: enquiry.pageUrl ?? '',
       createdAt: enquiry.createdAt,
       spam: Boolean(website),
       source: 'Join University website',
