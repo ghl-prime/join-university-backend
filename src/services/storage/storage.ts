@@ -1,5 +1,7 @@
+import { spawn } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
-import { mkdir, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
 
 import { env } from '@/config/env.js';
@@ -83,9 +85,63 @@ const localDriver = (): StorageDriver => ({
   },
 });
 
+/** Runs one `sftp` batch (commands on stdin) against UPLOAD_SFTP_TARGET; rejects with sftp's own message on failure. */
+const runSftp = (target: string, keyPath: string, commands: string[]): Promise<void> =>
+  new Promise((resolve, reject) => {
+    const args = ['-b', '-', '-o', 'BatchMode=yes', '-o', 'StrictHostKeyChecking=accept-new', '-o', 'ConnectTimeout=20'];
+    if (keyPath) args.push('-i', keyPath, '-o', 'IdentitiesOnly=yes');
+    const child = spawn('sftp', [...args, target], { stdio: ['pipe', 'ignore', 'pipe'], windowsHide: true });
+    let stderr = '';
+    const timer = setTimeout(() => child.kill(), 120_000);
+    child.stderr.on('data', (chunk: Buffer) => (stderr += chunk.toString()));
+    child.on('error', (err) => {
+      clearTimeout(timer);
+      reject(new Error(`sftp could not start (is OpenSSH installed?): ${err.message}`));
+    });
+    child.on('close', (code) => {
+      clearTimeout(timer);
+      if (code === 0) resolve();
+      else reject(new Error(`sftp upload to ${target} failed (exit ${code}): ${stderr.trim().split('\n').slice(-3).join(' | ')}`));
+    });
+    child.stdin.end(`${commands.join('\n')}\n`);
+  });
+
+/**
+ * Same keys and URLs as the local driver (it reports itself as `local`), but the bytes go to the server's UPLOAD_DIR
+ * over SFTP. Used when a developer machine runs against the live database, so uploads made locally work on the site
+ * and the server can later delete them like any other local file.
+ */
+const sftpDriver = (target: string, keyPath: string): StorageDriver => ({
+  name: 'local',
+  async put({ buffer, filename, dir }) {
+    const key = safeKey(filename, dir);
+    const tmpDir = await mkdtemp(path.join(os.tmpdir(), 'ju-upload-'));
+    const tmpFile = path.join(tmpDir, path.basename(key));
+    try {
+      await writeFile(tmpFile, buffer);
+      const mkdirs = dir ? dir.split('/').map((_, i, parts) => `-mkdir "${parts.slice(0, i + 1).join('/')}"`) : [];
+      await runSftp(target, keyPath, [...mkdirs, `put "${tmpFile.replaceAll('\\', '/')}" "${key}"`]);
+    } finally {
+      await rm(tmpDir, { recursive: true, force: true });
+    }
+    return { key, url: `/uploads/${key}` };
+  },
+  async remove(key) {
+    const parts = key.split(/[\\/]+/).filter(Boolean);
+    if (!parts.length || parts.some((part) => !SAFE_SEGMENT.test(part) || part.includes('..'))) {
+      throw new Error(`Invalid storage key "${key}"`);
+    }
+    await runSftp(target, keyPath, [`-rm "${parts.join('/')}"`]);
+  },
+});
+
 const createStorage = (): StorageDriver => {
   switch (env.STORAGE_DRIVER) {
     case 'local':
+      if (env.UPLOAD_SFTP_TARGET) {
+        const keyPath = (env.UPLOAD_SFTP_KEY ?? '').replace(/^~(?=$|[\\/])/, os.homedir());
+        return sftpDriver(env.UPLOAD_SFTP_TARGET, keyPath);
+      }
       return localDriver();
   }
 };

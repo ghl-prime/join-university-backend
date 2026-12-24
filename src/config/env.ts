@@ -102,6 +102,14 @@ const envSchema = z.object({
   // --- Uploads / media
   STORAGE_DRIVER: z.enum(['local']).default('local'),
   UPLOAD_DIR: z.string().default('uploads'),
+  /**
+   * Local development against the live database only: `user@host` of the jailed SFTP account whose start directory is
+   * the server's UPLOAD_DIR. When set, files are written to (and deleted from) the server instead of this machine, so
+   * records created locally point at files that exist on the live site. Leave empty on the server itself.
+   */
+  UPLOAD_SFTP_TARGET: optionalString,
+  /** Private key for UPLOAD_SFTP_TARGET (`~` is expanded). */
+  UPLOAD_SFTP_KEY: optionalString,
   UPLOAD_MAX_FILE_SIZE_MB: z.coerce.number().positive().default(10),
   UPLOAD_MAX_BATCH: z.coerce.number().int().positive().default(10),
   IMAGE_MAX_DIMENSION: z.coerce.number().int().min(200).max(6000).default(1600),
