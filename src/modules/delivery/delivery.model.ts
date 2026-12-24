@@ -13,6 +13,8 @@ const deliverySchema = new Schema(
       host: { type: String, trim: true, default: '' },
       port: { type: Number },
       secure: { type: Boolean },
+      /** Accept a self-signed or private TLS certificate on the SMTP server (unset = .env value). */
+      allowSelfSigned: { type: Boolean },
       user: { type: String, trim: true, default: '' },
       passEnc: { type: String, default: '' },
       sendgridKeyEnc: { type: String, default: '' },

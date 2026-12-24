@@ -11,6 +11,7 @@ export const deliveryFields = z.object({
       host: z.string().trim().max(200),
       port: z.coerce.number().int().min(1).max(65535).nullable(),
       secure: z.boolean().nullable(),
+      allowSelfSigned: z.boolean().nullable(),
       user: z.string().trim().max(254),
       pass: z.string().max(500),
       sendgridKey: z.string().max(500),

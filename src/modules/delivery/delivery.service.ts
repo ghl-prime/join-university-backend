@@ -13,6 +13,7 @@ export interface EffectiveDelivery {
     host?: string;
     port: number;
     secure?: boolean;
+    allowSelfSigned: boolean;
     user?: string;
     pass?: string;
     sendgridKey?: string;
@@ -45,6 +46,7 @@ const load = async (): Promise<EffectiveDelivery> => {
       host: pick(m?.host, env.SMTP_HOST),
       port: m?.port ?? env.SMTP_PORT,
       secure: m?.secure ?? env.SMTP_SECURE,
+      allowSelfSigned: m?.allowSelfSigned ?? env.SMTP_ALLOW_SELF_SIGNED ?? false,
       user: pick(m?.user, env.SMTP_USER),
       pass: pick(decryptSecret(m?.passEnc), env.SMTP_PASS),
       sendgridKey: pick(decryptSecret(m?.sendgridKeyEnc), env.SENDGRID_API_KEY),
@@ -77,6 +79,7 @@ const view = async () => {
       host: d?.mail?.host ?? '',
       port: d?.mail?.port ?? null,
       secure: d?.mail?.secure ?? null,
+      allowSelfSigned: d?.mail?.allowSelfSigned ?? null,
       user: d?.mail?.user ?? '',
       passSet: Boolean(d?.mail?.passEnc),
       sendgridKeySet: Boolean(d?.mail?.sendgridKeyEnc),
@@ -125,10 +128,11 @@ const update = async (input: DeliveryUpdate, userId: string) => {
   const set: Record<string, unknown> = { updatedBy: userId };
   const { mail, notify, webhooks, adminUrl } = input;
   if (mail) {
-    const { pass, sendgridKey, port, secure, ...plain } = mail;
+    const { pass, sendgridKey, port, secure, allowSelfSigned, ...plain } = mail;
     for (const [k, v] of Object.entries(plain)) set[`mail.${k}`] = v;
     if (port !== undefined) set['mail.port'] = port ?? undefined;
     if (secure !== undefined) set['mail.secure'] = secure ?? undefined;
+    if (allowSelfSigned !== undefined) set['mail.allowSelfSigned'] = allowSelfSigned ?? undefined;
     if (pass !== undefined) set['mail.passEnc'] = pass ? encryptSecret(pass) : '';
     if (sendgridKey !== undefined) set['mail.sendgridKeyEnc'] = sendgridKey ? encryptSecret(sendgridKey) : '';
   }

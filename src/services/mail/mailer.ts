@@ -25,6 +25,7 @@ const smtpProvider = (options: {
   host: string;
   port: number;
   secure: boolean;
+  allowSelfSigned: boolean;
   user: string;
   pass: string;
 }): MailProvider => {
@@ -37,6 +38,8 @@ const smtpProvider = (options: {
         port: options.port,
         secure: options.secure,
         auth: { user: options.user, pass: options.pass },
+        // Mail servers with a self-signed or private certificate fail verification unless this is allowed.
+        ...(options.allowSelfSigned ? { tls: { rejectUnauthorized: false } } : {}),
         connectionTimeout: 15_000,
         greetingTimeout: 15_000,
         socketTimeout: 30_000,
@@ -79,7 +82,14 @@ const sendgridProvider = (apiKey: string): MailProvider => ({
 
 /** One SMTP transporter per distinct account, so connections are reused between sends. */
 const smtpCache = new Map<string, MailProvider>();
-const smtpFor = (o: { host: string; port: number; secure: boolean; user: string; pass: string }) => {
+const smtpFor = (o: {
+  host: string;
+  port: number;
+  secure: boolean;
+  allowSelfSigned: boolean;
+  user: string;
+  pass: string;
+}) => {
   const k = JSON.stringify(o);
   let p = smtpCache.get(k);
   if (!p) {
@@ -95,12 +105,26 @@ const resolveProvider = (eff: EffectiveDelivery): MailProvider | null => {
   switch (m.provider) {
     case 'smtp':
       return m.host && m.user && m.pass
-        ? smtpFor({ host: m.host, port: m.port, secure: m.secure ?? m.port === 465, user: m.user, pass: m.pass })
+        ? smtpFor({
+            host: m.host,
+            port: m.port,
+            secure: m.secure ?? m.port === 465,
+            allowSelfSigned: m.allowSelfSigned,
+            user: m.user,
+            pass: m.pass,
+          })
         : null;
     case 'gmail':
       return m.user && m.pass
         ? // Google shows app passwords in groups of four.
-          smtpFor({ host: 'smtp.gmail.com', port: 465, secure: true, user: m.user, pass: m.pass.replace(/\s+/g, '') })
+          smtpFor({
+            host: 'smtp.gmail.com',
+            port: 465,
+            secure: true,
+            allowSelfSigned: false,
+            user: m.user,
+            pass: m.pass.replace(/\s+/g, ''),
+          })
         : null;
     case 'sendgrid':
       return m.sendgridKey ? sendgridProvider(m.sendgridKey) : null;
