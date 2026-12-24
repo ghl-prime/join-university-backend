@@ -127,6 +127,8 @@ const envSchema = z.object({
   SMTP_HOST: optionalString,
   SMTP_PORT: z.coerce.number().int().positive().default(587),
   SMTP_SECURE: bool.optional(),
+  /** Accept a self-signed or private TLS certificate on the SMTP server. */
+  SMTP_ALLOW_SELF_SIGNED: bool.optional(),
   SMTP_USER: optionalString,
   SMTP_PASS: optionalString,
   SENDGRID_API_KEY: optionalString,
