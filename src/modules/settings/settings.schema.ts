@@ -56,6 +56,28 @@ export const siteSettingsFields = z.object({
 });
 export type SiteSettingsInput = z.infer<typeof siteSettingsFields>;
 
+/**
+ * Custom code: snippets (Google Tag Manager, Search Console / Bing verification tags, chat widgets, pixels) the public
+ * website places on every page. Stored on the `site` settings document, edited on its own screen and endpoint.
+ */
+export const CUSTOM_CODE_PLACEMENTS = ['head', 'body-start', 'body-end'] as const;
+export const CUSTOM_CODE_MAX_SNIPPETS = 30;
+export const CUSTOM_CODE_MAX_LENGTH = 20000;
+
+export const customCodeSnippet = z.object({
+  /** Kept across saves; the server assigns one to a new snippet. */
+  id: z
+    .string()
+    .trim()
+    .regex(/^[A-Za-z0-9_-]{1,64}$/, 'Invalid id')
+    .optional(),
+  name: z.string().trim().min(1, 'Give the snippet a name').max(120),
+  placement: z.enum(CUSTOM_CODE_PLACEMENTS),
+  code: z.string().trim().min(1, 'Paste the code').max(CUSTOM_CODE_MAX_LENGTH),
+  enabled: z.boolean().default(true),
+});
+export type CustomCodeSnippetInput = z.infer<typeof customCodeSnippet>;
+
 export const settingsSchemas = {
   replace: { body: siteSettingsFields.strict() },
   patch: {
@@ -63,5 +85,21 @@ export const settingsSchemas = {
       .partial()
       .strict()
       .refine((v) => Object.keys(v).length > 0, 'Nothing to update'),
+  },
+  customCode: {
+    body: z
+      .object({
+        customCode: z
+          .array(customCodeSnippet)
+          .max(CUSTOM_CODE_MAX_SNIPPETS, `At most ${CUSTOM_CODE_MAX_SNIPPETS} snippets`),
+      })
+      .strict()
+      .refine(
+        (v) => {
+          const ids = v.customCode.map((s) => s.id).filter(Boolean);
+          return new Set(ids).size === ids.length;
+        },
+        { error: 'Two snippets have the same id', path: ['customCode'] },
+      ),
   },
 };

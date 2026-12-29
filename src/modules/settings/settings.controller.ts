@@ -15,4 +15,10 @@ export const settingsController = {
     message: 'Settings saved',
     data: await settingsService.patch(body, currentUserId(req)),
   })),
+  getPublicCustomCode: endpoint({}, async () => ({ data: await settingsService.getPublicCustomCode() })),
+  getCustomCode: endpoint({}, async () => ({ data: await settingsService.getCustomCode() })),
+  replaceCustomCode: endpoint(settingsSchemas.customCode, async ({ body, req }) => ({
+    message: 'Custom code saved',
+    data: await settingsService.replaceCustomCode(body.customCode, currentUserId(req)),
+  })),
 };
