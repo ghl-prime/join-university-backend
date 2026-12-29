@@ -40,6 +40,22 @@ const siteSettingsSchema = new Schema(
     businessHours: { type: [String], default: [] },
     defaultOgImage: { type: imageAssetSchema },
     themeColor: String,
+    /** Code placed on every public page (Settings > Custom code). Only enabled snippets are ever served publicly. */
+    customCode: {
+      type: [
+        new Schema(
+          {
+            id: { type: String, required: true },
+            name: { type: String, required: true, trim: true },
+            placement: { type: String, enum: ['head', 'body-start', 'body-end'], required: true },
+            code: { type: String, required: true },
+            enabled: { type: Boolean, default: true },
+          },
+          { _id: false },
+        ),
+      ],
+      default: [],
+    },
     updatedBy: { type: Schema.Types.ObjectId, ref: 'User' },
   },
   { timestamps: true, versionKey: false },
